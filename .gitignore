@@ -11,6 +11,7 @@ data/final/feature_cols.json
 # Generated outputs
 outputs/models/
 outputs/sim/
+outputs/charts/
 
 # OS / editor
 .DS_Store
