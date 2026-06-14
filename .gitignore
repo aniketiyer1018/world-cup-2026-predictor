@@ -1,18 +1,18 @@
-# Virtual environment
+# Environment
 venv/
-
-# API keys and secrets
-.env
-
-# Raw data (can be re-downloaded)
-data/raw/
-
-# Python cache
 __pycache__/
 *.pyc
-
-# Jupyter checkpoints
+*.pyo
 .ipynb_checkpoints/
 
-# VS Code settings
+# Data (not redistributable / too large — see data/README.md)
+data/final/master_matches.csv
+data/final/feature_cols.json
+# Generated outputs
+outputs/models/
+outputs/sim/
+
+# OS / editor
+.DS_Store
+Thumbs.db
 .vscode/

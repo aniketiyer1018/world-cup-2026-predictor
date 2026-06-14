@@ -1,0 +1,1250 @@
+team,number,name,player_id,position,date_of_birth,age,club,height_cm,foot,caps,international_goals,debut,market_value_m
+Mexico,1,Raúl Rangel,802855,Goalkeeper,25/02/2000,26,Deportivo Guadalajara,190.0,right,14.0,0,06/06/2024,6.5
+Mexico,12,Carlos Acevedo,356042,Goalkeeper,19/04/1996,30,Santos Laguna,185.0,right,7.0,0,09/12/2021,2.8
+Mexico,13,Guillermo Ochoa,29559,Goalkeeper,13/07/1985,40,AEL Limassol,185.0,right,153.0,0,14/12/2005,0.25
+Mexico,5,Johan Vásquez,532937,Centre-Back,22/10/1998,27,Genoa CFC,182.0,left,46.0,3,03/10/2019,12.0
+Mexico,3,César Montes,387687,Centre-Back,24/02/1997,29,Lokomotiv Moscow,195.0,right,68.0,4,14/07/2017,7.5
+Mexico,7,Luis Romo,532938,Centre-Back,05/06/1995,31,Deportivo Guadalajara,183.0,right,63.0,4,20/11/2019,3.0
+Mexico,20,Mateo Chávez,1066953,Left-Back,12/05/2004,22,AZ Alkmaar,178.0,left,10.0,0,07/06/2025,4.0
+Mexico,23,Jesús Gallardo,344854,Left-Back,15/08/1994,31,Deportivo Toluca,174.0,left,122.0,3,09/10/2016,2.8
+Mexico,15,Israel Reyes,687558,Right-Back,23/05/2000,26,CF América,181.0,right,34.0,2,09/12/2021,6.5
+Mexico,2,Jorge Sánchez,356044,Right-Back,10/12/1997,28,PAOK Thessaloniki,176.0,right,59.0,3,27/03/2019,2.0
+Mexico,4,Edson Álvarez,401356,Defensive Midfield,24/10/1997,28,Fenerbahce,190.0,right,99.0,7,08/02/2017,15.0
+Mexico,6,Érik Lira,602324,Defensive Midfield,08/05/2000,26,CD Cruz Azul,172.0,right,25.0,0,28/10/2021,12.0
+Mexico,24,Luis Chávez,331059,Defensive Midfield,15/01/1996,30,Dynamo Moscow,178.0,left,45.0,5,28/04/2022,6.0
+Mexico,18,Obed Vargas,889435,Central Midfield,05/08/2005,20,Atlético de Madrid,175.0,right,6.0,0,16/10/2024,10.0
+Mexico,17,Orbelín Pineda,334042,Central Midfield,24/03/1996,30,AEK Athens,169.0,right,92.0,12,07/09/2016,7.0
+Mexico,8,Álvaro Fidalgo,261503,Central Midfield,09/04/1997,29,Real Betis Balompié,175.0,right,4.0,0,29/03/2026,6.0
+Mexico,19,Gilberto Mora,1155723,Attacking Midfield,14/10/2008,17,Club Tijuana,175.0,right,8.0,0,29/06/2025,10.0
+Mexico,26,Brian Gutiérrez,724443,Attacking Midfield,17/06/2003,22,Deportivo Guadalajara,178.0,right,7.0,2,23/01/2026,8.0
+Mexico,10,Alexis Vega,424689,Left Winger,25/11/1997,28,Deportivo Toluca,175.0,right,53.0,7,27/03/2019,8.0
+Mexico,21,César Huerta,540315,Left Winger,03/12/2000,25,RSC Anderlecht,171.0,right,26.0,3,10/09/2023,3.5
+Mexico,25,Roberto Alvarado,353583,Right Winger,07/09/1998,27,Deportivo Guadalajara,176.0,left,68.0,5,08/09/2018,7.5
+Mexico,11,Santiago Gimenez,552955,Centre-Forward,18/04/2001,25,AC Milan,180.0,left,47.0,6,28/10/2021,18.0
+Mexico,14,Armando González,837619,Centre-Forward,20/04/2003,23,Deportivo Guadalajara,182.0,right,7.0,1,19/11/2025,15.0
+Mexico,16,Julián Quiñones,416090,Centre-Forward,24/03/1997,29,Al-Qadsiah FC,177.0,right,22.0,2,18/11/2023,14.0
+Mexico,9,Raúl Jiménez,206040,Centre-Forward,05/05/1991,35,Fulham FC,188.0,right,126.0,45,31/01/2013,3.0
+Mexico,22,Guillermo Martínez,347932,Centre-Forward,15/03/1995,31,UNAM Pumas,191.0,left,12.0,3,17/12/2023,1.5
+South Korea,12,Bum-keun Song,508237,Goalkeeper,15/10/1997,28,Jeonbuk Hyundai Motors,196.0,right,3.0,0,24/07/2022,1.0
+South Korea,21,Hyeon-woo Jo,260171,Goalkeeper,25/09/1991,34,Ulsan HD FC,189.0,right,48.0,0,14/11/2017,0.65
+South Korea,1,Seung-gyu Kim,92076,Goalkeeper,30/09/1990,35,FC Tokyo,189.0,right,86.0,0,14/08/2013,0.5
+South Korea,4,Min-jae Kim,503482,Centre-Back,15/11/1996,29,Bayern Munich,190.0,right,79.0,4,31/08/2017,20.0
+South Korea,2,Han-beom Lee,706963,Centre-Back,17/06/2002,23,FC Midtjylland,188.0,right,8.0,0,10/06/2025,3.0
+South Korea,5,Tae-hyeon Kim,645847,Centre-Back,17/09/2000,25,Kashima Antlers,186.0,left,7.0,0,11/07/2025,1.2
+South Korea,3,Gi-hyuk Lee,763349,Centre-Back,07/07/2000,25,Gangwon FC,184.0,left,3.0,0,24/07/2022,0.8
+South Korea,14,Wi-je Cho,550978,Centre-Back,25/08/2001,24,Jeonbuk Hyundai Motors,190.0,right,1.0,0,04/06/2026,0.55
+South Korea,13,Tae-seok Lee,639027,Left-Back,28/07/2002,23,Austria Vienna,174.0,left,15.0,1,14/11/2024,2.0
+South Korea,22,Young-woo Seol,639414,Right-Back,05/12/1998,27,Red Star Belgrade,180.0,right,34.0,0,20/06/2023,6.5
+South Korea,15,Moon-hwan Kim,524592,Right-Back,01/08/1995,30,Daejeon Hana Citizen,173.0,right,35.0,0,07/09/2018,0.75
+South Korea,6,In-beom Hwang,365394,Defensive Midfield,20/09/1996,29,Feyenoord Rotterdam,177.0,both,73.0,6,07/09/2018,7.0
+South Korea,16,Jin-seob Park,557469,Defensive Midfield,23/10/1995,30,Zhejiang FC,183.0,right,14.0,1,21/11/2023,1.0
+South Korea,23,Jens Castrop,613192,Central Midfield,29/07/2003,22,Borussia Mönchengladbach,178.0,right,7.0,0,06/09/2025,10.0
+South Korea,8,Seung-ho Paik,282689,Central Midfield,17/03/1997,29,Birmingham City,182.0,right,27.0,3,11/06/2019,2.0
+South Korea,24,Jin-gyu Kim,365377,Central Midfield,24/02/1997,29,Jeonbuk Hyundai Motors,177.0,right,22.0,3,15/01/2022,1.2
+South Korea,19,Kang-in Lee,557149,Attacking Midfield,19/02/2001,25,Paris Saint-Germain,174.0,left,47.0,11,05/09/2019,28.0
+South Korea,17,Jun-ho Bae,912081,Attacking Midfield,21/08/2003,22,Stoke City,180.0,right,13.0,2,06/06/2024,4.0
+South Korea,10,Jae-sung Lee,314398,Attacking Midfield,10/08/1992,33,1.FSV Mainz 05,180.0,left,105.0,15,27/03/2015,2.0
+South Korea,26,Dong-gyeong Lee,558086,Attacking Midfield,20/09/1997,28,Ulsan HD FC,175.0,left,18.0,4,05/09/2019,1.6
+South Korea,7,Heung-min Son,91845,Left Winger,08/07/1992,33,Los Angeles FC,183.0,both,145.0,56,30/12/2010,15.0
+South Korea,25,Ji-sung Eom,706968,Left Winger,09/05/2002,24,Swansea City,177.0,right,9.0,2,15/01/2022,1.8
+South Korea,20,Hyun-jun Yang,853110,Right Winger,25/05/2002,24,Celtic FC,179.0,right,9.0,0,07/09/2023,5.0
+South Korea,18,Hyeon-gyu Oh,639246,Centre-Forward,12/04/2001,25,Besiktas JK,187.0,right,27.0,6,11/11/2022,15.0
+South Korea,11,Hee-chan Hwang,292246,Centre-Forward,26/01/1996,30,Wolverhampton Wanderers,177.0,right,79.0,17,01/09/2016,6.0
+South Korea,9,Gue-sung Cho,652537,Centre-Forward,25/01/1998,28,FC Midtjylland,188.0,right,44.0,12,07/09/2021,2.5
+South Africa,16,Sipho Chaine,453370,Goalkeeper,14/12/1996,29,Orlando Pirates,186.0,right,4.0,0,10/09/2024,1.6
+South Africa,1,Ronwen Williams,175577,Goalkeeper,21/01/1992,34,Mamelodi Sundowns FC,184.0,right,62.0,0,05/03/2014,0.8
+South Africa,22,Ricardo Goss,258304,Goalkeeper,02/04/1994,32,Siwelele Football Club ,181.0,right,5.0,0,08/10/2020,0.35000000000000003
+South Africa,14,Mbekezeli Mbokazi,1378320,Centre-Back,19/09/2005,20,Chicago Fire FC,177.0,left,10.0,1,10/06/2025,3.5
+South Africa,21,Ime Okon,1107265,Centre-Back,20/02/2004,22,Hannover 96,187.0,right,3.0,0,27/03/2026,2.0
+South Africa,24,Olwethu Makhanya,1069801,Centre-Back,30/04/2004,22,Philadelphia Union,185.0,right,1.0,0,29/05/2026,2.0
+South Africa,19,Nkosinathi Sibisi,399068,Centre-Back,22/09/1995,30,Orlando Pirates,172.0,right,20.0,0,10/06/2021,1.6
+South Africa,3,Khulumani Ndamane,1283140,Centre-Back,05/02/2004,22,Mamelodi Sundowns FC,183.0,right,5.0,0,06/06/2025,1.2
+South Africa,18,Samukele Kabini,1175086,Left-Back,15/03/2004,22,Molde FK,179.0,left,6.0,0,10/06/2025,2.5
+South Africa,6,Aubrey Modiba,353432,Left-Back,22/07/1995,30,Mamelodi Sundowns FC,171.0,left,41.0,1,02/09/2016,1.8
+South Africa,26,Bradley Cross,555209,Left-Back,30/01/2001,25,Kaizer Chiefs,175.0,left,1.0,0,29/05/2026,1.0
+South Africa,2,Thabang Matuludi,1109254,Right-Back,14/01/1999,27,Polokwane City FC,189.0,right,3.0,0,15/11/2025,1.2
+South Africa,20,Khuliso Mudau,450806,Right-Back,26/04/1995,31,Mamelodi Sundowns FC,179.0,right,32.0,1,25/03/2022,1.2
+South Africa,25,Kamogelo Sebelebele,994370,Right-Back,21/07/2002,23,Orlando Pirates,166.0,right,3.0,0,05/09/2025,1.2
+South Africa,4,Teboho Mokoena,436372,Defensive Midfield,24/01/1997,29,Mamelodi Sundowns FC,177.0,right,51.0,9,24/03/2018,2.8
+South Africa,5,Thalente Mbatha,735697,Central Midfield,06/03/2000,26,Orlando Pirates,179.0,right,15.0,3,06/09/2024,2.0
+South Africa,23,Jayden Adams,804472,Central Midfield,05/05/2001,25,Mamelodi Sundowns FC,177.0,right,6.0,1,21/01/2024,1.8
+South Africa,13,Yaya Sithole,401736,Central Midfield,03/03/1999,27,CD Tondela,186.0,right,28.0,1,09/06/2022,0.6
+South Africa,11,Themba Zwane,176578,Attacking Midfield,03/08/1989,36,Mamelodi Sundowns FC,178.0,right,54.0,12,26/05/2014,0.25
+South Africa,10,Relebohile Mofokeng,1125037,Left Winger,23/10/2004,21,Orlando Pirates,168.0,right,13.0,0,11/06/2024,3.0
+South Africa,7,Oswin Appollis,673381,Left Winger,25/08/2001,24,Orlando Pirates,171.0,right,26.0,8,21/11/2023,2.5
+South Africa,8,Tshepang Moremi,844485,Left Winger,02/10/2000,25,Orlando Pirates,169.0,left,10.0,1,06/06/2025,1.4
+South Africa,12,Thapelo Maseko,983330,Left Winger,11/11/2003,22,AEL Limassol,178.0,left,7.0,1,16/01/2024,0.75
+South Africa,9,Lyle Foster,467623,Centre-Forward,03/09/2000,25,Burnley FC,185.0,right,27.0,10,08/10/2020,8.0
+South Africa,15,Iqraam Rayners,337884,Centre-Forward,19/12/1995,30,Mamelodi Sundowns FC,174.0,right,14.0,4,21/03/2024,2.8
+South Africa,17,Evidence Makgopa,746781,Centre-Forward,05/06/2000,26,Orlando Pirates,183.0,right,26.0,6,10/06/2021,1.4
+Czechia,23,Lukas Hornicek,629773,Goalkeeper,13/07/2002,23,SC Braga,198.0,right,1.0,0,31/05/2026,18.0
+Czechia,1,Matej Kovar,550829,Goalkeeper,17/05/2000,26,PSV Eindhoven,196.0,right,20.0,0,26/03/2024,8.0
+Czechia,16,Jindrich Stanek,242089,Goalkeeper,27/04/1996,30,SK Slavia Prague,192.0,right,14.0,0,05/09/2021,2.0
+Czechia,7,Ladislav Krejčí,345911,Centre-Back,20/04/1999,27,Wolverhampton Wanderers,191.0,left,27.0,5,24/03/2022,22.0
+Czechia,4,Robin Hranac,620217,Centre-Back,29/01/2000,26,TSG 1899 Hoffenheim,189.0,right,14.0,1,26/03/2024,10.0
+Czechia,6,Stepan Chaloupek,944827,Centre-Back,08/03/2003,23,SK Slavia Prague,188.0,right,5.0,0,17/11/2025,10.0
+Czechia,2,David Zima,544149,Centre-Back,08/11/2000,25,SK Slavia Prague,190.0,right,25.0,1,24/03/2021,7.0
+Czechia,3,Tomas Holes,216278,Centre-Back,31/03/1993,33,SK Slavia Prague,180.0,right,41.0,2,07/09/2020,1.0
+Czechia,20,Jaroslav Zelený,142219,Centre-Back,20/08/1992,33,AC Sparta Prague,190.0,left,23.0,0,07/09/2020,0.6
+Czechia,14,David Jurásek,500054,Left-Back,07/08/2000,25,SK Slavia Prague,183.0,left,18.0,1,24/03/2023,5.0
+Czechia,5,Vladimír Coufal,157672,Right-Back,22/08/1992,33,TSG 1899 Hoffenheim,175.0,right,62.0,2,11/11/2017,2.5
+Czechia,22,Tomáš Souček,283628,Defensive Midfield,27/02/1995,31,West Ham United,192.0,right,90.0,17,15/11/2016,10.0
+Czechia,18,Michal Sadílek,321204,Central Midfield,31/05/1999,27,SK Slavia Prague,169.0,left,35.0,1,04/06/2021,8.0
+Czechia,12,Lukas Cerv,611049,Central Midfield,10/04/2001,25,FC Viktoria Plzen,182.0,,17.0,2,07/06/2024,6.0
+Czechia,25,Hugo Sochurek,1206877,Central Midfield,07/06/2008,18,AC Sparta Prague,183.0,right,1.0,0,31/05/2026,3.5
+Czechia,24,Alexandr Sojka,826103,Central Midfield,02/04/2003,23,FC Viktoria Plzen,188.0,,2.0,0,31/05/2026,2.3
+Czechia,8,Vladimír Darida,179643,Central Midfield,08/08/1990,35,FC Hradec Kralove,172.0,right,79.0,8,26/05/2012,0.375
+Czechia,21,David Doudera,493758,Right Midfield,31/05/1998,28,SK Slavia Prague,175.0,right,17.0,2,24/03/2023,3.5
+Czechia,15,Pavel Sulc,500053,Attacking Midfield,29/12/2000,25,Olympique Lyon,177.0,right,21.0,5,22/03/2024,20.0
+Czechia,26,Denis Visinsky,652060,Attacking Midfield,21/03/2003,23,FC Viktoria Plzen,178.0,right,2.0,1,31/05/2026,3.0
+Czechia,17,Lukas Provod,292779,Left Winger,23/10/1996,29,SK Slavia Prague,191.0,left,38.0,3,04/09/2020,8.0
+Czechia,10,Patrik Schick,242086,Centre-Forward,24/01/1996,30,Bayer 04 Leverkusen,191.0,left,53.0,26,27/05/2016,18.0
+Czechia,9,Adam Hlozek,552057,Centre-Forward,25/07/2002,23,TSG 1899 Hoffenheim,188.0,right,43.0,5,04/09/2020,10.0
+Czechia,13,Mojmír Chytil,405855,Centre-Forward,29/04/1999,27,SK Slavia Prague,187.0,right,22.0,6,16/11/2022,4.0
+Czechia,11,Jan Kuchta,334802,Centre-Forward,08/01/1997,29,AC Sparta Prague,185.0,right,31.0,3,08/10/2021,2.7
+Czechia,19,Tomas Chory,198614,Centre-Forward,26/01/1995,31,SK Slavia Prague,199.0,right,22.0,7,20/11/2023,2.7
+Canada,1,Dayne St. Clair,439750,Goalkeeper,09/05/1997,29,Inter Miami CF,191.0,left,20.0,0,06/06/2021,3.5
+Canada,16,Maxime Crépeau,189014,Goalkeeper,11/05/1994,32,Orlando City SC,185.0,right,32.0,0,06/02/2016,1.8
+Canada,18,Owen Goodman,814848,Goalkeeper,27/11/2003,22,Barnsley FC,193.0,left,,0,01/04/2026,0.55
+Canada,15,Moïse Bombito,1089202,Centre-Back,30/03/2000,26,OGC Nice,190.0,right,20.0,0,28/06/2023,7.0
+Canada,3,Alfie Jones,340990,Centre-Back,07/10/1997,28,Middlesbrough FC,191.0,right,2.0,0,19/11/2025,6.0
+Canada,13,Derek Cornelius,328609,Centre-Back,25/11/1997,28,Olympique Marseille,186.0,left,44.0,1,09/09/2018,2.5
+Canada,5,Joel Waterman,441738,Centre-Back,24/01/1996,30,Chicago Fire FC,185.0,right,17.0,0,11/11/2022,2.0
+Canada,4,Luc De Fougerolles,921995,Centre-Back,12/10/2005,20,FCV Dender EH,183.0,right,13.0,0,23/03/2024,1.0
+Canada,19,Alphonso Davies,424204,Left-Back,02/11/2000,25,Bayern Munich,183.0,left,58.0,15,14/06/2017,40.0
+Canada,2,Alistair Johnston,637446,Right-Back,08/10/1998,27,Celtic FC,180.0,right,58.0,1,26/03/2021,8.0
+Canada,22,Richie Laryea,417348,Right-Back,07/01/1995,31,Toronto FC,175.0,right,76.0,1,08/09/2019,1.0
+Canada,23,Niko Sigur,1045375,Defensive Midfield,09/09/2003,22,HNK Hajduk Split,178.0,right,19.0,2,11/09/2024,4.0
+Canada,8,Ismaël Koné,921655,Central Midfield,16/06/2002,23,US Sassuolo,188.0,right,40.0,4,25/03/2022,25.0
+Canada,25,Nathan-Dylan Saliba,842420,Central Midfield,07/02/2004,22,RSC Anderlecht,174.0,right,15.0,2,07/09/2024,7.5
+Canada,7,Stephen Eustaquio,512913,Central Midfield,21/12/1996,29,Los Angeles FC,175.0,right,56.0,4,16/11/2019,6.0
+Canada,21,Jonathan Osorio,260807,Central Midfield,12/06/1992,33,Toronto FC,175.0,both,91.0,10,28/05/2013,1.0
+Canada,6,Mathieu Choinière,589006,Central Midfield,07/02/1999,27,Los Angeles FC,173.0,right,24.0,0,13/10/2023,0.8
+Canada,20,Ali Ahmed,995642,Left Midfield,10/10/2000,25,Norwich City,180.0,right,24.0,1,28/06/2023,5.0
+Canada,11,Liam Millar,487417,Left Winger,27/09/1999,26,Hull City,176.0,right,41.0,1,24/03/2018,3.0
+Canada,14,Jacob Shaffelburg,637632,Left Winger,26/11/1999,26,Los Angeles FC,181.0,left,31.0,6,11/01/2020,2.5
+Canada,7,Jayden Nelson,635445,Left Winger,26/09/2002,23,Austin FC,170.0,right,15.0,3,08/01/2020,2.0
+Canada,17,Tajon Buchanan,638793,Right Winger,08/02/1999,27,Villarreal CF,183.0,right,60.0,8,06/06/2021,12.0
+Canada,10,Jonathan David,533738,Centre-Forward,14/01/2000,26,Juventus FC,175.0,both,77.0,39,09/09/2018,30.0
+Canada,24,Promise David,888785,Centre-Forward,03/07/2001,24,Union Saint-Gilloise,195.0,right,10.0,3,07/06/2025,17.0
+Canada,12,Tani Oluwaseyi,972465,Centre-Forward,15/05/2000,26,Villarreal CF,187.0,left,24.0,2,09/06/2024,7.0
+Canada,9,Cyle Larin,343463,Centre-Forward,17/04/1995,31,Southampton FC,188.0,right,90.0,30,23/05/2014,2.5
+Switzerland,1,Gregor Kobel,257814,Goalkeeper,06/12/1997,28,Borussia Dortmund,196.0,right,21.0,0,01/09/2021,40.0
+Switzerland,21,Marvin Keller,500763,Goalkeeper,03/07/2002,23,BSC Young Boys,189.0,right,1.0,0,31/05/2026,6.0
+Switzerland,12,Yvon Mvogo,147051,Goalkeeper,06/06/1994,32,FC Lorient,190.0,right,13.0,0,15/10/2018,2.5
+Switzerland,5,Manuel Akanji,284730,Centre-Back,19/07/1995,30,Inter Milan,188.0,right,81.0,4,09/06/2017,17.0
+Switzerland,24,Aurèle Amenda,635645,Centre-Back,31/07/2003,22,Eintracht Frankfurt,194.0,right,7.0,0,15/11/2024,10.0
+Switzerland,25,Luca Jaquez,539798,Centre-Back,02/06/2003,23,VfB Stuttgart,187.0,right,3.0,0,10/10/2025,10.0
+Switzerland,4,Nico Elvedi,192635,Centre-Back,30/09/1996,29,Borussia Mönchengladbach,189.0,right,67.0,3,28/05/2016,8.0
+Switzerland,18,Eray Cömert,298583,Centre-Back,04/02/1998,28,Valencia CF,183.0,right,22.0,0,18/11/2019,2.5
+Switzerland,2,Miro Muheim,298603,Left-Back,24/03/1998,28,Hamburger SV,182.0,left,10.0,0,18/11/2024,5.0
+Switzerland,13,Ricardo Rodríguez,86784,Left-Back,25/08/1992,33,Real Betis Balompié,182.0,left,138.0,9,07/10/2011,1.4
+Switzerland,3,Silvan Widmer,168989,Right-Back,05/03/1993,33,1.FSV Mainz 05,183.0,right,60.0,5,14/10/2014,0.8
+Switzerland,6,Denis Zakaria,334526,Defensive Midfield,20/11/1996,29,AS Monaco,189.0,right,65.0,3,28/05/2016,25.0
+Switzerland,14,Ardon Jashari,608172,Defensive Midfield,30/07/2002,23,AC Milan,181.0,left,8.0,0,27/09/2022,25.0
+Switzerland,10,Granit Xhaka,111455,Defensive Midfield,27/09/1992,33,Sunderland AFC,183.0,left,146.0,17,04/06/2011,8.0
+Switzerland,9,Johan Manzambi,927353,Central Midfield,14/10/2005,20,SC Freiburg,182.0,right,12.0,3,07/06/2025,50.0
+Switzerland,15,Djibril Sow,212723,Central Midfield,06/02/1997,29,Sevilla FC,183.0,right,52.0,0,08/09/2018,7.5
+Switzerland,20,Michel Aebischer,237658,Central Midfield,06/01/1997,29,Pisa Sporting Club,183.0,right,40.0,2,18/11/2019,4.0
+Switzerland,8,Remo Freuler,148252,Central Midfield,15/04/1992,34,Bologna FC 1909,181.0,right,88.0,11,25/03/2017,3.0
+Switzerland,22,Fabian Rieder,507341,Attacking Midfield,16/02/2002,24,FC Augsburg,181.0,left,28.0,1,24/11/2022,12.0
+Switzerland,16,Christian Fassnacht,250490,Attacking Midfield,11/11/1993,32,BSC Young Boys,185.0,right,23.0,5,12/10/2018,2.0
+Switzerland,19,Noah Okafor,346890,Left Winger,24/05/2000,26,Leeds United,185.0,right,25.0,2,09/06/2019,25.0
+Switzerland,17,Rubén Vargas,345886,Left Winger,05/08/1998,27,Sevilla FC,179.0,right,61.0,11,08/09/2019,12.0
+Switzerland,11,Dan Ndoye,365108,Right Winger,25/10/2000,25,Nottingham Forest,184.0,right,31.0,8,24/09/2022,32.0
+Switzerland,7,Breel Embolo,237662,Centre-Forward,14/02/1997,29,Stade Rennais FC,184.0,right,86.0,24,31/03/2015,15.0
+Switzerland,23,Zeki Amdouni,548729,Centre-Forward,04/12/2000,25,Burnley FC,183.0,right,29.0,11,27/09/2022,7.0
+Switzerland,26,Cedric Itten,243856,Centre-Forward,27/12/1996,29,Fortuna Düsseldorf,190.0,right,15.0,5,15/11/2019,1.8
+Qatar,22,Meshaal Barsham,560423,Goalkeeper,14/02/1998,28,Al-Sadd SC,180.0,right,54.0,0,13/11/2020,0.7000000000000001
+Qatar,1,Mahmoud Abunada,669629,Goalkeeper,05/02/2000,26,Al-Rayyan SC,185.0,left,6.0,0,08/10/2025,0.4
+Qatar,21,Salah Zakaria,632912,Goalkeeper,24/04/1999,27,Al-Duhail SC,186.0,right,8.0,0,26/08/2022,0.4
+Qatar,3,Lucas Mendes,83983,Centre-Back,03/07/1990,35,Al-Wakrah SC,179.0,left,26.0,2,21/11/2023,0.35000000000000003
+Qatar,25,Al-Hashmi Al-Hussain,943150,Centre-Back,15/08/2003,22,Al-Arabi SC,182.0,right,9.0,0,11/06/2024,0.25
+Qatar,4,Issa Laye,1264176,Centre-Back,22/12/1997,28,Al-Arabi SC,178.0,right,4.0,0,01/12/2025,0.2
+Qatar,16,Boualem Khoukhi,222669,Centre-Back,09/07/1990,35,Al-Sadd SC,185.0,right,122.0,21,25/12/2013,0.2
+Qatar,2,Pedro Miguel,228727,Centre-Back,06/08/1990,35,Al-Sadd SC,180.0,right,101.0,3,29/03/2016,0.15
+Qatar,14,Homam Al-Amin,556713,Left-Back,25/08/1999,26,Cultural Leonesa,188.0,left,69.0,3,04/12/2020,0.5
+Qatar,18,Sultan Al-Brake,336665,Left-Back,07/04/1996,30,Al-Duhail SC,178.0,left,18.0,0,07/09/2018,0.3
+Qatar,13,Ayoub Al-Oui,1054631,Right-Back,11/03/2005,21,Al-Gharafa SC,181.0,right,7.0,0,08/10/2025,0.375
+Qatar,5,Jassem Gaber,735813,Defensive Midfield,20/02/2002,24,Al-Rayyan SC,181.0,right,34.0,1,07/01/2023,0.5
+Qatar,26,Mohamed Al-Mannai,822935,Defensive Midfield,30/10/2003,22,Al-Shamal SC,180.0,right,11.0,0,10/06/2025,0.5
+Qatar,23,Assim Madibo,336667,Defensive Midfield,22/10/1996,29,Al-Wakrah SC,168.0,right,62.0,0,23/08/2017,0.35000000000000003
+Qatar,20,Ahmed Fathi,251183,Defensive Midfield,25/01/1993,33,Al-Arabi SC,171.0,right,46.0,0,14/12/2017,0.25
+Qatar,12,Karim Boudiaf,222385,Defensive Midfield,16/09/1990,35,Al-Duhail SC,190.0,right,122.0,6,25/12/2013,0.17500000000000002
+Qatar,6,Abdulaziz Hatim,113915,Central Midfield,28/10/1990,35,Al-Rayyan SC,179.0,left,121.0,11,30/12/2009,0.25
+Qatar,10,Hasan Al-Haydos,86286,Attacking Midfield,11/12/1990,35,Al-Sadd SC,174.0,right,167.0,39,11/08/2008,0.3
+Qatar,11,Akram Afif,336646,Left Winger,18/11/1996,29,Al-Sadd SC,176.0,right,128.0,40,03/09/2015,8.0
+Qatar,8,Edmílson Junior,237846,Left Winger,19/08/1994,31,Al-Duhail SC,180.0,right,16.0,0,10/09/2024,1.8
+Qatar,15,Yusuf Abdurisag,589099,Left Winger,06/08/1999,26,Al-Wakrah SC,171.0,right,39.0,3,05/09/2019,0.275
+Qatar,24,Tahsin Mohammed Jamshid,1143849,Left Winger,16/06/2006,19,Al-Duhail SC,166.0,right,4.0,0,06/06/2024,0.2
+Qatar,17,Ahmed Al-Ganehi,670659,Right Winger,22/09/2000,25,Al-Gharafa SC,175.0,right,13.0,1,17/01/2024,0.5
+Qatar,19,Almoez Ali,345095,Centre-Forward,19/08/1996,29,Al-Duhail SC,180.0,right,119.0,55,08/08/2016,2.5
+Qatar,7,Ahmed Alaaeldin,187987,Centre-Forward,31/01/1993,33,Al-Rayyan SC,179.0,right,69.0,8,23/01/2012,0.3
+Qatar,9,Mohammed Muntari,266935,Centre-Forward,20/12/1993,32,Al-Gharafa SC,192.0,right,70.0,16,27/12/2014,0.2
+Bosnia and Herzegovina,1,Nikola Vasilj,248454,Goalkeeper,02/12/1995,30,FC St. Pauli,193.0,right,26.0,0,27/03/2021,4.5
+Bosnia and Herzegovina,22,Martin Zlomislic,495320,Goalkeeper,16/08/1998,27,HNK Rijeka,189.0,right,3.0,0,19/11/2024,2.0
+Bosnia and Herzegovina,12,Mladen Jurkas,952692,Goalkeeper,07/10/2007,18,FK Borac Banja Luka,193.0,right,,0,,0.7000000000000001
+Bosnia and Herzegovina,4,Tarik Muharemović,679423,Centre-Back,28/02/2003,23,US Sassuolo,192.0,left,14.0,1,03/06/2024,25.0
+Bosnia and Herzegovina,24,Nidal Celik,819566,Centre-Back,17/07/2006,19,RC Lens,192.0,right,2.0,0,29/05/2026,7.0
+Bosnia and Herzegovina,5,Sead Kolasinac,94005,Centre-Back,20/06/1993,32,Atalanta BC,183.0,left,65.0,0,19/11/2013,4.0
+Bosnia and Herzegovina,21,Stjepan Radeljic,384568,Centre-Back,05/09/1997,28,HNK Rijeka,201.0,left,5.0,0,03/06/2024,2.8
+Bosnia and Herzegovina,18,Nikola Katic,422051,Centre-Back,10/10/1996,29,FC Schalke 04,194.0,right,17.0,2,03/06/2024,1.8
+Bosnia and Herzegovina,2,Nihad Mujakic,380919,Centre-Back,15/04/1998,28,Gaziantep FK,189.0,left,12.0,1,16/11/2023,1.2
+Bosnia and Herzegovina,3,Dennis Hadzikadunic,322065,Centre-Back,09/07/1998,27,UC Sampdoria,191.0,right,32.0,0,11/10/2020,1.2
+Bosnia and Herzegovina,7,Amar Dedić,519184,Right-Back,18/08/2002,23,SL Benfica,180.0,right,28.0,1,29/03/2022,16.0
+Bosnia and Herzegovina,16,Amir Hadziahmetovic,293213,Defensive Midfield,08/03/1997,29,Hull City,179.0,right,36.0,0,04/09/2020,4.0
+Bosnia and Herzegovina,14,Ivan Šunjić,226097,Defensive Midfield,09/10/1996,29,Pafos FC,183.0,right,11.0,0,16/11/2024,2.0
+Bosnia and Herzegovina,17,Dzenis Burnic,251295,Defensive Midfield,22/05/1998,28,Karlsruher SC,182.0,left,20.0,0,03/06/2024,1.2
+Bosnia and Herzegovina,6,Benjamin Tahirović,787907,Central Midfield,03/03/2003,23,Bröndby IF,191.0,right,28.0,2,23/03/2023,4.5
+Bosnia and Herzegovina,8,Armin Gigovic,651269,Central Midfield,06/04/2002,24,BSC Young Boys,187.0,right,20.0,1,03/06/2024,2.5
+Bosnia and Herzegovina,13,Ivan Basic,620560,Central Midfield,30/04/2002,24,FC Astana,178.0,left,17.0,0,19/11/2023,1.5
+Bosnia and Herzegovina,15,Amar Memić,638990,Right Midfield,20/01/2001,25,FC Viktoria Plzen,176.0,right,13.0,1,21/03/2025,4.5
+Bosnia and Herzegovina,26,Ermin Mahmic,803049,Attacking Midfield,14/03/2005,21,FC Slovan Liberec,182.0,right,2.0,0,29/05/2026,5.0
+Bosnia and Herzegovina,19,Kerim Alajbegovic,929994,Left Winger,21/09/2007,18,Red Bull Salzburg,186.0,both,10.0,1,06/09/2025,22.0
+Bosnia and Herzegovina,20,Esmir Bajraktarevic,925862,Right Winger,10/03/2005,21,PSV Eindhoven,175.0,left,16.0,1,07/09/2024,8.0
+Bosnia and Herzegovina,10,Ermedin Demirovic,335457,Centre-Forward,25/03/1998,28,VfB Stuttgart,185.0,right,40.0,4,24/03/2021,22.0
+Bosnia and Herzegovina,23,Haris Tabakovic,203123,Centre-Forward,20/06/1994,31,Borussia Mönchengladbach,196.0,right,10.0,4,16/11/2023,3.5
+Bosnia and Herzegovina,25,Jovo Lukić,457738,Centre-Forward,28/11/1998,27,FC Universitatea Cluj,190.0,left,3.0,0,19/12/2021,2.2
+Bosnia and Herzegovina,9,Samed Bazdar,710969,Centre-Forward,31/01/2004,22,Jagiellonia Bialystok,189.0,right,13.0,1,16/11/2024,1.5
+Bosnia and Herzegovina,11,Edin Dzeko,28396,Centre-Forward,17/03/1986,40,FC Schalke 04,192.0,right,148.0,73,02/06/2007,1.0
+Brazil,1,Alisson,105470,Goalkeeper,02/10/1992,33,Liverpool FC,193.0,right,78.0,0,14/10/2015,15.0
+Brazil,23,Ederson,238223,Goalkeeper,17/08/1993,32,Fenerbahce,188.0,left,32.0,0,11/10/2017,10.0
+Brazil,12,Weverton,69400,Goalkeeper,13/12/1987,38,Grêmio Foot-Ball Porto Alegrense,189.0,right,11.0,0,26/01/2017,0.7000000000000001
+Brazil,3,Gabriel,435338,Centre-Back,19/12/1997,28,Arsenal FC,190.0,left,17.0,1,09/09/2023,75.0
+Brazil,14,Bremer,516716,Centre-Back,18/03/1997,29,Juventus FC,188.0,right,8.0,1,23/09/2022,35.0
+Brazil,4,Marquinhos,181767,Centre-Back,14/05/1994,32,Paris Saint-Germain,183.0,right,105.0,7,17/11/2013,28.0
+Brazil,24,Roger Ibañez,524481,Centre-Back,23/11/1998,27,Al-Ahli SFC,186.0,right,7.0,0,27/09/2022,18.0
+Brazil,15,Léo Pereira,288431,Centre-Back,31/01/1996,30,CR Flamengo,189.0,left,4.0,0,26/03/2026,12.0
+Brazil,13,Danilo,145707,Centre-Back,15/07/1991,34,CR Flamengo,184.0,right,70.0,1,15/09/2011,2.0
+Brazil,16,Douglas Santos,220793,Left-Back,22/03/1994,32,Zenit St. Petersburg,173.0,left,7.0,0,30/05/2016,7.5
+Brazil,6,Alex Sandro,79960,Left-Back,26/01/1991,35,CR Flamengo,180.0,left,45.0,2,10/11/2011,1.0
+Brazil,17,Fabinho,225693,Defensive Midfield,23/10/1993,32,Al-Ittihad Club,188.0,right,33.0,0,07/06/2015,12.0
+Brazil,5,Casemiro,16306,Defensive Midfield,23/02/1992,34,Manchester United,185.0,right,86.0,9,15/09/2011,6.0
+Brazil,8,Bruno Guimarães,520624,Central Midfield,16/11/1997,28,Newcastle United,182.0,right,43.0,3,18/11/2020,70.0
+Brazil,2,Éderson,607854,Central Midfield,07/07/1999,26,Atalanta BC,183.0,right,3.0,0,09/06/2024,45.0
+Brazil,18,Danilo,808509,Central Midfield,29/04/2001,25,Botafogo de Futebol e Regatas,177.0,left,4.0,2,26/03/2026,32.0
+Brazil,20,Lucas Paquetá,444523,Attacking Midfield,27/08/1997,28,CR Flamengo,183.0,left,63.0,13,08/09/2018,32.0
+Brazil,10,Neymar,68290,Attacking Midfield,05/02/1992,34,Santos FC,175.0,right,128.0,79,10/08/2010,8.0
+Brazil,7,Vinicius Junior,371998,Left Winger,12/07/2000,25,Real Madrid,176.0,right,49.0,9,11/09/2019,140.0
+Brazil,9,Matheus Cunha,517894,Left Winger,27/05/1999,27,Manchester United,183.0,right,23.0,1,03/09/2021,75.0
+Brazil,11,Raphinha,411295,Left Winger,14/12/1996,29,FC Barcelona,176.0,left,39.0,11,08/10/2021,70.0
+Brazil,22,Gabriel Martinelli,655488,Left Winger,18/06/2001,24,Arsenal FC,178.0,right,23.0,4,25/03/2022,45.0
+Brazil,26,Rayan,1012564,Right Winger,03/08/2006,19,AFC Bournemouth,187.0,left,2.0,1,01/04/2026,60.0
+Brazil,21,Luiz Henrique,800175,Right Winger,02/01/2001,25,Zenit St. Petersburg,182.0,left,15.0,2,07/09/2024,24.0
+Brazil,25,Igor Thiago,739443,Centre-Forward,26/06/2001,24,Brentford FC,190.0,right,4.0,2,26/03/2026,65.0
+Brazil,19,Endrick,971570,Centre-Forward,21/07/2006,19,Olympique Lyon,172.0,left,17.0,4,17/11/2023,40.0
+Morocco,1,Yassine Bounou,207834,Goalkeeper,05/04/1991,35,Al-Hilal SFC,192.0,left,90.0,0,14/08/2013,3.0
+Morocco,22,Ahmed Reda Tagnaouti,238997,Goalkeeper,05/04/1996,30,AS FAR Rabat,194.0,right,3.0,0,10/10/2017,1.0
+Morocco,12,Munir El Kajoui,97925,Goalkeeper,10/05/1989,37,Renaissance de Berkane,190.0,right,52.0,0,28/03/2015,0.6
+Morocco,18,Chadi Riad,689637,Centre-Back,17/06/2003,22,Crystal Palace,186.0,left,6.0,1,11/01/2024,15.0
+Morocco,14,Issa Diop,272622,Centre-Back,09/01/1997,29,Fulham FC,194.0,right,4.0,0,27/03/2026,8.0
+Morocco,25,Redouane Halhal,913660,Centre-Back,05/03/2003,23,KV Mechelen,189.0,right,3.0,0,31/03/2026,5.0
+Morocco,5,Marwane Saadane,210009,Centre-Back,17/01/1992,34,Al-Fateh SC,187.0,right,17.0,1,15/06/2015,0.4
+Morocco,26,Anass Salah-Eddine,485584,Left-Back,18/01/2002,24,PSV Eindhoven,181.0,left,9.0,0,14/11/2025,12.0
+Morocco,19,Youssef Belammari,518804,Left-Back,20/09/1998,27,Al Ahly FC,183.0,left,18.0,0,12/10/2024,1.2
+Morocco,2,Achraf Hakimi,398073,Right-Back,04/11/1998,27,Paris Saint-Germain,180.0,right,96.0,11,11/10/2016,80.0
+Morocco,3,Noussair Mazraoui,340456,Right-Back,14/11/1997,28,Manchester United,183.0,right,45.0,2,08/09/2018,18.0
+Morocco,13,Zakaria El Ouahdi,820474,Right-Back,31/12/2001,24,KRC Genk,171.0,right,3.0,0,09/06/2025,17.0
+Morocco,4,Sofyan Amrabat,287579,Defensive Midfield,21/08/1996,29,Real Betis Balompié,185.0,right,75.0,0,28/03/2017,10.0
+Morocco,6,Ayyoub Bouaddi,1097139,Central Midfield,02/10/2007,18,LOSC Lille,185.0,right,3.0,0,26/05/2026,50.0
+Morocco,24,Neil El Aynaoui,901019,Central Midfield,02/07/2001,24,AS Roma,185.0,right,16.0,2,05/09/2025,23.0
+Morocco,15,Samir El Mourabet,1130514,Central Midfield,06/10/2005,20,RC Strasbourg Alsace,187.0,left,4.0,0,27/03/2026,22.0
+Morocco,8,Azzedine Ounahi,593482,Central Midfield,19/04/2000,26,Girona FC,182.0,right,49.0,9,10/01/2022,10.0
+Morocco,11,Ismael Saibari,702869,Attacking Midfield,28/01/2001,25,PSV Eindhoven,185.0,right,30.0,9,12/09/2023,40.0
+Morocco,23,Bilal El Khannouss,654982,Attacking Midfield,10/05/2004,22,VfB Stuttgart,180.0,right,37.0,3,17/12/2022,35.0
+Morocco,9,Soufiane Rahimi,598506,Left Winger,02/06/1996,30,Al-Ain FC,180.0,right,37.0,12,18/01/2021,6.0
+Morocco,17,Amine Sbaï,851220,Left Winger,05/11/2000,25,Angers SCO,175.0,right,2.0,0,26/05/2026,4.0
+Morocco,10,Brahim Díaz,314678,Right Winger,03/08/1999,26,Real Madrid,170.0,both,26.0,14,22/03/2024,35.0
+Morocco,7,Chemsdine Talbi,743384,Right Winger,09/05/2005,21,Sunderland AFC,175.0,right,5.0,0,05/09/2025,25.0
+Morocco,16,Gessime Yassine,1151929,Right Winger,22/11/2005,20,RC Strasbourg Alsace,172.0,left,4.0,0,27/03/2026,12.0
+Morocco,21,Ayoube Amaimouni-Echghouyab,799993,Right Winger,30/11/2004,21,Eintracht Frankfurt,179.0,left,2.0,0,02/06/2026,10.0
+Morocco,20,Ayoub El Kaabi,521127,Centre-Forward,25/06/1993,32,Olympiacos Piraeus,182.0,left,71.0,35,13/01/2018,4.5
+Haiti,12,Alexandre Pierre,838947,Goalkeeper,25/02/2001,25,FC Sochaux-Montbéliard,190.0,right,15.0,0,04/06/2022,0.7000000000000001
+Haiti,1,Johny Placide,51035,Goalkeeper,29/01/1988,38,SC Bastia,181.0,right,81.0,0,12/11/2011,0.15
+Haiti,23,Josué Duverger,490369,Goalkeeper,27/04/2000,26,FC Cosmos Koblenz,187.0,left,6.0,0,21/11/2018,0.05
+Haiti,5,Hannes Delcroix,338635,Centre-Back,28/02/1999,27,FC Lugano,183.0,left,7.0,0,14/10/2025,2.0
+Haiti,22,Jean-Kévin Duverne,344864,Centre-Back,12/07/1997,28,KAA Gent,184.0,right,17.0,1,23/03/2024,2.0
+Haiti,4,Ricardo Adé,278145,Centre-Back,21/05/1990,36,LDU Quito,190.0,right,59.0,2,03/09/2016,0.3
+Haiti,3,Keeto Thermoncy,1061046,Centre-Back,29/03/2006,20,BSC Young Boys U21,179.0,right,1.0,0,10/10/2025,0.1
+Haiti,8,Martin Expérience,804885,Left-Back,09/03/1999,27,AS Nancy-Lorraine,178.0,left,21.0,0,02/07/2021,0.35000000000000003
+Haiti,13,Duke Lacroix,375472,Left-Back,14/10/1993,32,Colorado Springs Switchbacks FC,175.0,left,16.0,3,13/06/2023,0.125
+Haiti,2,Carlens Arcus,371686,Right-Back,28/06/1996,29,Angers SCO,180.0,right,53.0,1,03/09/2016,1.8
+Haiti,24,Wilguens Paugain,609691,Right-Back,24/08/2001,24,Zulte Waregem,180.0,right,8.0,0,22/03/2025,0.8
+Haiti,17,Danley Jean Jacques,628834,Defensive Midfield,20/05/2000,26,Philadelphia Union,182.0,right,30.0,6,25/03/2023,3.0
+Haiti,14,Leverton Pierre,552467,Defensive Midfield,09/03/1998,28,FC Vizela,181.0,right,33.0,0,12/06/2021,0.2
+Haiti,25,Dominique Simon,988188,Defensive Midfield,29/07/2000,25,FC Tatran Presov,178.0,right,2.0,0,03/06/2026,0.2
+Haiti,6,Carl Sainté,718244,Defensive Midfield,09/08/2002,23,El Paso Locomotive FC,182.0,right,26.0,0,27/03/2022,0.125
+Haiti,26,Woodensky Pierre,1017735,Defensive Midfield,30/12/2004,21,Violette Athletic Club,177.0,right,1.0,0,31/03/2026,0.1
+Haiti,10,Jean-Ricner Bellegarde,450050,Central Midfield,27/06/1998,27,Wolverhampton Wanderers,170.0,right,10.0,0,06/09/2025,16.0
+Haiti,7,Derrick Etienne Jr.,354763,Left Winger,25/11/1996,29,Toronto FC,178.0,right,48.0,8,09/11/2016,0.8
+Haiti,15,Ruben Providence,536520,Left Winger,07/07/2001,24,Almere City FC,178.0,right,15.0,3,22/03/2025,0.3
+Haiti,21,Josué Casimir,763182,Right Winger,24/09/2001,24,AJ Auxerre,178.0,right,7.0,0,10/10/2025,3.0
+Haiti,11,Louicius Deedson,646108,Right Winger,11/02/2001,25,FC Dallas,178.0,left,32.0,10,25/03/2021,1.2
+Haiti,18,Wilson Isidor,494237,Centre-Forward,27/08/2000,25,Sunderland AFC,184.0,right,4.0,2,29/03/2026,18.0
+Haiti,16,Lenny Joseph,815359,Centre-Forward,12/10/2000,25,Ferencvárosi TC,182.0,right,2.0,1,03/06/2026,2.0
+Haiti,20,Frantzdy Pierrot,492955,Centre-Forward,29/03/1995,31,Caykur Rizespor,194.0,right,51.0,34,11/09/2018,1.5
+Haiti,9,Duckens Nazon,345763,Centre-Forward,07/04/1994,32,Esteghlal FC,181.0,right,78.0,44,14/11/2014,0.8
+Haiti,19,Yassin Fortuné,342878,Centre-Forward,30/01/1999,27,FC Vizela,186.0,right,4.0,0,06/09/2025,0.3
+Scotland,1,Angus Gunn,201574,Goalkeeper,22/01/1996,30,Nottingham Forest,196.0,right,22.0,0,25/03/2023,1.0
+Scotland,12,Liam Kelly,208772,Goalkeeper,23/01/1996,30,Rangers FC,184.0,right,3.0,0,17/10/2023,0.8
+Scotland,21,Craig Gordon,12589,Goalkeeper,31/12/1982,43,Heart of Midlothian FC,193.0,left,84.0,0,30/05/2004,0.05
+Scotland,26,Scott McKenna,255906,Centre-Back,12/11/1996,29,GNK Dinamo Zagreb,189.0,left,50.0,1,23/03/2018,4.0
+Scotland,13,Jack Hendry,363223,Centre-Back,07/05/1995,31,Al-Ettifaq FC,192.0,right,38.0,3,27/03/2018,2.5
+Scotland,15,John Souttar,235767,Centre-Back,25/09/1996,29,Rangers FC,186.0,right,24.0,2,07/09/2018,2.0
+Scotland,16,Dominic Hyam,263268,Centre-Back,20/12/1995,30,Wrexham AFC,188.0,right,4.0,0,17/06/2023,2.0
+Scotland,5,Grant Hanley,121385,Centre-Back,20/11/1991,34,Hibernian FC,188.0,right,68.0,2,25/05/2011,0.2
+Scotland,6,Kieran Tierney,300716,Left-Back,05/06/1997,29,Celtic FC,180.0,left,56.0,2,29/03/2016,8.0
+Scotland,3,Andrew Robertson,234803,Left-Back,11/03/1994,32,Liverpool FC,178.0,left,94.0,4,05/03/2014,7.0
+Scotland,2,Aaron Hickey,591949,Right-Back,10/06/2002,24,Brentford FC,185.0,both,21.0,0,24/03/2022,16.0
+Scotland,22,Nathan Patterson,424015,Right-Back,16/10/2001,24,Everton FC,183.0,right,26.0,1,06/06/2021,10.0
+Scotland,24,Anthony Ralston,388171,Right-Back,16/11/1998,27,Celtic FC,178.0,right,27.0,1,15/11/2021,1.5
+Scotland,4,Scott McTominay,315969,Central Midfield,08/12/1996,29,SSC Napoli,193.0,right,70.0,15,23/03/2018,40.0
+Scotland,19,Lewis Ferguson,428563,Central Midfield,24/08/1999,26,Bologna FC 1909,181.0,right,24.0,1,01/09/2021,14.0
+Scotland,7,John McGinn,193116,Central Midfield,18/10/1994,31,Aston Villa,178.0,left,86.0,20,29/03/2016,13.0
+Scotland,11,Ryan Christie,188077,Central Midfield,22/02/1995,31,AFC Bournemouth,178.0,left,68.0,10,09/11/2017,8.0
+Scotland,8,Tyler Fletcher,1049911,Central Midfield,19/03/2007,19,Manchester United U21,183.0,right,2.0,0,30/05/2026,1.5
+Scotland,23,Kenny McLean,126600,Central Midfield,08/01/1992,34,Norwich City,183.0,left,57.0,3,24/03/2016,0.4
+Scotland,25,Findlay Curtis,1082993,Left Winger,09/06/2006,20,Rangers FC,180.0,right,3.0,1,28/03/2026,2.0
+Scotland,17,Ben Gannon-Doak,719673,Right Winger,11/11/2005,20,AFC Bournemouth,173.0,right,14.0,1,05/09/2024,15.0
+Scotland,18,George Hirst,420808,Centre-Forward,15/02/1999,27,Ipswich Town,191.0,right,10.0,1,20/03/2025,10.0
+Scotland,10,Ché Adams,346779,Centre-Forward,13/07/1996,29,Torino FC,175.0,right,47.0,13,25/03/2021,5.0
+Scotland,20,Lawrence Shankland,225744,Centre-Forward,10/08/1995,30,Heart of Midlothian FC,185.0,right,20.0,7,10/10/2019,3.0
+Scotland,14,Ross Stewart,447995,Centre-Forward,11/07/1996,29,Southampton FC,188.0,right,3.0,0,08/06/2022,2.5
+Scotland,9,Lyndon Dykes,347138,Centre-Forward,07/10/1995,30,Charlton Athletic,188.0,right,51.0,10,04/09/2020,0.8
+United States,1,Matt Turner,425306,Goalkeeper,24/06/1994,31,New England Revolution,190.0,right,54.0,0,01/02/2021,2.5
+United States,25,Chris Brady,765504,Goalkeeper,03/03/2004,22,Chicago Fire FC,193.0,right,1.0,0,31/05/2026,2.5
+United States,24,Matt Freese,500309,Goalkeeper,02/09/1998,27,New York City FC,198.0,right,15.0,0,07/06/2025,2.0
+United States,3,Chris Richards,578539,Centre-Back,28/03/2000,26,Crystal Palace,189.0,right,36.0,3,16/11/2020,28.0
+United States,22,Mark McKenzie,429259,Centre-Back,25/02/1999,27,FC Toulouse,186.0,right,29.0,0,01/02/2020,7.0
+United States,6,Auston Trusty,389253,Centre-Back,12/08/1998,27,Celtic FC,190.0,left,8.0,0,25/03/2023,6.0
+United States,12,Miles Robinson,468022,Centre-Back,14/03/1997,29,FC Cincinnati,187.0,right,40.0,3,07/09/2019,3.5
+United States,13,Tim Ream,145466,Centre-Back,05/10/1987,38,Charlotte FC,186.0,left,82.0,1,17/11/2010,0.15
+United States,5,Antonee Robinson,349701,Left-Back,08/08/1997,28,Fulham FC,183.0,left,54.0,5,29/05/2018,22.0
+United States,2,Sergiño Dest,361104,Right-Back,03/11/2000,25,PSV Eindhoven,173.0,right,39.0,3,07/09/2019,18.0
+United States,23,Joe Scally,504153,Right-Back,31/12/2002,23,Borussia Mönchengladbach,184.0,right,26.0,0,02/06/2022,7.0
+United States,16,Alex Freeman,985806,Right-Back,09/08/2004,21,Villarreal CF,188.0,right,17.0,2,07/06/2025,3.5
+United States,4,Tyler Adams,332705,Defensive Midfield,14/02/1999,27,AFC Bournemouth,175.0,right,54.0,2,14/11/2017,25.0
+United States,8,Weston McKennie,332697,Central Midfield,28/08/1998,27,Juventus FC,180.0,right,66.0,12,14/11/2017,30.0
+United States,14,Sebastian Berhalter,734761,Central Midfield,10/05/2001,25,Vancouver Whitecaps FC,175.0,right,13.0,1,11/06/2025,8.0
+United States,15,Cristian Roldán,354792,Central Midfield,03/06/1995,31,Seattle Sounders FC,173.0,right,47.0,0,13/07/2017,3.5
+United States,21,Timothy Weah,370846,Right Midfield,22/02/2000,26,Olympique Marseille,183.0,right,51.0,7,28/03/2018,20.0
+United States,17,Malik Tillman,467437,Attacking Midfield,28/05/2002,24,Bayer 04 Leverkusen,187.0,right,30.0,3,02/06/2022,30.0
+United States,11,Brenden Aaronson,393323,Attacking Midfield,22/10/2000,25,Leeds United,177.0,right,58.0,9,01/02/2020,22.0
+United States,7,Giovanni Reyna,504215,Attacking Midfield,13/11/2002,23,Borussia Mönchengladbach,187.0,right,38.0,9,12/11/2020,4.0
+United States,18,Max Arfsten,993063,Left Winger,19/04/2001,25,Columbus Crew,185.0,left,20.0,1,18/01/2025,5.0
+United States,10,Christian Pulisic,315779,Right Winger,18/09/1998,27,AC Milan,177.0,right,86.0,33,30/03/2016,40.0
+United States,26,Álex Zendejas,351505,Right Winger,07/02/1998,28,CF América,167.0,left,14.0,2,26/01/2023,10.0
+United States,20,Folarin Balogun,503770,Centre-Forward,03/07/2001,24,AS Monaco,179.0,right,27.0,9,16/06/2023,40.0
+United States,9,Ricardo Pepi,627207,Centre-Forward,09/01/2003,23,PSV Eindhoven,185.0,right,37.0,13,09/09/2021,30.0
+United States,19,Haji Wright,315291,Centre-Forward,27/03/1998,28,Coventry City,191.0,right,20.0,7,02/06/2022,16.0
+Paraguay,12,Orlando Gill,643259,Goalkeeper,11/06/2000,26,CA San Lorenzo de Almagro,190.0,left,6.0,0,10/09/2025,6.0
+Paraguay,22,Gastón Olveira,301722,Goalkeeper,21/04/1993,33,Olimpia Asunción,191.0,right,1.0,0,27/03/2026,0.5
+Paraguay,1,Roberto Fernández,107318,Goalkeeper,29/03/1988,38,Club Cerro Porteño,191.0,right,30.0,0,14/08/2013,0.1
+Paraguay,3,Omar Alderete,353032,Centre-Back,26/12/1996,29,Sunderland AFC,190.0,left,36.0,3,20/11/2018,13.0
+Paraguay,15,Gustavo Gómez,215390,Centre-Back,06/05/1993,33,Sociedade Esportiva Palmeiras,185.0,right,89.0,4,07/09/2013,3.5
+Paraguay,13,José Canale,402627,Centre-Back,20/07/1996,29,CA Lanús,192.0,left,2.0,0,27/03/2026,2.2
+Paraguay,6,Júnior Alonso,273000,Centre-Back,09/02/1993,33,Clube Atlético Mineiro,185.0,left,71.0,3,11/10/2013,1.5
+Paraguay,5,Fabián Balbuena,285548,Centre-Back,23/08/1991,34,Grêmio Foot-Ball Porto Alegrense,188.0,right,47.0,2,01/04/2015,0.9
+Paraguay,2,Gustavo Velázquez,389399,Centre-Back,17/04/1991,35,Club Cerro Porteño,189.0,right,13.0,1,08/06/2024,0.4
+Paraguay,26,Alexandro Maidana,1371519,Left-Back,26/07/2005,20,CA Talleres,173.0,left,2.0,1,27/03/2026,2.5
+Paraguay,4,Juan José Cáceres,756494,Right-Back,01/06/2000,26,Dynamo Moscow,187.0,right,17.0,0,18/06/2023,5.0
+Paraguay,14,Andrés Cubas,323872,Defensive Midfield,22/05/1996,30,Vancouver Whitecaps FC,166.0,right,33.0,0,19/11/2019,4.5
+Paraguay,20,Braian Ojeda,491596,Defensive Midfield,27/06/2000,25,Orlando City SC,173.0,right,17.0,0,02/09/2021,3.5
+Paraguay,8,Diego Gómez,996897,Central Midfield,27/03/2003,23,Brighton & Hove Albion,183.0,right,24.0,3,01/09/2022,25.0
+Paraguay,16,Damián Bobadilla,861852,Central Midfield,11/07/2001,24,São Paulo Futebol Clube,180.0,right,19.0,1,12/06/2024,6.0
+Paraguay,23,Matías Galarza,661269,Central Midfield,11/02/2002,24,Atlanta United FC,175.0,left,15.0,3,01/09/2022,3.0
+Paraguay,19,Julio Enciso,660867,Attacking Midfield,23/01/2004,22,RC Strasbourg Alsace,168.0,right,32.0,4,15/06/2021,25.0
+Paraguay,11,Mauricio,678439,Attacking Midfield,22/06/2001,24,Sociedade Esportiva Palmeiras,175.0,left,3.0,0,27/03/2026,15.0
+Paraguay,17,Kaku,355817,Attacking Midfield,11/01/1995,31,Al-Ain FC,165.0,left,34.0,6,12/06/2018,4.5
+Paraguay,24,Gustavo Caballero,891672,Left Winger,21/09/2001,24,Portsmouth FC,189.0,right,2.0,1,27/03/2026,1.0
+Paraguay,10,Miguel Almirón,272999,Right Winger,10/02/1994,32,Atlanta United FC,178.0,left,76.0,10,05/09/2015,7.0
+Paraguay,7,Ramón Sosa,745191,Second Striker,31/08/1999,26,Sociedade Esportiva Palmeiras,178.0,right,29.0,1,20/11/2022,10.0
+Paraguay,25,Isidro Pitta,675178,Centre-Forward,14/08/1999,26,Red Bull Bragantino,185.0,right,5.0,0,07/09/2024,7.5
+Paraguay,18,Álex Arce,970518,Centre-Forward,16/06/1995,30,CS Independiente Rivadavia,188.0,right,15.0,1,08/06/2024,3.5
+Paraguay,9,Antonio Sanabria,234523,Centre-Forward,04/03/1996,30,US Cremonese,180.0,right,48.0,7,14/08/2013,1.8
+Paraguay,21,Gabriel Ávalos,358418,Centre-Forward,12/10/1990,35,CA Independiente,185.0,right,23.0,2,04/06/2021,0.75
+Australia,1,Mathew Ryan,128969,Goalkeeper,08/04/1992,34,Levante UD,184.0,right,104.0,0,05/12/2012,1.8
+Australia,18,Patrick Beach,983578,Goalkeeper,06/08/2003,22,Melbourne City FC,189.0,left,2.0,0,15/11/2025,1.0
+Australia,12,Paul Izzo,181921,Goalkeeper,06/01/1995,31,Randers FC,184.0,right,4.0,0,05/09/2025,0.5
+Australia,3,Alessandro Circati,867137,Centre-Back,10/10/2003,22,Parma Calcio 1913,191.0,right,13.0,1,17/10/2023,12.0
+Australia,25,Lucas Herrington,1279984,Centre-Back,05/09/2007,18,Colorado Rapids,193.0,right,4.0,0,27/03/2026,4.5
+Australia,19,Harry Souttar,298091,Centre-Back,22/10/1998,27,Leicester City,198.0,right,38.0,11,10/10/2019,3.5
+Australia,21,Cameron Burgess,255788,Centre-Back,21/10/1995,30,Swansea City,194.0,left,27.0,0,10/09/2023,1.5
+Australia,2,Milos Degenek,187353,Centre-Back,28/04/1994,32,APOEL Nicosia,187.0,right,57.0,1,27/05/2016,0.45
+Australia,5,Jordan Bos,855731,Left-Back,29/10/2002,23,Feyenoord Rotterdam,180.0,left,27.0,4,28/03/2023,12.0
+Australia,16,Aziz Behich,136834,Left-Back,16/12/1990,35,Melbourne City FC,170.0,left,84.0,3,14/11/2012,0.25
+Australia,4,Jacob Italiano,545810,Right-Back,30/07/2001,24,Grazer AK 1902,177.0,both,5.0,0,11/10/2025,0.6
+Australia,6,Jason Geria,185175,Right-Back,10/05/1993,33,Albirex Niigata,181.0,right,14.0,0,04/06/2016,0.35000000000000003
+Australia,13,Aiden O'Neill,385918,Defensive Midfield,04/07/1998,27,New York City FC,180.0,right,31.0,0,24/03/2023,3.0
+Australia,15,Kai Trewin,691326,Defensive Midfield,18/05/2001,25,New York City FC,183.0,right,6.0,0,15/11/2025,1.8
+Australia,24,Paul Okon-Engstler,1064377,Defensive Midfield,24/01/2005,21,Sydney FC,185.0,left,6.0,0,15/11/2025,1.2
+Australia,14,Cammy Devlin,399162,Central Midfield,07/06/1998,28,Heart of Midlothian FC,170.0,right,5.0,0,25/09/2022,2.0
+Australia,8,Connor Metcalfe,522223,Central Midfield,05/11/1999,26,FC St. Pauli,183.0,left,36.0,1,07/06/2021,1.5
+Australia,22,Jackson Irvine,192557,Central Midfield,07/03/1993,33,FC St. Pauli,189.0,right,82.0,14,15/10/2013,1.0
+Australia,10,Ajdin Hrustic,265625,Central Midfield,05/07/1996,29,Heracles Almelo,180.0,left,37.0,4,13/06/2017,0.6
+Australia,20,Cristian Volpato,746891,Attacking Midfield,15/11/2003,22,US Sassuolo,187.0,left,1.0,0,06/06/2026,10.0
+Australia,23,Nishan Velupillay,888140,Left Winger,07/05/2001,25,Melbourne Victory,181.0,right,7.0,3,10/10/2024,0.65
+Australia,11,Awer Mabil,255729,Left Winger,15/09/1995,30,CD Castellón,178.0,right,38.0,10,15/10/2018,0.5
+Australia,7,Mathew Leckie,126214,Left Winger,04/02/1991,35,Melbourne City FC,181.0,right,81.0,14,14/11/2012,0.3
+Australia,17,Nestory Irankunda,956920,Right Winger,09/02/2006,20,Watford FC,175.0,right,15.0,5,06/06/2024,8.0
+Australia,9,Mohamed Touré,742770,Centre-Forward,26/03/2004,22,Norwich City,186.0,right,10.0,2,13/10/2023,8.0
+Australia,26,Tete Yengi,849429,Centre-Forward,28/11/2000,25,Machida Zelvia,197.0,right,1.0,1,06/06/2026,0.45
+Turkey,23,Uğurcan Çakır,292199,Goalkeeper,05/04/1996,30,Galatasaray,191.0,right,39.0,0,30/05/2019,15.0
+Turkey,12,Altay Bayındır,336077,Goalkeeper,14/04/1998,28,Manchester United,198.0,right,12.0,0,27/05/2021,5.0
+Turkey,1,Mert Günok,51894,Goalkeeper,01/03/1989,37,Fenerbahce,196.0,right,37.0,0,24/05/2012,0.5
+Turkey,15,Ozan Kabak,361260,Centre-Back,25/03/2000,26,TSG 1899 Hoffenheim,187.0,right,30.0,2,17/11/2019,15.0
+Turkey,3,Merih Demiral,340879,Centre-Back,05/03/1998,28,Al-Ahli SFC,190.0,right,63.0,6,20/11/2018,12.0
+Turkey,14,Abdülkerim Bardakcı,199316,Centre-Back,07/09/1994,31,Galatasaray,185.0,left,27.0,2,16/06/2023,6.5
+Turkey,4,Çağlar Söyüncü,320141,Centre-Back,23/05/1996,30,Fenerbahce,185.0,both,60.0,2,24/03/2016,3.5
+Turkey,25,Samet Akaydin,295024,Centre-Back,13/03/1994,32,Caykur Rizespor,190.0,right,19.0,1,19/11/2022,1.2
+Turkey,20,Ferdi Kadıoğlu,369316,Left-Back,07/10/1999,26,Brighton & Hove Albion,174.0,right,30.0,2,04/06/2022,35.0
+Turkey,13,Eren Elmalı,616894,Left-Back,07/07/2000,25,Galatasaray,181.0,left,23.0,0,07/06/2022,5.0
+Turkey,2,Zeki Çelik,251075,Right-Back,17/02/1997,29,AS Roma,180.0,right,61.0,3,05/06/2018,14.0
+Turkey,18,Mert Müldür,353922,Right-Back,03/04/1999,27,Fenerbahce,184.0,right,45.0,3,11/10/2018,7.0
+Turkey,10,Hakan Çalhanoğlu,126414,Defensive Midfield,08/02/1994,32,Inter Milan,178.0,right,106.0,22,06/09/2013,16.0
+Turkey,16,İsmail Yüksek,613725,Defensive Midfield,26/01/1999,27,Fenerbahce,183.0,right,32.0,1,22/09/2022,15.0
+Turkey,5,Salih Özcan,244940,Defensive Midfield,11/01/1998,28,Borussia Dortmund,182.0,right,30.0,1,29/03/2022,3.5
+Turkey,22,Kaan Ayhan,119031,Defensive Midfield,10/11/1994,31,Galatasaray,185.0,right,73.0,5,31/08/2016,1.5
+Turkey,6,Orkun Kökçü,454567,Central Midfield,29/12/2000,25,Besiktas JK,175.0,both,50.0,4,06/09/2020,25.0
+Turkey,8,Arda Güler,861410,Attacking Midfield,25/02/2005,21,Real Madrid,175.0,left,30.0,6,19/11/2022,90.0
+Turkey,26,Can Uzun,816585,Attacking Midfield,11/11/2005,20,Eintracht Frankfurt,186.0,right,6.0,1,22/03/2024,45.0
+Turkey,11,Kenan Yıldız,845654,Left Winger,04/05/2005,21,Juventus FC,187.0,both,28.0,5,12/10/2023,75.0
+Turkey,21,Barış Alper Yılmaz,541537,Left Winger,23/05/2000,26,Galatasaray,186.0,right,35.0,4,13/11/2021,30.0
+Turkey,7,Kerem Aktürkoğlu,382528,Left Winger,21/10/1998,27,Fenerbahce,172.0,right,52.0,15,27/05/2021,20.0
+Turkey,19,Yunus Akgün,396908,Right Winger,07/07/2000,25,Galatasaray,173.0,left,19.0,4,04/06/2022,18.0
+Turkey,24,Oğuz Aydın,563749,Right Winger,27/10/2000,25,Fenerbahce,183.0,right,11.0,0,04/06/2024,7.0
+Turkey,17,İrfan Can Kahveci,216603,Right Winger,15/07/1995,30,Kasimpasa,180.0,left,47.0,6,23/03/2018,3.0
+Turkey,9,Deniz Gül,1063292,Centre-Forward,02/07/2004,21,FC Porto,192.0,right,8.0,2,20/03/2025,5.0
+Germany,21,Alexander Nübel,195778,Goalkeeper,30/09/1996,29,VfB Stuttgart,193.0,right,3.0,0,11/10/2024,12.0
+Germany,1,Manuel Neuer,17259,Goalkeeper,27/03/1986,40,Bayern Munich,193.0,right,124.0,0,02/06/2009,4.0
+Germany,12,Oliver Baumann,55089,Goalkeeper,02/06/1990,36,TSG 1899 Hoffenheim,187.0,right,13.0,0,14/10/2024,2.5
+Germany,15,Nico Schlotterbeck,388198,Centre-Back,01/12/1999,26,Borussia Dortmund,191.0,left,27.0,0,26/03/2022,55.0
+Germany,24,Malick Thiaw,521964,Centre-Back,08/08/2001,24,Newcastle United,194.0,right,5.0,0,16/06/2023,45.0
+Germany,4,Jonathan Tah,196357,Centre-Back,11/02/1996,30,Bayern Munich,195.0,right,47.0,1,26/03/2016,28.0
+Germany,3,Waldemar Anton,193004,Centre-Back,20/07/1996,29,Borussia Dortmund,189.0,right,13.0,0,23/03/2024,18.0
+Germany,2,Antonio Rüdiger,86202,Centre-Back,03/03/1993,33,Real Madrid,190.0,right,82.0,3,13/05/2014,6.0
+Germany,18,Nathaniel Brown,691892,Left-Back,16/06/2003,22,Eintracht Frankfurt,176.0,left,5.0,0,10/10/2025,40.0
+Germany,22,David Raum,318204,Left-Back,22/04/1998,28,RB Leipzig,181.0,left,37.0,1,05/09/2021,25.0
+Germany,5,Aleksandar Pavlovic,792380,Defensive Midfield,03/05/2004,22,Bayern Munich,188.0,both,11.0,1,03/06/2024,90.0
+Germany,16,Angelo Stiller,443710,Defensive Midfield,04/04/2001,25,VfB Stuttgart,183.0,left,8.0,0,07/09/2024,45.0
+Germany,6,Joshua Kimmich,161056,Defensive Midfield,08/02/1995,31,Bayern Munich,177.0,right,110.0,10,29/05/2016,35.0
+Germany,23,Felix Nmecha,406640,Central Midfield,10/10/2000,25,Borussia Dortmund,190.0,right,8.0,1,28/03/2023,50.0
+Germany,25,Assan Ouédraogo,897424,Central Midfield,09/05/2006,20,RB Leipzig,191.0,right,1.0,1,17/11/2025,28.0
+Germany,20,Nadiem Amiri,232454,Central Midfield,27/10/1996,29,1.FSV Mainz 05,180.0,right,11.0,1,09/10/2019,17.0
+Germany,8,Leon Goretzka,153084,Central Midfield,06/02/1995,31,Bayern Munich,189.0,right,70.0,15,13/05/2014,12.0
+Germany,13,Pascal Groß,82873,Central Midfield,15/06/1991,34,Brighton & Hove Albion,181.0,right,18.0,1,09/09/2023,2.5
+Germany,10,Jamal Musiala,580195,Attacking Midfield,26/02/2003,23,Bayern Munich,184.0,right,42.0,9,25/03/2021,100.0
+Germany,17,Florian Wirtz,598577,Attacking Midfield,03/05/2003,23,Liverpool FC,177.0,right,41.0,11,02/09/2021,100.0
+Germany,9,Jamie Leweling,518505,Right Winger,26/02/2001,25,VfB Stuttgart,185.0,both,5.0,1,14/10/2024,40.0
+Germany,19,Leroy Sané,192565,Right Winger,11/01/1996,30,Galatasaray,183.0,left,76.0,17,13/11/2015,20.0
+Germany,7,Kai Havertz,309400,Centre-Forward,11/06/1999,27,Arsenal FC,193.0,left,58.0,22,09/09/2018,55.0
+Germany,11,Nick Woltemade,455661,Centre-Forward,14/02/2002,24,Newcastle United,198.0,right,11.0,4,04/06/2025,55.0
+Germany,14,Maximilian Beier,578392,Centre-Forward,17/10/2002,23,Borussia Dortmund,185.0,right,9.0,0,03/06/2024,40.0
+Germany,26,Deniz Undav,339314,Centre-Forward,19/07/1996,29,VfB Stuttgart,179.0,both,9.0,6,23/03/2024,22.0
+Curacao,1,Eloy Room,79294,Goalkeeper,06/02/1989,37,Miami FC,190.0,right,69.0,0,11/06/2015,0.15
+Curacao,26,Trevor Doornbusch,390814,Goalkeeper,06/07/1999,26,VVV-Venlo,188.0,right,8.0,0,13/06/2023,0.05
+Curacao,25,Tyrick Bodak,663961,Goalkeeper,15/05/2002,24,SC Telstar,190.0,right,4.0,0,09/10/2021,0.025
+Curacao,18,Armando Obispo,339337,Centre-Back,05/03/1999,27,PSV Eindhoven,185.0,left,6.0,0,11/10/2025,4.0
+Curacao,23,Riechedly Bazoer,216443,Centre-Back,12/10/1996,29,Konyaspor,184.0,right,5.0,0,06/09/2025,1.5
+Curacao,24,Deveron Fonville,708989,Centre-Back,16/05/2003,23,NEC Nijmegen,188.0,left,2.0,0,30/05/2026,1.5
+Curacao,4,Roshon van Eijma,401029,Centre-Back,09/06/1998,28,RKC Waalwijk,186.0,right,27.0,1,25/03/2021,0.375
+Curacao,3,Juriën Gaari,328455,Centre-Back,23/12/1993,32,Abha Club,183.0,right,59.0,1,06/10/2016,0.35000000000000003
+Curacao,5,Sherel Floranus,315211,Left-Back,23/08/1998,27,PEC Zwolle,181.0,right,26.0,0,26/03/2023,0.8
+Curacao,2,Shurandy Sambo,412937,Right-Back,19/08/2001,24,Sparta Rotterdam,174.0,right,8.0,0,06/09/2025,1.3
+Curacao,20,Joshua Brenet,207006,Right-Back,20/03/1994,32,Kayserispor,181.0,right,17.0,2,06/06/2024,1.0
+Curacao,8,Livano Comenencia,626764,Right-Back,03/02/2004,22,FC Zürich,185.0,right,19.0,2,11/10/2024,0.5
+Curacao,22,Kevin Felida,433933,Defensive Midfield,11/11/1999,26,FC Den Bosch,174.0,right,19.0,1,09/06/2021,0.4
+Curacao,6,Godfried Roemeratoe,393241,Defensive Midfield,19/08/1999,26,RKC Waalwijk,178.0,right,28.0,1,26/03/2023,0.35000000000000003
+Curacao,7,Juninho Bacuna,348863,Central Midfield,07/08/1997,28,FC Volendam,178.0,right,49.0,14,08/09/2019,1.7
+Curacao,10,Leandro Bacuna,126014,Central Midfield,21/08/1991,34,Igdir FK,180.0,right,70.0,16,24/03/2016,0.25
+Curacao,13,Tyrese Noslin,708005,Right Midfield,11/09/2002,23,SC Telstar,182.0,right,7.0,1,06/09/2025,0.75
+Curacao,21,Tahith Chong,344830,Attacking Midfield,04/12/1999,26,Sheffield United,185.0,left,6.0,3,06/09/2025,3.5
+Curacao,16,Jearl Margaritha,538958,Left Winger,10/04/2000,26,SK Beveren,181.0,right,22.0,5,08/09/2023,1.0
+Curacao,11,Jeremy Antonisse,594273,Left Winger,29/03/2002,24,AE Kifisia,164.0,right,26.0,4,25/03/2021,0.8
+Curacao,14,Kenji Gorré,374889,Left Winger,29/09/1994,31,Maccabi Haifa,174.0,right,37.0,6,26/06/2019,0.6
+Curacao,12,Sontje Hansen,485582,Right Winger,18/05/2002,24,Middlesbrough FC,176.0,right,6.0,1,11/10/2025,3.5
+Curacao,15,Ar'jany Martha,572519,Right Winger,04/09/2003,22,Rotherham United,180.0,left,8.0,2,06/09/2024,0.7000000000000001
+Curacao,17,Brandley Kuwas,232219,Right Winger,19/09/1992,33,FC Volendam,181.0,left,34.0,2,11/09/2018,0.25
+Curacao,19,Gervane Kastaneer,240752,Centre-Forward,09/06/1996,30,Terengganu FC,189.0,right,29.0,9,12/10/2018,0.225
+Curacao,9,Jürgen Locadia,166240,Centre-Forward,07/11/1993,32,Miami FC,193.0,right,13.0,1,13/06/2023,0.2
+Ivory Coast,1,Yahia Fofana,418651,Goalkeeper,21/08/2000,25,Caykur Rizespor,194.0,right,34.0,0,09/09/2023,5.0
+Ivory Coast,23,Alban Lafont,357117,Goalkeeper,23/01/1999,27,Panathinaikos,196.0,right,4.0,0,10/10/2025,3.0
+Ivory Coast,16,Mohamed Koné,911985,Goalkeeper,07/03/2002,24,Royal Charleroi SC,186.0,right,,0,31/03/2026,2.0
+Ivory Coast,2,Ousmane Diomande,974982,Centre-Back,04/12/2003,22,Sporting CP,190.0,right,14.0,0,09/09/2023,42.0
+Ivory Coast,21,Evan Ndicka,371149,Centre-Back,20/08/1999,26,AS Roma,192.0,left,27.0,0,09/09/2023,35.0
+Ivory Coast,5,Wilfried Singo,648779,Centre-Back,25/12/2000,25,Galatasaray,182.0,right,33.0,1,05/06/2021,23.0
+Ivory Coast,20,Emmanuel Agbadou,683895,Centre-Back,17/06/1997,28,Besiktas JK,185.0,right,21.0,2,08/10/2021,16.0
+Ivory Coast,7,Odilon Kossounou,644771,Centre-Back,04/01/2001,25,Atalanta BC,191.0,right,35.0,0,08/10/2020,15.0
+Ivory Coast,13,Christopher Operi,469976,Left-Back,29/04/1997,29,Basaksehir FK,183.0,left,12.0,0,07/06/2024,4.0
+Ivory Coast,3,Ghislain Konan,422850,Left-Back,27/12/1995,30,Gil Vicente FC,176.0,left,53.0,0,04/06/2017,3.0
+Ivory Coast,17,Guéla Doué,711980,Right-Back,17/10/2002,23,RC Strasbourg Alsace,187.0,right,20.0,3,23/03/2024,20.0
+Ivory Coast,18,Ibrahim Sangaré,375885,Defensive Midfield,02/12/1997,28,Nottingham Forest,191.0,right,54.0,11,30/11/2014,20.0
+Ivory Coast,4,Jean Michaël Seri,178614,Defensive Midfield,19/07/1991,34,NK Maribor,168.0,right,63.0,4,06/09/2015,0.1
+Ivory Coast,26,Christ Inao Oulaï,1279526,Central Midfield,06/04/2006,20,Trabzonspor,173.0,right,9.0,0,14/11/2025,23.0
+Ivory Coast,8,Franck Kessié,294808,Central Midfield,19/12/1996,29,Al-Ahli SFC,183.0,right,100.0,14,06/09/2014,12.0
+Ivory Coast,6,Seko Fofana,182893,Central Midfield,07/05/1995,31,FC Porto,185.0,right,32.0,7,11/11/2017,8.0
+Ivory Coast,11,Yan Diomande,1390649,Left Winger,14/11/2006,19,RB Leipzig,180.0,right,10.0,3,10/10/2025,90.0
+Ivory Coast,24,Bazoumana Touré,1067904,Left Winger,02/03/2006,20,TSG 1899 Hoffenheim,178.0,left,6.0,2,10/10/2025,40.0
+Ivory Coast,10,Simon Adingra,658536,Left Winger,01/01/2002,24,AS Monaco,175.0,right,29.0,5,17/06/2023,22.0
+Ivory Coast,25,Parfait Guiagon,624913,Left Winger,22/02/2001,25,Royal Charleroi SC,165.0,right,5.0,0,11/06/2025,5.0
+Ivory Coast,15,Amad Diallo,536835,Right Winger,11/07/2002,23,Manchester United,173.0,left,19.0,6,26/03/2021,45.0
+Ivory Coast,22,Evann Guessand,500689,Right Winger,01/07/2001,24,Crystal Palace,188.0,right,21.0,4,11/06/2024,25.0
+Ivory Coast,19,Nicolas Pépé,343052,Right Winger,29/05/1995,31,Villarreal CF,183.0,left,53.0,12,15/11/2016,6.0
+Ivory Coast,9,Ange-Yoan Bonny,827734,Centre-Forward,25/10/2003,22,Inter Milan,189.0,right,1.0,0,04/06/2026,35.0
+Ivory Coast,12,Elye Wahi,659542,Centre-Forward,02/01/2003,23,OGC Nice,181.0,right,2.0,0,31/03/2026,18.0
+Ivory Coast,14,Oumar Diakité,847279,Centre-Forward,20/12/2003,22,Cercle Brugge ,182.0,right,29.0,6,09/09/2023,5.0
+Ecuador,22,Gonzalo Valle,351941,Goalkeeper,28/02/1996,30,LDU Quito,186.0,right,4.0,0,06/06/2025,1.8
+Ecuador,12,Moisés Ramírez,450233,Goalkeeper,09/09/2000,25,AE Kifisia,185.0,right,7.0,0,08/10/2021,0.8
+Ecuador,1,Hernán Galíndez,77127,Goalkeeper,30/03/1987,39,CA Huracán,189.0,right,35.0,0,23/06/2021,0.3
+Ecuador,6,Willian Pacho,661171,Centre-Back,16/10/2001,24,Paris Saint-Germain,188.0,left,34.0,2,28/03/2023,80.0
+Ecuador,3,Piero Hincapié,659813,Centre-Back,09/01/2002,24,Arsenal FC,183.0,left,52.0,3,14/06/2021,50.0
+Ecuador,4,Joel Ordóñez,893661,Centre-Back,21/04/2004,22,Club Brugge KV,188.0,right,17.0,0,22/03/2024,33.0
+Ecuador,25,Jackson Porozo,491616,Centre-Back,04/08/2000,25,Club Tijuana,192.0,right,10.0,1,11/09/2019,2.5
+Ecuador,2,Félix Torres,468174,Centre-Back,11/01/1997,29,Sport Club Internacional,187.0,right,49.0,5,11/09/2019,1.0
+Ecuador,7,Pervis Estupiñán,349599,Left-Back,21/01/1998,28,AC Milan,175.0,left,54.0,5,13/10/2019,12.0
+Ecuador,26,Yaimar Medina,893659,Left-Back,05/11/2004,21,KRC Genk,173.0,left,6.0,0,07/09/2024,4.0
+Ecuador,17,Angelo Preciado,450241,Right-Back,18/02/1998,28,Clube Atlético Mineiro,174.0,right,56.0,0,12/10/2018,3.5
+Ecuador,23,Moisés Caicedo,687626,Defensive Midfield,02/11/2001,24,Chelsea FC,178.0,right,61.0,3,09/10/2020,100.0
+Ecuador,5,Jordy Alcívar,598145,Defensive Midfield,05/08/1999,26,Independiente del Valle,168.0,right,11.0,1,05/12/2021,2.0
+Ecuador,18,Denil Castillo,941418,Central Midfield,24/03/2004,22,FC Midtjylland,189.0,right,5.0,0,21/03/2025,7.0
+Ecuador,21,Alan Franco,400960,Central Midfield,21/08/1998,27,Clube Atlético Mineiro,175.0,right,58.0,1,12/09/2018,4.5
+Ecuador,10,Kendry Páez,1052439,Attacking Midfield,04/05/2007,19,CA River Plate,178.0,left,26.0,2,12/09/2023,8.0
+Ecuador,15,Pedro Vite,659806,Attacking Midfield,09/03/2002,24,UNAM Pumas,172.0,left,17.0,1,21/06/2023,6.0
+Ecuador,20,Nilson Angulo,903611,Left Winger,19/06/2003,22,Sunderland AFC,184.0,right,14.0,2,28/10/2021,17.0
+Ecuador,19,Gonzalo Plata,592735,Right Winger,01/11/2000,25,CR Flamengo,178.0,left,50.0,8,06/09/2019,9.0
+Ecuador,14,Alan Minda,897051,Right Winger,14/05/2003,23,Clube Atlético Mineiro,174.0,right,20.0,2,22/03/2024,3.0
+Ecuador,8,Anthony Valencia,974374,Right Winger,21/07/2003,22,Royal Antwerp FC,173.0,left,3.0,1,31/03/2026,1.8
+Ecuador,9,John Yeboah,439914,Second Striker,23/06/2000,25,Venezia FC,170.0,left,23.0,3,22/03/2024,5.5
+Ecuador,24,Jeremy Arévalo,971663,Centre-Forward,19/03/2005,21,VfB Stuttgart,182.0,left,4.0,0,14/11/2025,7.0
+Ecuador,11,Kevin Rodríguez,684159,Centre-Forward,04/03/2000,26,Union Saint-Gilloise,190.0,right,31.0,2,12/11/2022,6.0
+Ecuador,16,Jordy Caicedo,360412,Centre-Forward,18/11/1997,28,CA Huracán,186.0,right,20.0,4,05/06/2021,2.0
+Ecuador,13,Enner Valencia,139503,Centre-Forward,04/11/1989,36,CF Pachuca,177.0,right,105.0,49,01/03/2012,1.0
+Netherlands,1,Bart Verbruggen,565093,Goalkeeper,18/08/2002,23,Brighton & Hove Albion,193.0,right,29.0,0,13/10/2023,40.0
+Netherlands,13,Robin Roefs,646991,Goalkeeper,17/01/2003,23,Sunderland AFC,193.0,left,1.0,0,03/06/2026,28.0
+Netherlands,23,Mark Flekken,125714,Goalkeeper,13/06/1993,32,Bayer 04 Leverkusen,195.0,both,12.0,0,26/03/2022,6.0
+Netherlands,15,Micky van de Ven,557459,Centre-Back,19/04/2001,25,Tottenham Hotspur,193.0,left,21.0,1,13/10/2023,50.0
+Netherlands,6,Jan Paul van Hecke,576314,Centre-Back,08/06/2000,26,Brighton & Hove Albion,189.0,right,12.0,0,10/09/2024,45.0
+Netherlands,4,Virgil van Dijk,139208,Centre-Back,08/07/1991,34,Liverpool FC,195.0,right,92.0,12,10/10/2015,15.0
+Netherlands,5,Nathan Aké,177476,Centre-Back,18/02/1995,31,Manchester City,180.0,left,59.0,5,31/05/2017,12.0
+Netherlands,25,Jorrel Hato,904802,Left-Back,07/03/2006,20,Chelsea FC,182.0,left,8.0,0,21/11/2023,40.0
+Netherlands,12,Mats Wieffer,415381,Right-Back,16/11/1999,26,Brighton & Hove Albion,189.0,right,15.0,1,27/03/2023,25.0
+Netherlands,22,Denzel Dumfries,321528,Right-Back,18/04/1996,30,Inter Milan,188.0,right,72.0,11,13/10/2018,25.0
+Netherlands,2,Lutsharel Geertruida,420210,Right-Back,18/07/2000,25,Sunderland AFC,184.0,right,21.0,0,24/03/2023,20.0
+Netherlands,8,Ryan Gravenberch,478573,Defensive Midfield,16/05/2002,24,Liverpool FC,190.0,right,27.0,1,24/03/2021,80.0
+Netherlands,20,Teun Koopmeiners,360518,Defensive Midfield,28/02/1998,28,Juventus FC,185.0,left,28.0,3,07/10/2020,14.0
+Netherlands,3,Marten de Roon,133179,Defensive Midfield,29/03/1991,35,Atalanta BC,186.0,right,43.0,1,13/11/2016,3.2
+Netherlands,14,Tijjani Reijnders,460939,Central Midfield,29/07/1998,27,Manchester City,178.0,right,32.0,7,07/09/2023,50.0
+Netherlands,21,Frenkie de Jong,326330,Central Midfield,12/05/1997,29,FC Barcelona,181.0,right,66.0,2,06/09/2018,35.0
+Netherlands,26,Quinten Timber,420213,Central Midfield,17/06/2001,24,Olympique Marseille,176.0,right,11.0,1,26/03/2024,25.0
+Netherlands,7,Justin Kluivert,330659,Attacking Midfield,05/05/1999,27,AFC Bournemouth,173.0,both,12.0,0,26/03/2018,25.0
+Netherlands,16,Guus Til,372267,Attacking Midfield,22/12/1997,28,PSV Eindhoven,188.0,right,7.0,1,26/03/2018,15.0
+Netherlands,11,Cody Gakpo,434675,Left Winger,07/05/1999,27,Liverpool FC,193.0,right,50.0,21,21/06/2021,60.0
+Netherlands,24,Crysencio Summerville,474701,Left Winger,30/10/2001,24,West Ham United,172.0,right,2.0,0,03/06/2026,35.0
+Netherlands,17,Noa Lang,339332,Left Winger,17/06/1999,26,Galatasaray,176.0,right,15.0,3,08/10/2021,22.0
+Netherlands,18,Donyell Malen,326029,Centre-Forward,19/01/1999,27,AS Roma,178.0,right,53.0,13,06/09/2019,45.0
+Netherlands,19,Brian Brobbey,473169,Centre-Forward,01/02/2002,24,Sunderland AFC,181.0,right,12.0,1,16/10/2023,30.0
+Netherlands,10,Memphis Depay,167850,Centre-Forward,13/02/1994,32,Sport Club Corinthians Paulista,178.0,right,109.0,55,15/10/2013,7.0
+Netherlands,9,Wout Weghorst,228645,Centre-Forward,07/08/1992,33,Ajax Amsterdam,197.0,right,52.0,14,23/03/2018,2.0
+Japan,1,Zion Suzuki,432298,Goalkeeper,21/08/2002,23,Parma Calcio 1913,190.0,right,24.0,0,19/07/2022,20.0
+Japan,12,Keisuke Osako,415521,Goalkeeper,28/07/1999,26,Sanfrecce Hiroshima,188.0,right,11.0,0,18/06/2019,2.0
+Japan,23,Tomoki Hayakawa,683271,Goalkeeper,03/03/1999,27,Kashima Antlers,187.0,right,4.0,0,12/07/2025,2.0
+Japan,21,Hiroki Ito,353892,Centre-Back,12/05/1999,27,Bayern Munich,188.0,left,24.0,1,02/06/2022,18.0
+Japan,16,Tsuyoshi Watanabe,598791,Centre-Back,05/02/1997,29,Feyenoord Rotterdam,184.0,right,11.0,0,14/12/2019,10.0
+Japan,4,Ko Itakura,355816,Centre-Back,27/01/1997,29,Ajax Amsterdam,188.0,right,40.0,2,21/06/2019,8.0
+Japan,20,Ayumu Seko,405389,Centre-Back,07/06/2000,26,Le Havre AC,186.0,right,14.0,0,24/03/2023,5.0
+Japan,25,Junnosuke Suzuki,848856,Centre-Back,12/07/2003,22,FC Copenhagen,180.0,right,6.0,0,10/06/2025,3.5
+Japan,3,Shogo Taniguchi,307870,Centre-Back,15/07/1991,34,Sint-Truidense VV,185.0,right,38.0,1,11/06/2015,0.75
+Japan,5,Yuto Nagatomo,79522,Left-Back,12/09/1986,39,FC Tokyo,170.0,both,145.0,4,24/05/2008,0.1
+Japan,2,Yukinari Sugawara,405385,Right-Back,28/06/2000,25,SV Werder Bremen,179.0,right,21.0,2,09/10/2020,5.5
+Japan,22,Takehiro Tomiyasu,331560,Right-Back,05/11/1998,27,Ajax Amsterdam,187.0,right,43.0,1,12/10/2018,5.0
+Japan,24,Kaishu Sano,643574,Defensive Midfield,30/12/2000,25,1.FSV Mainz 05,176.0,right,13.0,0,16/11/2023,40.0
+Japan,6,Wataru Endo,146310,Defensive Midfield,09/02/1993,33,Liverpool FC,178.0,right,73.0,4,02/08/2015,4.0
+Japan,7,Ao Tanaka,489359,Central Midfield,10/09/1998,27,Leeds United,180.0,right,38.0,8,14/12/2019,13.0
+Japan,15,Daichi Kamada,356141,Attacking Midfield,05/08/1996,29,Crystal Palace,180.0,right,49.0,12,22/03/2019,10.0
+Japan,11,Daizen Maeda,420931,Left Winger,20/10/1997,28,Celtic FC,173.0,right,27.0,4,18/06/2019,13.0
+Japan,13,Keito Nakamura,405397,Left Winger,28/07/2000,25,Stade Reims,180.0,right,25.0,10,24/03/2023,10.0
+Japan,8,Takefusa Kubo,405398,Right Winger,04/06/2001,25,Real Sociedad,173.0,left,49.0,7,09/06/2019,20.0
+Japan,10,Ritsu Doan,358504,Right Winger,16/06/1998,27,Eintracht Frankfurt,172.0,left,65.0,11,11/09/2018,17.0
+Japan,14,Junya Ito,348791,Right Winger,09/03/1993,33,KRC Genk,177.0,right,69.0,15,09/12/2017,3.0
+Japan,17,Yuito Suzuki,668606,Second Striker,25/10/2001,24,SC Freiburg,175.0,right,6.0,0,06/06/2024,24.0
+Japan,18,Ayase Ueda,589128,Centre-Forward,28/08/1998,27,Feyenoord Rotterdam,182.0,right,39.0,16,18/06/2019,17.0
+Japan,9,Keisuke Goto,916623,Centre-Forward,03/06/2005,21,Sint-Truidense VV,191.0,right,4.0,0,14/11/2025,10.0
+Japan,26,Kento Shiogai,1144627,Centre-Forward,26/03/2005,21,VfL Wolfsburg,180.0,right,2.0,0,28/03/2026,8.0
+Japan,19,Koki Ogawa,351567,Centre-Forward,08/08/1997,28,NEC Nijmegen,186.0,right,15.0,11,14/12/2019,2.0
+Sweden,12,Viktor Johansson,273742,Goalkeeper,14/09/1998,27,Stoke City,187.0,right,12.0,0,12/10/2023,12.0
+Sweden,1,Jacob Widell Zetterström,549440,Goalkeeper,11/07/1998,27,Derby County,197.0,right,3.0,0,12/01/2023,2.5
+Sweden,23,Kristoffer Nordfeldt,75890,Goalkeeper,23/06/1989,36,AIK,190.0,right,21.0,0,22/01/2011,0.17500000000000002
+Sweden,4,Isak Hien,503075,Centre-Back,13/01/1999,27,Atalanta BC,191.0,right,29.0,0,24/09/2022,22.0
+Sweden,2,Gustaf Lagerbielke,485395,Centre-Back,10/04/2000,26,SC Braga,193.0,right,11.0,2,12/01/2023,10.0
+Sweden,3,Victor Lindelöf,184573,Centre-Back,17/07/1994,31,Aston Villa,187.0,right,76.0,3,24/03/2016,5.0
+Sweden,14,Hjalmar Ekdal,392179,Centre-Back,21/10/1998,27,Burnley FC,187.0,right,13.0,0,09/06/2022,5.0
+Sweden,20,Eric Smith,292534,Centre-Back,08/01/1997,29,FC St. Pauli,192.0,right,2.0,0,01/06/2026,5.0
+Sweden,15,Carl Starfelt,258987,Centre-Back,01/06/1995,31,Celta de Vigo,185.0,right,18.0,0,08/10/2020,4.5
+Sweden,8,Daniel Svensson,579287,Left-Back,12/02/2002,24,Borussia Dortmund,183.0,left,13.0,0,14/10/2024,22.0
+Sweden,5,Gabriel Gudmundsson,362108,Left-Back,29/04/1999,27,Leeds United,181.0,left,24.0,0,09/06/2022,20.0
+Sweden,13,Ken Sema,252345,Left-Back,30/09/1993,32,Pafos FC,180.0,left,33.0,5,12/01/2017,0.8
+Sweden,16,Jesper Karlström,222855,Defensive Midfield,21/06/1995,30,Udinese Calcio,182.0,right,25.0,0,11/01/2018,4.0
+Sweden,7,Lucas Bergvall,866246,Central Midfield,02/02/2006,20,Tottenham Hotspur,187.0,right,10.0,0,12/01/2024,35.0
+Sweden,18,Yasin Ayari,667287,Central Midfield,06/10/2003,22,Brighton & Hove Albion,172.0,right,21.0,3,09/01/2023,35.0
+Sweden,19,Mattias Svanberg,342405,Central Midfield,05/01/1999,27,VfL Wolfsburg,186.0,right,40.0,2,18/11/2019,8.0
+Sweden,22,Besfort Zeneli,715653,Central Midfield,21/11/2002,23,Union Saint-Gilloise,187.0,right,8.0,0,22/03/2025,6.0
+Sweden,6,Herman Johansson,744853,Right Midfield,16/10/1997,28,FC Dallas,190.0,right,3.0,0,18/11/2025,1.8
+Sweden,24,Elliot Stroud,687622,Left Midfield,22/06/2002,23,Mjällby AIF,185.0,left,1.0,0,04/06/2026,5.0
+Sweden,10,Benjamin Nygren,475949,Attacking Midfield,08/07/2001,24,Celtic FC,187.0,left,11.0,3,22/03/2025,14.0
+Sweden,26,Taha Ali,731771,Left Winger,01/07/1998,27,Malmö FF,174.0,right,2.0,0,12/01/2024,1.5
+Sweden,11,Anthony Elanga,583189,Right Winger,27/04/2002,24,Newcastle United,178.0,right,30.0,6,24/03/2022,32.0
+Sweden,21,Alexander Bernhardsson,633454,Right Winger,08/09/1998,27,Holstein Kiel,184.0,left,11.0,0,09/01/2023,3.0
+Sweden,9,Alexander Isak,349066,Centre-Forward,21/09/1999,26,Liverpool FC,190.0,right,58.0,17,08/01/2017,85.0
+Sweden,17,Viktor Gyökeres,325443,Centre-Forward,04/06/1998,28,Arsenal FC,189.0,right,33.0,20,08/01/2019,65.0
+Sweden,25,Gustaf Nilsson,320440,Centre-Forward,23/05/1997,29,Club Brugge KV,197.0,right,10.0,4,07/01/2018,1.8
+Tunisia,1,Abdelmouhib Chamakh,584250,Goalkeeper,25/08/2001,24,Club Africain,189.0,right,3.0,0,01/04/2026,0.8
+Tunisia,16,Aymen Dahmen,569433,Goalkeeper,28/01/1997,29,CS Sfaxien,188.0,right,37.0,0,28/03/2021,0.8
+Tunisia,22,Sabri Ben Hessen,295381,Goalkeeper,13/06/1996,29,Etoile Sportive du Sahel,189.0,right,1.0,0,29/03/2026,0.55
+Tunisia,3,Montassar Talbi,496706,Centre-Back,26/05/1998,28,FC Lorient,190.0,right,64.0,4,28/03/2021,8.0
+Tunisia,5,Adem Arous,1071742,Centre-Back,17/07/2004,21,Kasimpasa,188.0,right,2.0,0,29/03/2026,4.0
+Tunisia,6,Dylan Bronn,450417,Centre-Back,19/06/1995,30,Servette FC,186.0,right,52.0,2,28/03/2017,0.6
+Tunisia,24,Raed Chikhaoui,1075790,Centre-Back,09/06/2004,22,US Monastir,191.0,right,,0,,0.6
+Tunisia,4,Omar Rekik,578292,Centre-Back,20/12/2001,24,NK Maribor,188.0,right,6.0,0,15/06/2021,0.5
+Tunisia,2,Ali Abdi,211474,Left-Back,20/12/1993,32,OGC Nice,177.0,left,46.0,7,25/03/2021,2.0
+Tunisia,21,Mohamed Amine Ben Hamida,454495,Left-Back,15/12/1995,30,Esperance Tunis,181.0,left,13.0,0,30/11/2021,1.0
+Tunisia,20,Yan Valery,406008,Right-Back,22/02/1999,27,BSC Young Boys,181.0,right,22.0,0,27/09/2022,1.5
+Tunisia,23,Moutaz Neffati,1034598,Right-Back,04/09/2004,21,IFK Norrköping,182.0,right,5.0,0,13/10/2025,1.2
+Tunisia,17,Ellyes Skhiri,290587,Defensive Midfield,10/05/1995,31,Eintracht Frankfurt,185.0,right,83.0,4,23/03/2018,5.0
+Tunisia,13,Rani Khedira,124410,Defensive Midfield,27/01/1994,32,1.FC Union Berlin,188.0,right,3.0,0,29/03/2026,2.0
+Tunisia,15,Mohamed Belhadj Mahmoud,673513,Defensive Midfield,24/04/2000,26,FC Lugano,179.0,right,9.0,0,04/09/2025,2.0
+Tunisia,25,Anis Ben Slimane,546712,Central Midfield,16/03/2001,25,Norwich City,188.0,both,41.0,4,09/10/2020,4.0
+Tunisia,10,Hannibal,607224,Attacking Midfield,21/01/2003,23,Burnley FC,177.0,right,45.0,1,05/06/2021,15.0
+Tunisia,11,Ismaël Gharbi,810096,Left Winger,10/04/2004,22,FC Augsburg,180.0,right,17.0,2,04/09/2025,5.0
+Tunisia,26,Sebastian Tounekti,539677,Left Winger,13/07/2002,23,Celtic FC,182.0,right,12.0,1,07/10/2021,5.0
+Tunisia,7,Elias Achouri,645589,Left Winger,10/02/1999,27,FC Copenhagen,187.0,right,30.0,5,02/06/2022,3.0
+Tunisia,8,Elias Saad,526466,Left Winger,27/12/1999,26,Hannover 96,185.0,right,15.0,3,26/03/2024,2.0
+Tunisia,12,Mortadha Ben Ouanes,230921,Left Winger,02/07/1994,31,Kasimpasa,188.0,left,18.0,0,21/09/2019,1.5
+Tunisia,14,Khalil Ayari,1198342,Right Winger,02/02/2005,21,Paris Saint-Germain Espoirs,174.0,left,4.0,0,29/03/2026,1.0
+Tunisia,19,Firas Chaouat,402087,Centre-Forward,08/05/1996,30,Club Africain,185.0,right,30.0,6,16/10/2018,1.2
+Tunisia,9,Hazem Mastouri,953150,Centre-Forward,18/06/1997,28,Dinamo Makhachkala,191.0,right,19.0,4,14/11/2024,0.9
+Tunisia,18,Rayan Elloumi,1273985,Centre-Forward,17/09/2007,18,Vancouver Whitecaps FC,180.0,right,4.0,0,29/03/2026,0.8
+Belgium,12,Senne Lammens,503883,Goalkeeper,07/07/2002,23,Manchester United,193.0,right,2.0,0,18/11/2025,35.0
+Belgium,13,Mike Penders,834397,Goalkeeper,31/07/2005,20,RC Strasbourg Alsace,200.0,left,,0,,25.0
+Belgium,1,Thibaut Courtois,108390,Goalkeeper,11/05/1992,34,Real Madrid,199.0,left,109.0,0,15/11/2011,15.0
+Belgium,2,Zeno Debast,548193,Centre-Back,24/10/2003,22,Sporting CP,191.0,right,26.0,1,22/09/2022,28.0
+Belgium,25,Nathan Ngoy,548254,Centre-Back,10/06/2003,23,LOSC Lille,183.0,right,4.0,0,28/03/2026,25.0
+Belgium,16,Koni De Winter,490384,Centre-Back,12/06/2002,23,AC Milan,191.0,right,8.0,0,23/03/2024,23.0
+Belgium,3,Arthur Theate,368891,Centre-Back,25/05/2000,26,Eintracht Frankfurt,185.0,left,33.0,1,16/11/2021,17.0
+Belgium,4,Brandon Mechele,236168,Centre-Back,28/01/1993,33,Club Brugge KV,190.0,right,9.0,1,13/10/2019,2.8
+Belgium,5,Maxim De Cuyper,429915,Left-Back,22/12/2000,25,Brighton & Hove Albion,182.0,left,19.0,4,05/06/2024,22.0
+Belgium,18,Joaquin Seys,981196,Left-Back,28/03/2005,21,Club Brugge KV,178.0,left,5.0,0,10/10/2025,20.0
+Belgium,21,Timothy Castagne,262226,Right-Back,05/12/1995,30,Fulham FC,185.0,right,63.0,2,07/09/2018,8.0
+Belgium,15,Thomas Meunier,100986,Right-Back,12/09/1991,34,LOSC Lille,190.0,right,80.0,10,14/11/2013,1.5
+Belgium,24,Amadou Onana,485706,Defensive Midfield,16/08/2001,24,Aston Villa,192.0,right,29.0,1,03/06/2022,45.0
+Belgium,23,Nicolas Raskin,422763,Defensive Midfield,23/02/2001,25,Rangers FC,178.0,right,13.0,2,20/03/2025,12.0
+Belgium,6,Axel Witsel,35047,Defensive Midfield,12/01/1989,37,Girona FC,186.0,right,138.0,12,26/03/2008,1.2
+Belgium,8,Youri Tielemans,249565,Central Midfield,07/05/1997,29,Aston Villa,176.0,right,85.0,13,09/11/2016,30.0
+Belgium,22,Alexis Saelemaekers,381950,Right Midfield,27/06/1999,26,AC Milan,180.0,right,24.0,2,08/10/2020,20.0
+Belgium,19,Diego Moreira,655006,Left Midfield,06/08/2004,21,RC Strasbourg Alsace,179.0,left,3.0,0,04/09/2025,25.0
+Belgium,17,Charles De Ketelaere,435772,Attacking Midfield,10/03/2001,25,Atalanta BC,192.0,left,30.0,6,11/11/2020,30.0
+Belgium,7,Kevin De Bruyne,88755,Attacking Midfield,28/06/1991,34,SSC Napoli,181.0,right,119.0,37,11/08/2010,8.0
+Belgium,20,Hans Vanaken,137576,Attacking Midfield,24/08/1992,33,Club Brugge KV,195.0,right,34.0,7,07/09/2018,5.0
+Belgium,11,Jérémy Doku,486049,Left Winger,27/05/2002,24,Manchester City,173.0,right,43.0,7,05/09/2020,75.0
+Belgium,10,Leandro Trossard,144028,Left Winger,04/12/1994,31,Arsenal FC,172.0,right,51.0,12,05/09/2020,18.0
+Belgium,14,Dodi Lukébakio,303259,Right Winger,24/09/1997,28,SL Benfica,184.0,left,30.0,6,11/11/2020,15.0
+Belgium,26,Matias Fernandez-Pardo,724129,Centre-Forward,03/02/2005,21,LOSC Lille,188.0,right,2.0,0,02/06/2026,35.0
+Belgium,9,Romelu Lukaku,96341,Centre-Forward,13/05/1993,33,SSC Napoli,190.0,left,126.0,90,03/03/2010,6.0
+Egypt,23,Oufa Shobeir,661455,Goalkeeper,15/05/2000,26,Al Ahly FC,195.0,right,10.0,0,19/11/2024,1.2
+Egypt,26,Mohamed Alaa,1307898,Goalkeeper,01/01/1999,27,El Gouna FC,188.0,right,,0,31/03/2026,1.2
+Egypt,1,Mohamed El Shenawy,134573,Goalkeeper,18/12/1988,37,Al Ahly FC,191.0,right,76.0,0,23/03/2018,0.5
+Egypt,16,El Mahdi Soliman,104951,Goalkeeper,08/06/1987,39,Zamalek SC,189.0,right,,0,31/03/2026,0.15
+Egypt,6,Mohamed Abdelmonem,566025,Centre-Back,01/02/1999,27,OGC Nice,184.0,right,36.0,3,11/12/2021,2.5
+Egypt,4,Hossam Abdelmaguid,737524,Centre-Back,30/04/2001,25,Zamalek SC,193.0,right,13.0,0,12/09/2023,2.0
+Egypt,5,Ramy Rabia,172623,Centre-Back,20/05/1993,33,Al-Ain FC,183.0,right,44.0,5,14/01/2013,0.6
+Egypt,2,Yasser Ibrahim,237425,Centre-Back,10/02/1993,33,Al Ahly FC,185.0,right,18.0,1,25/03/2022,0.275
+Egypt,13,Ahmed Fatouh,465966,Left-Back,22/03/1998,28,Zamalek SC,177.0,left,39.0,1,26/03/2019,1.0
+Egypt,15,Karim Hafez,333004,Left-Back,12/03/1996,30,Pyramids FC,174.0,left,9.0,0,08/06/2015,0.7000000000000001
+Egypt,3,Mohamed Hany,343974,Right-Back,02/02/1996,30,Al Ahly FC,175.0,right,42.0,0,27/01/2016,1.5
+Egypt,24,Tarek Alaa,1087789,Right-Back,05/01/2002,24,Zed FC,178.0,right,3.0,0,27/03/2026,0.25
+Egypt,19,Marwan Ateya,734542,Defensive Midfield,01/08/1998,27,Al Ahly FC,176.0,right,35.0,1,24/03/2023,4.0
+Egypt,17,Mohanad Lasheen,479682,Defensive Midfield,29/05/1996,30,Pyramids FC,186.0,right,23.0,0,30/09/2021,3.0
+Egypt,14,Hamdy Fathy,340303,Defensive Midfield,29/09/1994,31,Al-Wakrah SC,183.0,right,63.0,3,14/10/2019,1.8
+Egypt,18,Nabil Dunga,479683,Defensive Midfield,06/04/1996,30,Al-Najma SC,179.0,right,12.0,0,23/03/2019,1.0
+Egypt,8,Emam Ashour,604008,Central Midfield,20/02/1998,28,Al Ahly FC,180.0,right,29.0,0,16/11/2021,4.0
+Egypt,21,Mahmoud Saber,729390,Central Midfield,30/07/2001,24,Zed FC,170.0,right,15.0,1,11/10/2024,1.5
+Egypt,7,Trezeguet,234189,Left Winger,01/10/1994,31,Al Ahly FC,181.0,right,96.0,23,30/08/2014,4.5
+Egypt,20,Ibrahim Adel,677278,Left Winger,23/04/2001,25,FC Nordsjaelland,178.0,right,24.0,3,30/09/2021,2.5
+Egypt,11,Mostafa Ziko,896616,Left Winger,27/04/1997,29,Pyramids FC,179.0,right,2.0,2,28/05/2026,1.8
+Egypt,10,Mohamed Salah,148455,Right Winger,15/06/1992,33,Liverpool FC,175.0,left,114.0,65,03/09/2011,22.0
+Egypt,12,Haissem Hassan,620164,Right Winger,08/02/2002,24,Real Oviedo,175.0,left,4.0,0,27/03/2026,3.5
+Egypt,25,Zizo,320722,Right Winger,10/01/1996,30,Al Ahly FC,175.0,right,63.0,5,14/11/2019,3.5
+Egypt,22,Omar Marmoush,445939,Centre-Forward,07/02/1999,27,Manchester City,183.0,right,50.0,11,08/10/2021,50.0
+Egypt,9,Hamza Abdelkarim,1259085,Centre-Forward,01/01/2008,18,FC Barcelona U19,182.0,both,2.0,0,28/05/2026,1.5
+Iran,12,Payam Niazmand,343044,Goalkeeper,06/04/1995,31,Persepolis FC,193.0,right,13.0,0,08/10/2020,0.7000000000000001
+Iran,1,Alireza Beiranvand,229081,Goalkeeper,21/09/1992,33,Tractor FC,195.0,right,86.0,0,04/01/2015,0.65
+Iran,22,Seyed Hossein Hosseini,132561,Goalkeeper,30/06/1992,33,Sepahan FC,189.0,right,13.0,0,17/03/2018,0.5
+Iran,13,Hossein Kanaani,249400,Centre-Back,23/03/1994,32,Persepolis FC,188.0,right,64.0,6,11/06/2015,1.6
+Iran,25,Danial Eiri,1080301,Centre-Back,26/10/2003,22,Malavan Bandar Anzali,182.0,right,,0,,1.0
+Iran,19,Ali Nemati,527092,Centre-Back,07/02/1996,30,Foolad FC,182.0,left,18.0,0,10/10/2024,0.55
+Iran,4,Shoja Khalilzadeh,213715,Centre-Back,14/05/1989,37,Tractor FC,183.0,right,57.0,2,05/07/2009,0.1
+Iran,5,Milad Mohammadi,333355,Left-Back,29/09/1993,32,Persepolis FC,175.0,left,75.0,1,11/06/2015,0.9
+Iran,3,Ehsan Hajsafi,77547,Left-Back,25/02/1990,36,Sepahan FC,178.0,left,143.0,7,25/05/2008,0.25
+Iran,17,Arya Yousefi,932724,Right-Back,22/04/2002,24,Sepahan FC,181.0,right,12.0,1,06/06/2024,1.5
+Iran,2,Saleh Hardani,697155,Right-Back,26/12/1998,27,Esteghlal FC,176.0,right,18.0,1,02/09/2021,0.8
+Iran,23,Ramin Rezaeian,188312,Right-Back,21/03/1990,36,Foolad FC,184.0,right,75.0,8,04/01/2015,0.25
+Iran,6,Saeed Ezatolahi,249271,Defensive Midfield,01/10/1996,29,Shabab Al-Ahli Club,189.0,right,82.0,2,11/06/2015,1.8
+Iran,21,Mohammad Ghorbani,856087,Defensive Midfield,21/05/2001,25,Al-Wahda FC,190.0,right,16.0,0,26/03/2024,1.2
+Iran,15,Roozbeh Cheshmi,273879,Defensive Midfield,24/07/1993,32,Esteghlal FC,192.0,right,39.0,2,31/08/2017,0.45
+Iran,26,Amirmohammad Razzaghinia,1051591,Central Midfield,11/04/2006,20,Esteghlal FC,187.0,right,4.0,0,10/06/2025,1.2
+Iran,14,Saman Ghoddos,204294,Attacking Midfield,06/09/1993,32,Kalba FC,176.0,right,67.0,2,05/10/2017,1.2
+Iran,10,Mehdi Ghayedi,478192,Left Winger,05/12/1998,27,Al-Nasr SC (UAE),166.0,right,28.0,8,08/10/2020,4.5
+Iran,8,Mohammad Mohebi,603149,Left Winger,20/12/1998,27,FC Rostov,187.0,right,35.0,13,10/10/2019,2.5
+Iran,16,Mehdi Torabi,283833,Left Winger,10/09/1994,31,Tractor FC,185.0,right,51.0,7,11/06/2015,1.2
+Iran,7,Alireza Jahanbakhsh,213268,Right Winger,11/08/1993,32,FCV Dender EH,180.0,right,97.0,17,15/10/2013,0.5
+Iran,18,Amirhossein Hosseinzadeh,542380,Centre-Forward,30/10/2000,25,Tractor FC,178.0,right,18.0,5,24/03/2022,2.2
+Iran,9,Mehdi Taremi,307058,Centre-Forward,18/07/1992,33,Olympiacos Piraeus,187.0,right,104.0,58,11/06/2015,2.0
+Iran,24,Dennis Eckert Ayensa,249303,Centre-Forward,09/01/1997,29,Standard Liège,182.0,right,,0,,2.0
+Iran,11,Ali Alipour,249360,Centre-Forward,11/11/1995,30,Persepolis FC,181.0,both,14.0,1,17/03/2018,1.7
+Iran,20,Shahriar Moghanlou,357125,Centre-Forward,21/12/1994,31,Kalba FC,189.0,left,19.0,1,23/03/2023,0.8
+New Zealand,1,Max Crocombe,207843,Goalkeeper,12/08/1993,32,Millwall FC,190.0,right,24.0,0,24/03/2018,1.0
+New Zealand,12,Alex Paulsen,617009,Goalkeeper,04/07/2002,23,Lechia Gdansk,193.0,right,8.0,0,18/06/2024,0.5
+New Zealand,22,Michael Woud,350347,Goalkeeper,16/01/1999,27,Auckland FC,196.0,left,6.0,0,07/06/2018,0.4
+New Zealand,4,Tyler Bindon,1007720,Centre-Back,27/01/2005,21,Sheffield United,190.0,right,25.0,2,13/10/2023,3.5
+New Zealand,16,Finn Surman,724809,Centre-Back,23/09/2003,22,Portland Timbers,190.0,right,19.0,2,17/11/2023,1.8
+New Zealand,15,Nando Pijnaker,455425,Centre-Back,25/02/1999,27,Auckland FC,185.0,left,25.0,0,17/11/2019,0.4
+New Zealand,5,Michael Boxall,81723,Centre-Back,18/08/1988,37,Minnesota United FC,191.0,right,63.0,1,25/03/2011,0.15
+New Zealand,26,Tommy Smith,54381,Centre-Back,31/03/1990,36,Braintree Town,188.0,left,56.0,2,04/03/2010,0.05
+New Zealand,13,Liberato Cacace,469211,Left-Back,27/09/2000,25,Wrexham AFC,182.0,left,37.0,1,05/06/2018,2.5
+New Zealand,19,Ben Old,617021,Left-Back,13/08/2002,23,AS Saint-Étienne,173.0,left,24.0,2,18/03/2022,1.8
+New Zealand,3,Francis de Vries,207061,Left-Back,28/11/1994,31,Auckland FC,181.0,left,19.0,1,16/11/2021,0.6
+New Zealand,24,Callan Elliot,482204,Right-Back,07/07/1999,26,Auckland FC,177.0,right,11.0,0,23/03/2023,0.45
+New Zealand,2,Tim Payne,149901,Right-Back,10/01/1994,32,Wellington Phoenix,179.0,right,52.0,3,27/05/2012,0.35000000000000003
+New Zealand,6,Joe Bell,345700,Defensive Midfield,27/04/1999,27,Viking FK,182.0,right,32.0,1,14/11/2019,3.5
+New Zealand,23,Ryan Thomas,203357,Defensive Midfield,20/12/1994,31,PEC Zwolle,176.0,right,25.0,3,05/03/2014,0.65
+New Zealand,14,Alex Rufer,256019,Defensive Midfield,12/06/1996,29,Wellington Phoenix,180.0,right,26.0,0,07/09/2015,0.6
+New Zealand,8,Marko Stamenić,617018,Central Midfield,19/02/2002,24,Swansea City,188.0,right,39.0,3,09/10/2021,3.0
+New Zealand,25,Lachlan Bayliss,1109358,Central Midfield,24/07/2002,23,Newcastle United Jets,178.0,right,4.0,0,27/03/2026,0.55
+New Zealand,7,Matthew Garbett,617019,Central Midfield,13/04/2002,24,Peterborough United,192.0,right,38.0,5,09/10/2021,0.45
+New Zealand,20,Callum McCowatt,400797,Attacking Midfield,30/04/1999,27,Silkeborg IF,180.0,right,32.0,4,14/11/2019,2.5
+New Zealand,10,Sarpreet Singh,350357,Attacking Midfield,20/02/1999,27,Wellington Phoenix,180.0,left,28.0,3,24/03/2018,0.5
+New Zealand,21,Jesse Randall,677509,Left Winger,19/08/2002,23,Auckland FC,176.0,right,11.0,2,18/06/2024,0.9
+New Zealand,11,Elijah Just,485672,Right Winger,01/05/2000,26,Motherwell FC,176.0,left,44.0,9,14/11/2019,2.5
+New Zealand,9,Chris Wood,108725,Centre-Forward,07/12/1991,34,Nottingham Forest,191.0,right,90.0,45,03/06/2009,5.0
+New Zealand,18,Ben Waine,539502,Centre-Forward,11/06/2001,25,Port Vale FC,185.0,right,31.0,9,18/03/2022,0.4
+New Zealand,17,Kosta Barbarouses,50200,Centre-Forward,19/02/1990,36,Western Sydney Wanderers,171.0,both,76.0,10,19/11/2008,0.3
+Spain,13,Joan García,561613,Goalkeeper,04/05/2001,25,FC Barcelona,194.0,right,2.0,0,31/03/2026,45.0
+Spain,1,David Raya,262749,Goalkeeper,15/09/1995,30,Arsenal FC,186.0,right,13.0,0,26/03/2022,30.0
+Spain,23,Unai Simón,262396,Goalkeeper,11/06/1997,29,Athletic Bilbao,190.0,right,58.0,0,11/11/2020,22.0
+Spain,22,Pau Cubarsí,962110,Centre-Back,22/01/2007,19,FC Barcelona,183.0,right,12.0,0,22/03/2024,80.0
+Spain,4,Eric García,466794,Centre-Back,09/01/2001,25,FC Barcelona,183.0,right,21.0,0,06/09/2020,40.0
+Spain,2,Marc Pubill,844637,Centre-Back,20/06/2003,22,Atlético de Madrid,191.0,right,2.0,0,04/06/2026,35.0
+Spain,14,Aymeric Laporte,176553,Centre-Back,27/05/1994,32,Athletic Bilbao,191.0,left,46.0,2,04/06/2021,8.0
+Spain,24,Marc Cucurella,284857,Left-Back,22/07/1998,27,Chelsea FC,173.0,left,24.0,1,08/06/2021,50.0
+Spain,3,Alejandro Grimaldo,193082,Left-Back,20/09/1995,30,Bayer 04 Leverkusen,171.0,left,14.0,0,16/11/2023,20.0
+Spain,12,Pedro Porro,553875,Right-Back,13/09/1999,26,Tottenham Hotspur,173.0,right,18.0,0,28/03/2021,35.0
+Spain,5,Marcos Llorente,282411,Right-Back,30/01/1995,31,Atlético de Madrid,183.0,right,24.0,0,11/11/2020,20.0
+Spain,18,Martín Zubimendi,423440,Defensive Midfield,02/02/1999,27,Arsenal FC,181.0,right,26.0,3,08/06/2021,75.0
+Spain,16,Rodri,357565,Defensive Midfield,22/06/1996,29,Manchester City,190.0,right,62.0,4,23/03/2018,50.0
+Spain,20,Pedri,683840,Central Midfield,25/11/2002,23,FC Barcelona,174.0,right,41.0,6,25/03/2021,150.0
+Spain,8,Fabián Ruiz,350219,Central Midfield,03/04/1996,30,Paris Saint-Germain,188.0,left,42.0,6,07/06/2019,30.0
+Spain,9,Gavi,646740,Central Midfield,05/08/2004,21,FC Barcelona,173.0,right,30.0,5,06/10/2021,30.0
+Spain,6,Mikel Merino,338424,Central Midfield,22/06/1996,29,Arsenal FC,188.0,left,43.0,10,03/09/2020,25.0
+Spain,10,Dani Olmo,293385,Attacking Midfield,07/05/1998,28,FC Barcelona,179.0,right,50.0,12,15/11/2019,60.0
+Spain,15,Álex Baena,548111,Left Winger,20/07/2001,24,Atlético de Madrid,172.0,right,17.0,2,12/09/2023,40.0
+Spain,17,Nico Williams,709187,Left Winger,12/07/2002,23,Athletic Bilbao,181.0,right,30.0,6,24/09/2022,40.0
+Spain,25,Víctor Muñoz,935231,Left Winger,13/07/2003,22,CA Osasuna,173.0,right,2.0,1,27/03/2026,30.0
+Spain,19,Lamine Yamal,937958,Right Winger,13/07/2007,18,FC Barcelona,183.0,left,25.0,6,08/09/2023,200.0
+Spain,11,Yéremy Pino,568157,Right Winger,20/10/2002,23,Crystal Palace,174.0,right,23.0,4,06/10/2021,30.0
+Spain,7,Ferran Torres,398184,Centre-Forward,29/02/2000,26,FC Barcelona,183.0,right,57.0,24,03/09/2020,50.0
+Spain,21,Mikel Oyarzabal,351478,Centre-Forward,21/04/1997,29,Real Sociedad,181.0,left,53.0,25,29/05/2016,25.0
+Spain,26,Borja Iglesias,278359,Centre-Forward,17/01/1993,33,Celta de Vigo,187.0,right,8.0,0,24/09/2022,2.8
+Cape Verde,23,CJ dos Santos,532096,Goalkeeper,24/08/2000,25,San Diego FC,189.0,right,1.0,0,31/05/2026,1.0
+Cape Verde,12,Márcio Rosa,398048,Goalkeeper,23/02/1997,29,Montana,186.0,right,10.0,0,03/06/2018,0.35000000000000003
+Cape Verde,1,Vozinha,242277,Goalkeeper,03/06/1986,40,GD Chaves,189.0,right,88.0,0,08/09/2012,0.05
+Cape Verde,5,Logan Costa,484988,Centre-Back,01/04/2001,25,Villarreal CF,190.0,right,28.0,0,23/03/2022,15.0
+Cape Verde,3,Diney Borges,349570,Centre-Back,17/01/1995,31,Al-Bataeh CSC,185.0,right,31.0,2,14/11/2017,0.9
+Cape Verde,25,Kelvin Pires,662119,Centre-Back,05/06/2000,26,SJK Seinäjoki,193.0,right,5.0,1,07/09/2021,0.4
+Cape Verde,4,Roberto Lopes,166158,Centre-Back,17/06/1992,33,Shamrock Rovers,186.0,right,45.0,0,10/10/2019,0.25
+Cape Verde,2,Stopira,80486,Centre-Back,20/05/1988,38,SC União Torreense,178.0,left,59.0,4,22/06/2008,0.05
+Cape Verde,13,Sidny Lopes Cabral,611855,Left-Back,18/09/2002,23,SL Benfica,176.0,both,9.0,2,12/10/2023,4.0
+Cape Verde,24,Wagner Pina,1072017,Right-Back,03/11/2002,23,Trabzonspor,180.0,right,13.0,0,21/03/2024,11.0
+Cape Verde,22,Steven Moreira,203517,Right-Back,13/08/1994,31,Columbus Crew,178.0,right,20.0,0,12/10/2023,1.5
+Cape Verde,6,Kevin Lenini,544586,Defensive Midfield,27/01/1997,29,FC Krasnodar,177.0,both,31.0,3,25/03/2022,5.0
+Cape Verde,15,Laros Duarte,258513,Defensive Midfield,28/02/1997,29,Puskás Akadémia FC,180.0,right,17.0,0,14/01/2024,1.0
+Cape Verde,8,João Paulo,623965,Defensive Midfield,26/05/1998,28,FCSB,180.0,left,41.0,1,08/06/2021,0.9
+Cape Verde,14,Deroy Duarte,432852,Central Midfield,04/07/1999,26,Ludogorets Razgrad,177.0,right,31.0,0,23/03/2022,1.8
+Cape Verde,10,Jamiro Monteiro,272930,Central Midfield,23/11/1993,32,PEC Zwolle,175.0,right,53.0,5,29/03/2016,0.65
+Cape Verde,16,Yannick Semedo,620307,Central Midfield,29/12/1995,30,SC Farense,176.0,right,10.0,1,12/06/2022,0.25
+Cape Verde,26,Hélio Varela,840836,Left Winger,03/05/2002,24,Maccabi Tel Aviv,176.0,right,20.0,0,12/10/2023,2.5
+Cape Verde,7,Jovane Cabral,448466,Left Winger,14/06/1998,27,CF Estrela Amadora,174.0,right,28.0,3,28/03/2017,1.0
+Cape Verde,17,Willy Semedo,531450,Left Winger,27/04/1994,32,Omonia Nicosia,185.0,right,37.0,3,07/10/2020,1.0
+Cape Verde,20,Ryan Mendes,111627,Left Winger,08/01/1990,36,Igdir FK,178.0,right,96.0,22,11/08/2010,0.2
+Cape Verde,18,Telmo Arcanjo,791528,Right Winger,21/06/2001,24,Vitória Guimarães SC,180.0,left,16.0,1,08/06/2021,3.0
+Cape Verde,11,Garry Rodrigues,170895,Right Winger,27/11/1990,35,Apollon Limassol,173.0,right,60.0,9,14/08/2013,0.3
+Cape Verde,9,Benchimol,820252,Centre-Forward,29/12/2001,24,Akron Tolyatti,187.0,right,21.0,6,10/10/2020,1.2
+Cape Verde,19,Dailon Livramento,676411,Centre-Forward,04/05/2001,25,Casa Pia AC,185.0,right,21.0,5,21/03/2024,0.8
+Cape Verde,21,Nuno Da Costa,306166,Centre-Forward,10/02/1991,35,Basaksehir FK,182.0,right,8.0,1,04/06/2016,0.4
+Saudi Arabia,1,Nawaf Al-Aqidi,886183,Goalkeeper,10/05/2000,26,Al-Nassr FC,186.0,right,22.0,0,06/01/2023,0.65
+Saudi Arabia,21,Mohammed Al-Owais,262845,Goalkeeper,10/10/1991,34,Al-Ula FC,185.0,left,61.0,0,28/12/2013,0.275
+Saudi Arabia,22,Ahmed Al-Kassar,177956,Goalkeeper,08/05/1991,35,Al-Qadsiah FC,178.0,right,9.0,0,16/01/2024,0.17500000000000002
+Saudi Arabia,5,Hassan Tambakti,509897,Centre-Back,09/02/1999,27,Al-Hilal SFC,183.0,right,50.0,0,10/08/2019,1.8
+Saudi Arabia,4,Abdulelah Al-Amri,509894,Centre-Back,15/01/1997,29,Al-Nassr FC,185.0,right,41.0,1,25/03/2021,1.4
+Saudi Arabia,25,Jehad Thakri,901334,Centre-Back,21/07/2001,24,Al-Qadsiah FC,184.0,right,8.0,0,25/03/2025,1.2
+Saudi Arabia,3,Ali Lajami,264909,Centre-Back,24/04/1996,30,Al-Hilal SFC,177.0,right,22.0,1,19/11/2019,0.75
+Saudi Arabia,24,Moteb Al-Harbi,869509,Left-Back,19/02/2000,26,Al-Hilal SFC,177.0,left,13.0,0,01/12/2021,1.4
+Saudi Arabia,8,Ayman Yahya,735815,Left-Back,14/05/2001,25,Al-Nassr FC,173.0,right,24.0,0,14/11/2020,1.2
+Saudi Arabia,14,Hassan Kadesh,260859,Left-Back,26/09/1992,33,Al-Ittihad Club,179.0,left,20.0,2,16/11/2023,0.275
+Saudi Arabia,12,Saud Abdulhamid,631927,Right-Back,18/07/1999,26,RC Lens,172.0,right,52.0,1,05/09/2019,9.0
+Saudi Arabia,26,Mohammed Abu Al-Shamat,1181852,Right-Back,11/08/2002,23,Al-Qadsiah FC,170.0,right,7.0,0,12/01/2023,1.8
+Saudi Arabia,2,Ali Majrashi,672391,Right-Back,01/10/1999,26,Al-Ahli SFC,169.0,right,21.0,0,01/12/2021,1.4
+Saudi Arabia,13,Nawaf Boushal,821377,Right-Back,16/09/1999,26,Al-Nassr FC,173.0,right,26.0,0,04/12/2021,1.4
+Saudi Arabia,16,Ziyad Al-Johani,901079,Defensive Midfield,11/11/2001,24,Al-Ahli SFC,180.0,left,12.0,0,25/03/2025,0.8
+Saudi Arabia,15,Abdullah Al-Khaibari,437903,Defensive Midfield,16/08/1996,29,Al-Nassr FC,175.0,right,38.0,0,26/02/2018,0.75
+Saudi Arabia,7,Musab Al-Juwayr,901181,Central Midfield,20/06/2003,22,Al-Qadsiah FC,175.0,right,36.0,6,06/01/2023,6.0
+Saudi Arabia,6,Nasser Al-Dawsari,509911,Central Midfield,19/12/1998,27,Al-Hilal SFC,178.0,left,45.0,0,25/03/2021,0.9
+Saudi Arabia,23,Mohamed Kanno,308120,Central Midfield,22/09/1994,31,Al-Hilal SFC,191.0,right,75.0,8,25/12/2017,0.8
+Saudi Arabia,18,Alaa Hejji,443937,Central Midfield,03/12/1995,30,NEOM SC,178.0,right,3.0,0,31/05/2026,0.3
+Saudi Arabia,17,Khalid Al-Ghannam,631923,Left Winger,07/11/2000,25,Al-Ettifaq FC,171.0,right,7.0,0,01/02/2022,2.5
+Saudi Arabia,10,Salem Al-Dawsari,195332,Left Winger,19/08/1991,34,Al-Hilal SFC,173.0,right,107.0,26,29/02/2012,1.2
+Saudi Arabia,20,Sultan Mandash,210349,Right Winger,17/10/1994,31,Al-Hilal SFC,172.0,left,7.0,2,21/03/2019,0.35000000000000003
+Saudi Arabia,9,Firas Al-Buraikan,631922,Centre-Forward,14/05/2000,26,Al-Ahli SFC,185.0,left,71.0,15,10/10/2019,3.5
+Saudi Arabia,11,Saleh Al-Shehri,242267,Centre-Forward,01/11/1993,32,Al-Ittihad Club,184.0,right,54.0,16,14/11/2020,0.5
+Saudi Arabia,19,Abdullah Al-Hamdan,68626,Centre-Forward,12/09/1999,26,Al-Nassr FC,186.0,right,49.0,12,05/09/2019,0.35000000000000003
+Uruguay,12,Santiago Mele,320739,Goalkeeper,06/09/1997,28,CF Monterrey,185.0,right,8.0,0,28/03/2023,2.0
+Uruguay,1,Sergio Rochet,264014,Goalkeeper,23/03/1993,33,Sport Club Internacional,189.0,right,35.0,0,28/01/2022,1.8
+Uruguay,23,Fernando Muslera,58088,Goalkeeper,16/06/1986,39,Club Estudiantes de La Plata,190.0,right,134.0,0,11/10/2009,0.7000000000000001
+Uruguay,4,Ronald Araujo,480267,Centre-Back,07/03/1999,27,FC Barcelona,185.0,right,27.0,1,13/10/2020,20.0
+Uruguay,24,Santiago Bueno,438001,Centre-Back,09/11/1998,27,Wolverhampton Wanderers,191.0,right,8.0,0,24/03/2023,10.0
+Uruguay,2,José María Giménez,250845,Centre-Back,20/01/1995,31,Atlético de Madrid,186.0,right,99.0,8,11/09/2013,9.0
+Uruguay,3,Sebastián Cáceres,532389,Centre-Back,18/08/1999,26,CF América,180.0,right,23.0,0,23/09/2022,4.5
+Uruguay,20,Maxi Araújo,572675,Left-Back,15/02/2000,26,Sporting CP,176.0,left,28.0,3,15/06/2023,35.0
+Uruguay,16,Mathías Olivera,376514,Left-Back,31/10/1997,28,SSC Napoli,174.0,left,35.0,2,28/01/2022,15.0
+Uruguay,22,Joaquín Piquerez,496268,Left-Back,24/08/1998,27,Sociedade Esportiva Palmeiras,185.0,left,19.0,0,03/09/2021,12.0
+Uruguay,25,Juan Manuel Sanabria,446106,Left-Back,29/03/2000,26,Real Salt Lake City,170.0,left,5.0,1,10/10/2025,4.0
+Uruguay,17,Matías Viña,439072,Left-Back,09/11/1997,28,CA River Plate,180.0,left,43.0,1,07/09/2019,3.5
+Uruguay,13,Guillermo Varela,188862,Right-Back,24/03/1993,33,CR Flamengo,174.0,right,27.0,0,10/11/2017,1.0
+Uruguay,5,Manuel Ugarte,476701,Defensive Midfield,11/04/2001,25,Manchester United,182.0,right,35.0,1,06/09/2021,25.0
+Uruguay,6,Rodrigo Bentancur,354362,Defensive Midfield,25/06/1997,28,Tottenham Hotspur,187.0,right,73.0,3,05/10/2017,20.0
+Uruguay,15,Emiliano Martínez,707447,Defensive Midfield,17/08/1999,26,Sociedade Esportiva Palmeiras,184.0,right,10.0,0,15/06/2023,6.5
+Uruguay,8,Federico Valverde,369081,Central Midfield,22/07/1998,27,Real Madrid,182.0,right,73.0,9,06/09/2017,90.0
+Uruguay,7,Nicolás de la Cruz,397458,Central Midfield,01/06/1997,29,CR Flamengo,167.0,right,34.0,5,09/10/2020,8.0
+Uruguay,26,Rodrigo Zalazar,606752,Attacking Midfield,12/08/1999,26,SC Braga,175.0,right,7.0,2,15/06/2023,30.0
+Uruguay,10,Giorgian de Arrascaeta,248410,Attacking Midfield,01/06/1994,32,CR Flamengo,177.0,right,59.0,13,08/09/2014,14.0
+Uruguay,14,Agustín Canobbio,457533,Left Winger,01/10/1998,27,Fluminense Football Club,176.0,right,14.0,1,28/01/2022,8.0
+Uruguay,18,Brian Rodríguez,465818,Left Winger,20/05/2000,26,CF América,175.0,right,33.0,4,07/09/2019,8.0
+Uruguay,11,Facundo Pellistri,676318,Right Winger,20/12/2001,24,Panathinaikos,174.0,right,39.0,2,28/01/2022,5.0
+Uruguay,9,Darwin Núñez,546543,Centre-Forward,24/06/1999,26,Al-Hilal SFC,185.0,right,38.0,13,16/10/2019,20.0
+Uruguay,21,Federico Viñas,578419,Centre-Forward,30/06/1998,27,Real Oviedo,181.0,left,11.0,2,17/11/2023,4.0
+Uruguay,19,Rodrigo Aguirre,189410,Centre-Forward,01/10/1994,31,Tigres UANL,182.0,left,10.0,3,16/11/2024,2.3
+France,23,Robin Risser,743515,Goalkeeper,02/12/2004,21,RC Lens,193.0,right,,0,,30.0
+France,16,Mike Maignan,182906,Goalkeeper,03/07/1995,30,AC Milan,191.0,right,40.0,0,07/10/2020,20.0
+France,1,Brice Samba,191056,Goalkeeper,25/04/1994,32,Stade Rennais FC,187.0,left,4.0,0,16/06/2023,7.0
+France,17,William Saliba,495666,Centre-Back,24/03/2001,25,Arsenal FC,192.0,right,32.0,0,25/03/2022,100.0
+France,4,Dayot Upamecano,344695,Centre-Back,27/10/1998,27,Bayern Munich,186.0,right,38.0,2,05/09/2020,70.0
+France,26,Maxence Lacroix,434224,Centre-Back,06/04/2000,26,Crystal Palace,190.0,right,4.0,0,26/03/2026,50.0
+France,15,Ibrahima Konaté,357119,Centre-Back,25/05/1999,27,Liverpool FC,194.0,right,28.0,0,10/06/2022,45.0
+France,19,Theo Hernández,339808,Left-Back,06/10/1997,28,Al-Hilal SFC,184.0,left,44.0,2,07/09/2021,20.0
+France,21,Lucas Hernández,281963,Left-Back,14/02/1996,30,Paris Saint-Germain,184.0,left,42.0,0,23/03/2018,18.0
+France,3,Lucas Digne,126664,Left-Back,20/07/1993,32,Aston Villa,178.0,left,58.0,0,05/03/2014,6.0
+France,5,Jules Koundé,411975,Right-Back,12/11/1998,27,FC Barcelona,180.0,right,48.0,0,02/06/2021,60.0
+France,2,Malo Gusto,620322,Right-Back,19/05/2003,23,Chelsea FC,178.0,right,11.0,0,13/10/2023,35.0
+France,8,Aurélien Tchouaméni,413112,Defensive Midfield,27/01/2000,26,Real Madrid,188.0,right,46.0,3,01/09/2021,70.0
+France,13,N'Golo Kanté,225083,Defensive Midfield,29/03/1991,35,Fenerbahce,168.0,right,69.0,2,25/03/2016,4.0
+France,18,Warren Zaïre-Emery,810092,Central Midfield,08/03/2006,20,Paris Saint-Germain,178.0,right,11.0,1,18/11/2023,80.0
+France,6,Manu Koné,624690,Central Midfield,17/05/2001,25,AS Roma,185.0,right,14.0,0,06/09/2024,50.0
+France,14,Adrien Rabiot,182913,Central Midfield,03/04/1995,31,AC Milan,191.0,left,59.0,7,15/11/2016,18.0
+France,24,Rayan Cherki,607223,Attacking Midfield,17/08/2003,22,Manchester City,177.0,both,7.0,2,05/06/2025,90.0
+France,12,Bradley Barcola,708265,Left Winger,02/09/2002,23,Paris Saint-Germain,182.0,right,20.0,3,05/06/2024,70.0
+France,11,Michael Olise,566723,Right Winger,12/12/2001,24,Bayern Munich,184.0,left,17.0,7,06/09/2024,150.0
+France,20,Désiré Doué,914562,Right Winger,03/06/2005,21,Paris Saint-Germain,181.0,right,7.0,2,23/03/2025,120.0
+France,25,Maghnes Akliouche,745200,Right Winger,25/02/2002,24,AS Monaco,183.0,left,9.0,1,05/09/2025,50.0
+France,10,Kylian Mbappé,342229,Centre-Forward,20/12/1998,27,Real Madrid,180.0,right,98.0,56,25/03/2017,180.0
+France,7,Ousmane Dembélé,288230,Centre-Forward,15/05/1997,29,Paris Saint-Germain,178.0,both,59.0,7,01/09/2016,100.0
+France,9,Marcus Thuram,318528,Centre-Forward,06/08/1997,28,Inter Milan,192.0,right,34.0,3,11/11/2020,50.0
+France,22,Jean-Philippe Mateta,420002,Centre-Forward,28/06/1997,28,Crystal Palace,192.0,right,4.0,2,10/10/2025,30.0
+Senegal,1,Yehvann Diouf,448632,Goalkeeper,16/11/1999,26,OGC Nice,188.0,right,2.0,0,06/06/2025,7.0
+Senegal,16,Edouard Mendy,442531,Goalkeeper,01/03/1992,34,Al-Ahli SFC,194.0,right,57.0,0,17/11/2018,4.0
+Senegal,23,Mory Diaw,164904,Goalkeeper,22/06/1993,32,Le Havre AC,197.0,right,5.0,0,20/06/2023,0.9
+Senegal,2,Mamadou Sarr,910905,Centre-Back,29/08/2005,20,Chelsea FC,194.0,right,8.0,0,18/11/2025,22.0
+Senegal,19,Moussa Niakhaté,291200,Centre-Back,08/03/1996,30,Olympique Lyon,190.0,left,31.0,0,24/03/2023,15.0
+Senegal,24,Antoine Mendy,891998,Centre-Back,27/05/2004,22,OGC Nice,187.0,right,7.0,0,22/03/2025,10.0
+Senegal,3,Kalidou Koulibaly,93128,Centre-Back,20/06/1991,34,Al-Hilal SFC,186.0,right,103.0,2,05/09/2015,4.5
+Senegal,4,Abdoulaye Seck,265383,Centre-Back,04/06/1992,34,Maccabi Haifa,192.0,right,22.0,4,26/03/2021,0.4
+Senegal,25,El Hadji Malick Diouf,1111589,Left-Back,28/12/2004,21,West Ham United,177.0,left,20.0,1,09/09/2024,28.0
+Senegal,14,Ismail Jakobs,375137,Left-Back,17/08/1999,26,Galatasaray,184.0,left,30.0,0,24/09/2022,8.0
+Senegal,5,Idrissa Gueye,126665,Defensive Midfield,26/09/1989,36,Everton FC,174.0,right,131.0,7,11/11/2011,0.5
+Senegal,8,Lamine Camara,918969,Central Midfield,01/01/2004,22,AS Monaco,174.0,right,33.0,5,14/01/2023,40.0
+Senegal,26,Pape Gueye,485963,Central Midfield,24/01/1999,27,Villarreal CF,189.0,left,41.0,5,14/11/2021,40.0
+Senegal,21,Habib Diarra,876631,Central Midfield,03/01/2004,22,Sunderland AFC,178.0,right,21.0,4,22/03/2024,35.0
+Senegal,17,Pape Matar Sarr,568693,Central Midfield,14/09/2002,23,Tottenham Hotspur,185.0,right,40.0,4,26/03/2021,30.0
+Senegal,22,Bara Sapoko Ndiaye,1497653,Central Midfield,31/12/2007,18,Bayern Munich,180.0,right,1.0,0,31/05/2026,4.0
+Senegal,6,Pathé Ciss,525578,Central Midfield,16/03/1994,32,Rayo Vallecano,186.0,right,30.0,0,24/09/2022,1.8
+Senegal,15,Krépin Diatta,490426,Right Midfield,25/02/1999,27,AS Monaco,173.0,right,61.0,2,23/03/2019,6.0
+Senegal,7,Assane Diao,1061282,Left Winger,07/09/2005,20,Como 1907,185.0,right,5.0,0,22/03/2025,30.0
+Senegal,10,Sadio Mané,200512,Left Winger,10/04/1992,34,Al-Nassr FC,175.0,right,126.0,54,25/05/2012,6.0
+Senegal,13,Iliman Ndiaye,623570,Right Winger,06/03/2000,26,Everton FC,180.0,right,40.0,4,04/06/2022,55.0
+Senegal,18,Ismaïla Sarr,410225,Right Winger,25/02/1998,28,Crystal Palace,185.0,right,83.0,19,03/09/2016,40.0
+Senegal,20,Ibrahim Mbaye,1185888,Right Winger,24/01/2008,18,Paris Saint-Germain,175.0,right,11.0,3,15/11/2025,30.0
+Senegal,11,Nicolas Jackson,776890,Centre-Forward,20/06/2001,24,Bayern Munich,187.0,right,33.0,8,21/11/2022,40.0
+Senegal,9,Bamba Dieng,822458,Centre-Forward,23/03/2000,26,FC Lorient,178.0,right,23.0,2,09/10/2021,15.0
+Senegal,12,Cherif Ndiaye,480705,Centre-Forward,23/01/1996,30,Samsunspor,190.0,right,19.0,4,06/06/2024,5.0
+Norway,12,Sander Tangvik,549378,Goalkeeper,29/11/2002,23,Hamburger SV,193.0,right,,0,,3.0
+Norway,13,Egil Selvik,380744,Goalkeeper,30/07/1997,28,Watford FC,193.0,left,7.0,0,07/09/2023,1.5
+Norway,1,Ørjan Nyland,73517,Goalkeeper,10/09/1990,35,Sevilla FC,192.0,right,71.0,0,19/11/2013,0.8
+Norway,3,Kristoffer Ajer,328658,Centre-Back,17/04/1998,28,Brentford FC,198.0,right,52.0,2,23/03/2018,18.0
+Norway,4,Leo Østigård,367284,Centre-Back,28/11/1999,26,Genoa CFC,183.0,right,38.0,1,25/03/2022,13.0
+Norway,17,Torbjørn Heggem,464469,Centre-Back,12/01/1999,27,Bologna FC 1909,192.0,left,15.0,0,13/10/2024,13.0
+Norway,25,Henrik Falchener,743088,Centre-Back,08/05/2003,23,Viking FK,194.0,right,1.0,0,31/03/2026,6.0
+Norway,24,Sondre Langås,737837,Centre-Back,02/02/2001,25,Derby County,190.0,right,3.0,0,09/09/2024,4.0
+Norway,5,David Møller Wolfe,661427,Left-Back,23/04/2002,24,Wolverhampton Wanderers,185.0,left,22.0,1,16/11/2023,8.0
+Norway,15,Fredrik Bjørkan,364938,Left-Back,21/08/1998,27,FK Bodø/Glimt,180.0,left,21.0,1,06/06/2021,3.5
+Norway,26,Julian Ryerson,370789,Right-Back,17/11/1997,28,Borussia Dortmund,186.0,right,43.0,1,18/11/2020,25.0
+Norway,16,Marcus Pedersen,583404,Right-Back,16/07/2000,25,Torino FC,184.0,right,32.0,0,01/09/2021,3.5
+Norway,8,Sander Berge,333014,Defensive Midfield,14/02/1998,28,Fulham FC,195.0,right,66.0,1,26/03/2017,25.0
+Norway,6,Patrick Berg,308439,Defensive Midfield,24/11/1997,28,FK Bodø/Glimt,178.0,right,43.0,0,24/03/2021,8.0
+Norway,14,Fredrik Aursnes,223367,Central Midfield,10/12/1995,30,SL Benfica,181.0,right,22.0,1,06/06/2021,15.0
+Norway,18,Kristian Thorstvedt,564785,Central Midfield,13/03/1999,27,US Sassuolo,189.0,left,37.0,4,18/11/2020,12.0
+Norway,2,Morten Thorsby,226524,Central Midfield,05/05/1996,30,US Cremonese,188.0,right,31.0,0,11/11/2017,2.8
+Norway,10,Martin Ødegaard,316264,Attacking Midfield,17/12/1998,27,Arsenal FC,178.0,left,68.0,5,27/08/2014,65.0
+Norway,19,Thelo Aasgaard,647384,Attacking Midfield,02/05/2002,24,Rangers FC,188.0,right,8.0,5,22/03/2025,2.8
+Norway,20,Antonio Nusa,894914,Left Winger,17/04/2005,21,RB Leipzig,183.0,right,24.0,8,07/09/2023,32.0
+Norway,21,Andreas Schjelderup,670103,Left Winger,01/06/2004,22,SL Benfica,177.0,right,12.0,1,05/06/2024,30.0
+Norway,23,Jens Petter Hauge,422355,Left Winger,12/10/1999,26,FK Bodø/Glimt,184.0,right,15.0,1,11/10/2020,12.0
+Norway,22,Oscar Bobb,661207,Right Winger,12/07/2003,22,Fulham FC,177.0,left,20.0,2,12/10/2023,28.0
+Norway,9,Erling Haaland,418560,Centre-Forward,21/07/2000,25,Manchester City,195.0,left,50.0,55,05/09/2019,200.0
+Norway,11,Jørgen Strand Larsen,429983,Centre-Forward,06/02/2000,26,Crystal Palace,193.0,right,28.0,6,18/11/2020,40.0
+Norway,7,Alexander Sørloth,238407,Centre-Forward,05/12/1995,30,Atlético de Madrid,196.0,left,72.0,26,29/05/2016,18.0
+Iraq,22,Ahmed Basil Fadhil,560952,Goalkeeper,19/08/1996,29,Al-Shorta SC,186.0,both,15.0,0,09/01/2023,0.45
+Iraq,1,Fahad Talib,377268,Goalkeeper,21/10/1994,31,Al-Talaba SC,193.0,,20.0,0,01/06/2017,0.375
+Iraq,12,Jalal Hassan,206782,Goalkeeper,18/05/1991,35,Al-Zawraa SC,184.0,right,98.0,0,16/07/2011,0.25
+Iraq,5,Akam Hashem,933541,Centre-Back,16/08/1998,27,Al-Zawraa SC,186.0,left,14.0,1,11/06/2024,0.7000000000000001
+Iraq,4,Zaid Tahseen,931147,Centre-Back,29/01/2001,25,Pakhtakor Tashkent,193.0,,27.0,1,26/09/2022,0.6
+Iraq,26,Frans Putros,166460,Centre-Back,14/07/1993,32,PERSIB Bandung,181.0,right,28.0,0,04/08/2018,0.325
+Iraq,6,Manaf Younis,945266,Centre-Back,16/11/1996,29,Al-Shorta SC,190.0,right,33.0,1,30/11/2021,0.3
+Iraq,2,Rebin Sulaka,217073,Centre-Back,12/04/1992,34,Port FC,192.0,right,54.0,1,11/06/2015,0.1
+Iraq,23,Merchas Doski,530527,Left-Back,07/12/1999,26,FC Viktoria Plzen,173.0,left,31.0,1,23/09/2022,1.7
+Iraq,15,Ahmed Maknzi,881506,Left-Back,24/09/2001,24,Al-Karma,183.0,left,7.0,0,25/12/2024,0.45
+Iraq,3,Hussein Ali,585325,Right-Back,01/03/2002,24,Pogon Szczecin,182.0,right,27.0,1,07/09/2023,0.4
+Iraq,25,Mustafa Saadoon,952341,Right-Back,25/05/2001,25,Al-Shorta SC,182.0,right,17.0,0,13/10/2023,0.35000000000000003
+Iraq,16,Amir Al-Ammari,303766,Defensive Midfield,27/07/1997,28,Cracovia,184.0,left,50.0,3,02/09/2021,1.0
+Iraq,24,Zaid Ismail,1132850,Defensive Midfield,03/01/2002,24,Al-Talaba SC,185.0,,6.0,0,03/12/2025,0.5
+Iraq,20,Aimar Sher,579294,Central Midfield,20/12/2002,23,Sarpsborg 08 FF,180.0,right,7.0,0,10/06/2025,1.5
+Iraq,14,Zidane Iqbal,686845,Central Midfield,27/04/2003,23,FC Utrecht U21,181.0,right,25.0,2,27/01/2022,1.0
+Iraq,19,Kevin Yakob,413268,Central Midfield,10/10/2000,25,Aarhus GF,184.0,right,9.0,0,16/06/2023,0.85
+Iraq,8,Ibrahim Bayesh,560957,Attacking Midfield,01/05/2000,26,Al-Dhafra FC,177.0,right,74.0,8,08/05/2018,0.8
+Iraq,21,Marko Farji,663153,Left Winger,16/03/2004,22,Venezia FC,184.0,right,12.0,0,22/12/2024,1.7
+Iraq,7,Youssef Amyn,684307,Left Winger,21/08/2003,22,AEK Larnaca,175.0,right,27.0,2,16/11/2023,0.55
+Iraq,17,Ali Jasim,877672,Left Winger,20/01/2004,22,Al-Najma SC,178.0,right,36.0,2,13/10/2023,0.5
+Iraq,11,Ahmed Qasem,833817,Right Winger,12/07/2003,22,Nashville SC,183.0,left,3.0,0,29/05/2026,3.5
+Iraq,9,Ali Al-Hamadi,610581,Centre-Forward,01/03/2002,24,Luton Town,187.0,right,20.0,5,11/11/2021,1.5
+Iraq,10,Mohanad Ali,589646,Centre-Forward,20/06/2000,25,Dibba SCC,183.0,right,70.0,26,23/12/2017,1.2
+Iraq,18,Aymen Hussein,401054,Centre-Forward,22/03/1996,30,Al-Karma,189.0,right,91.0,32,26/08/2015,0.4
+Iraq,13,Ali Yousif,576265,Centre-Forward,19/01/1996,30,Al-Talaba SC,192.0,right,7.0,1,06/12/2021,0.2
+Argentina,23,Emiliano Martínez,111873,Goalkeeper,02/09/1992,33,Aston Villa,195.0,right,59.0,0,04/06/2021,12.0
+Argentina,12,Gerónimo Rulli,229604,Goalkeeper,20/05/1992,34,Olympique Marseille,189.0,right,8.0,0,08/09/2018,6.0
+Argentina,1,Juan Musso,242359,Goalkeeper,06/05/1994,32,Atlético de Madrid,193.0,right,4.0,0,26/03/2019,3.0
+Argentina,13,Cristian Romero,355915,Centre-Back,27/04/1998,28,Tottenham Hotspur,185.0,right,51.0,3,04/06/2021,45.0
+Argentina,6,Lisandro Martínez,480762,Centre-Back,18/01/1998,28,Manchester United,175.0,left,28.0,1,22/03/2019,40.0
+Argentina,2,Marcos Senesi,469781,Centre-Back,10/05/1997,29,AFC Bournemouth,184.0,left,3.0,0,05/06/2022,25.0
+Argentina,25,Facundo Medina,474800,Centre-Back,28/05/1999,27,Olympique Marseille,184.0,left,9.0,0,13/10/2020,18.0
+Argentina,19,Nicolás Otamendi,54781,Centre-Back,12/02/1988,38,SL Benfica,182.0,right,132.0,8,20/05/2009,1.0
+Argentina,3,Nicolás Tagliafico,131225,Left-Back,31/08/1992,33,Olympique Lyon,172.0,left,76.0,1,09/06/2017,4.0
+Argentina,26,Nahuel Molina,424042,Right-Back,06/04/1998,28,Atlético de Madrid,179.0,right,58.0,1,04/06/2021,15.0
+Argentina,4,Gonzalo Montiel,402733,Right-Back,01/01/1997,29,CA River Plate,175.0,right,39.0,2,22/03/2019,4.5
+Argentina,5,Leandro Paredes,166237,Defensive Midfield,29/06/1994,31,CA Boca Juniors,182.0,right,77.0,5,13/06/2017,5.0
+Argentina,24,Enzo Fernández,648195,Central Midfield,17/01/2001,25,Chelsea FC,178.0,right,42.0,6,24/09/2022,90.0
+Argentina,20,Alexis Mac Allister,534033,Central Midfield,24/12/1998,27,Liverpool FC,176.0,right,46.0,6,06/09/2019,70.0
+Argentina,8,Valentín Barco,849410,Central Midfield,23/07/2004,21,RC Strasbourg Alsace,170.0,left,4.0,2,23/03/2024,40.0
+Argentina,14,Exequiel Palacios,401578,Central Midfield,05/10/1998,27,Bayer 04 Leverkusen,177.0,right,40.0,0,08/09/2018,25.0
+Argentina,7,Rodrigo De Paul,255901,Central Midfield,24/05/1994,32,Inter Miami CF,178.0,right,87.0,2,11/10/2018,14.0
+Argentina,18,Nico Paz,948294,Attacking Midfield,08/09/2004,21,Como 1907,185.0,left,9.0,1,16/10/2024,80.0
+Argentina,11,Giovani Lo Celso,348795,Attacking Midfield,09/04/1996,30,Real Betis Balompié,177.0,left,67.0,4,11/11/2017,8.0
+Argentina,15,Nico González,486031,Left Winger,06/04/1998,28,Atlético de Madrid,180.0,left,51.0,6,13/10/2019,22.0
+Argentina,16,Thiago Almada,576028,Left Winger,26/04/2001,25,Atlético de Madrid,171.0,right,16.0,5,24/09/2022,15.0
+Argentina,17,Giuliano Simeone,742201,Right Winger,18/12/2002,23,Atlético de Madrid,174.0,right,13.0,2,20/11/2024,40.0
+Argentina,10,Lionel Messi,28003,Right Winger,24/06/1987,38,Inter Miami CF,170.0,left,199.0,117,17/08/2005,15.0
+Argentina,9,Julián Alvarez,576024,Centre-Forward,31/01/2000,26,Atlético de Madrid,170.0,right,51.0,14,04/06/2021,100.0
+Argentina,22,Lautaro Martínez,406625,Centre-Forward,22/08/1997,28,Inter Milan,175.0,right,77.0,37,27/03/2018,85.0
+Argentina,21,José Manuel López,844797,Centre-Forward,06/12/2000,25,Sociedade Esportiva Palmeiras,190.0,left,5.0,0,15/10/2025,25.0
+Algeria,23,Luca Zidane,283489,Goalkeeper,13/05/1998,28,Granada CF,183.0,right,7.0,0,14/10/2025,1.0
+Algeria,16,Oussama Benbout,437982,Goalkeeper,11/10/1994,31,USM Alger,188.0,,3.0,0,05/06/2025,0.85
+Algeria,1,Melvin Mastil,534398,Goalkeeper,19/02/2000,26,FC Stade Nyonnais,194.0,right,2.0,0,27/03/2026,0.25
+Algeria,21,Ramy Bensebaini,284732,Centre-Back,16/04/1995,31,Borussia Dortmund,187.0,left,81.0,7,07/01/2017,7.0
+Algeria,26,Samir Chergui,668167,Centre-Back,06/02/1999,27,Paris FC,185.0,right,5.0,0,14/10/2025,3.0
+Algeria,5,Zineddine Belaid,625142,Centre-Back,20/03/1999,27,JS Kabylie,186.0,right,17.0,1,13/01/2023,1.8
+Algeria,4,Mohamed Amine Tougai,592396,Centre-Back,22/01/2000,26,Esperance Tunis,186.0,right,30.0,2,04/12/2021,1.3
+Algeria,2,Aïssa Mandi,80293,Centre-Back,22/10/1991,34,LOSC Lille,184.0,right,118.0,8,05/03/2014,1.0
+Algeria,3,Achref Abada,949929,Centre-Back,15/06/1999,26,USM Alger,185.0,right,10.0,1,09/06/2025,1.0
+Algeria,15,Rayan Aït-Nouri,578391,Left-Back,06/06/2001,25,Manchester City,180.0,left,29.0,0,23/03/2023,40.0
+Algeria,13,Jaouen Hadjam,750903,Left-Back,26/03/2003,23,BSC Young Boys,185.0,left,18.0,3,27/03/2023,7.0
+Algeria,17,Rafik Belghali,864306,Right-Back,07/06/2002,24,Hellas Verona,180.0,right,13.0,1,09/10/2025,7.0
+Algeria,6,Ramiz Zerrouki,416660,Defensive Midfield,26/05/1998,28,FC Twente Enschede,183.0,right,53.0,3,25/03/2021,6.5
+Algeria,19,Nabil Bentaleb,245537,Defensive Midfield,24/11/1994,31,LOSC Lille,189.0,left,59.0,6,05/03/2014,4.5
+Algeria,14,Hicham Boudaoui,560593,Central Midfield,23/09/1999,26,OGC Nice,175.0,right,33.0,0,27/12/2018,12.0
+Algeria,24,Yassine Titraoui,748445,Central Midfield,26/07/2003,22,Royal Charleroi SC,180.0,,5.0,0,01/12/2021,7.0
+Algeria,22,Ibrahim Maza,905011,Attacking Midfield,24/11/2005,20,Bayer 04 Leverkusen,180.0,right,17.0,2,10/10/2024,45.0
+Algeria,10,Farès Chaïbi,855015,Attacking Midfield,28/11/2002,23,Eintracht Frankfurt,183.0,right,30.0,3,23/03/2023,15.0
+Algeria,8,Houssem Aouar,395693,Attacking Midfield,30/06/1998,27,Al-Ittihad Club,175.0,right,21.0,6,18/06/2023,8.0
+Algeria,20,Adil Boulbina,748443,Left Winger,02/05/2003,23,Al-Duhail SC,,right,11.0,5,09/06/2025,3.0
+Algeria,11,Anis Hadj Moussa,917911,Right Winger,11/02/2002,24,Feyenoord Rotterdam,176.0,left,15.0,2,22/03/2024,23.0
+Algeria,25,Farès Ghedjemis,888738,Right Winger,06/09/2002,23,Frosinone Calcio,183.0,left,1.0,1,27/03/2026,7.5
+Algeria,7,Riyad Mahrez,171424,Right Winger,21/02/1991,35,Al-Ahli SFC,179.0,left,115.0,38,31/05/2014,5.0
+Algeria,9,Amine Gouiri,418659,Centre-Forward,16/02/2000,26,Olympique Marseille,180.0,right,23.0,10,12/10/2023,28.0
+Algeria,18,Mohamed Amoura,746910,Centre-Forward,09/05/2000,26,VfL Wolfsburg,170.0,right,46.0,19,08/10/2021,20.0
+Algeria,12,Nadhir Benbouali,840254,Centre-Forward,17/04/2000,26,ETO FC,190.0,left,4.0,1,27/03/2026,1.2
+Austria,12,Florian Wiegele,393999,Goalkeeper,21/03/2001,25,FC Viktoria Plzen,205.0,left,1.0,0,27/03/2026,2.2
+Austria,13,Patrick Pentz,223972,Goalkeeper,02/01/1997,29,Bröndby IF,183.0,left,18.0,0,29/03/2022,2.2
+Austria,1,Alexander Schlager,186374,Goalkeeper,01/02/1996,30,Red Bull Salzburg,188.0,right,26.0,0,16/11/2019,2.0
+Austria,2,David Affengruber,452483,Centre-Back,19/03/2001,25,Elche CF,185.0,right,1.0,0,27/03/2026,20.0
+Austria,3,Kevin Danso,263236,Centre-Back,19/09/1998,27,Tottenham Hotspur,190.0,right,32.0,0,02/09/2017,20.0
+Austria,15,Philipp Lienhart,225657,Centre-Back,11/07/1996,29,SC Freiburg,189.0,right,41.0,3,09/10/2017,10.0
+Austria,23,Marco Friedl,156990,Centre-Back,16/03/1998,28,SV Werder Bremen,187.0,left,11.0,0,07/10/2020,10.0
+Austria,5,Stefan Posch,223974,Centre-Back,14/05/1997,29,1.FSV Mainz 05,188.0,right,52.0,5,10/06/2019,6.0
+Austria,25,Michael Svoboda,438961,Centre-Back,15/10/1998,27,Venezia FC,195.0,right,4.0,0,10/10/2024,3.5
+Austria,8,David Alaba,59016,Centre-Back,24/06/1992,33,Real Madrid,180.0,left,113.0,15,14/10/2009,3.0
+Austria,16,Phillipp Mwene,127573,Left-Back,29/01/1994,32,1.FSV Mainz 05,170.0,right,30.0,0,04/09/2021,1.5
+Austria,20,Konrad Laimer,223967,Right-Back,27/05/1997,29,Bayern Munich,180.0,right,57.0,7,07/06/2019,32.0
+Austria,6,Nicolas Seiwald,404950,Defensive Midfield,04/05/2001,25,RB Leipzig,179.0,right,47.0,1,12/11/2021,25.0
+Austria,14,Dejan Ljubicic,287188,Defensive Midfield,08/10/1997,28,FC Schalke 04,187.0,right,9.0,1,09/10/2021,3.0
+Austria,10,Florian Grillitsch,195736,Defensive Midfield,07/08/1995,30,SC Braga,186.0,right,59.0,1,28/03/2017,2.5
+Austria,24,Paul Wanner,900909,Central Midfield,23/12/2005,20,PSV Eindhoven,185.0,left,3.0,0,27/03/2026,22.0
+Austria,17,Carney Chukwuemeka,659459,Central Midfield,20/10/2003,22,Borussia Dortmund,187.0,right,3.0,1,27/03/2026,20.0
+Austria,4,Xaver Schlager,223979,Central Midfield,28/09/1997,28,RB Leipzig,174.0,left,51.0,4,23/03/2018,10.0
+Austria,9,Marcel Sabitzer,106987,Central Midfield,17/03/1994,32,Borussia Dortmund,178.0,right,98.0,26,05/06/2012,6.0
+Austria,26,Alessandro Schöpf,118397,Central Midfield,07/02/1994,32,Wolfsberger AC,178.0,right,35.0,6,26/03/2016,0.8
+Austria,22,Alexander Prass,434116,Left Midfield,26/05/2001,25,TSG 1899 Hoffenheim,180.0,left,19.0,0,16/11/2022,9.0
+Austria,18,Romano Schmid,346853,Attacking Midfield,27/01/2000,26,SV Werder Bremen,168.0,right,34.0,3,22/09/2022,15.0
+Austria,21,Patrick Wimmer,533295,Right Winger,30/05/2001,25,VfL Wolfsburg,182.0,right,30.0,1,13/06/2022,12.0
+Austria,14,Sasa Kalajdzic,369567,Centre-Forward,07/07/1997,28,LASK,200.0,right,22.0,4,14/10/2020,4.0
+Austria,7,Marko Arnautovic,41384,Centre-Forward,19/04/1989,37,Red Star Belgrade,192.0,both,133.0,47,11/10/2008,2.0
+Austria,11,Michael Gregoritsch,120205,Centre-Forward,18/04/1994,32,FC Augsburg,193.0,left,75.0,24,05/09/2016,1.5
+Jordan,1,Yazeed Abulaila,261850,Goalkeeper,08/01/1993,33,Al-Hussein SC (Irbid),188.0,right,64.0,0,01/06/2017,0.3
+Jordan,12,Noor Bane Ataya,261837,Goalkeeper,25/01/1993,33,Al-Faisaly SC,179.0,right,3.0,0,10/10/2025,0.25
+Jordan,22,Abdallah Al-Fakhouri,658805,Goalkeeper,22/01/2000,26,Al-Wehdat SC,190.0,right,10.0,0,11/01/2018,0.25
+Jordan,5,Yazan Al-Arab,539961,Centre-Back,31/01/1996,30,FC Seoul,185.0,left,70.0,3,05/09/2017,1.0
+Jordan,19,Saed Al-Rousan,561481,Centre-Back,01/02/1997,29,Al-Hussein SC (Irbid),186.0,right,17.0,2,01/02/2021,0.45
+Jordan,3,Abdallah Nasib,882197,Centre-Back,25/02/1994,32,Al-Zawraa SC,184.0,right,55.0,2,04/09/2021,0.4
+Jordan,4,Husam Abu Dahab,895291,Centre-Back,13/05/2000,26,Al-Faisaly SC,186.0,left,13.0,0,05/09/2024,0.35000000000000003
+Jordan,16,Mohammad Abualnadi,658052,Centre-Back,08/02/2001,25,Selangor FC,185.0,left,14.0,0,10/10/2024,0.35000000000000003
+Jordan,17,Saleem Obaid,658807,Centre-Back,17/01/1992,34,Al-Hussein SC (Irbid),187.0,left,11.0,0,23/03/2019,0.1
+Jordan,20,Mohannad Abu Taha,883111,Left-Back,02/02/2003,23,Al-Quwa Al-Jawiya,173.0,left,25.0,1,17/10/2023,0.55
+Jordan,2,Mohammad Abu Hasheesh,895249,Left-Back,09/05/1995,31,Al-Karma,179.0,left,47.0,1,06/10/2021,0.4
+Jordan,18,Mohammad Abu Ghoush,1252806,Left-Back,13/07/2005,20,Al-Hussein SC (Irbid),182.0,left,,0,31/03/2026,0.3
+Jordan,23,Ehsan Haddad,310943,Right-Back,05/02/1994,32,Al-Hussein SC (Irbid),174.0,right,76.0,1,16/06/2015,0.3
+Jordan,26,Anas Badawi,1378902,Right-Back,13/09/1997,28,Al-Faisaly SC,174.0,right,1.0,0,31/05/2026,0.2
+Jordan,21,Nizar Al-Rashdan,734751,Defensive Midfield,23/03/1999,27,Qatar SC,183.0,right,40.0,4,04/09/2021,0.6
+Jordan,6,Amer Jamous,744040,Central Midfield,03/07/2002,23,Al-Zawraa SC,177.0,right,15.0,1,20/03/2025,0.5
+Jordan,8,Noor Al-Rawabdeh,561485,Central Midfield,24/02/1997,29,Selangor FC,182.0,right,58.0,3,07/08/2019,0.5
+Jordan,15,Ibrahim Saadeh,709974,Central Midfield,27/04/2000,26,Al-Karma,175.0,right,45.0,3,05/02/2021,0.5
+Jordan,14,Rajaei Ayed,261842,Central Midfield,25/07/1993,32,Al-Hussein SC (Irbid),175.0,right,57.0,0,07/01/2014,0.325
+Jordan,25,Mohammad Al-Dawoud,310801,Central Midfield,04/12/1992,33,Al-Wehdat SC,185.0,right,7.0,1,14/11/2014,0.15
+Jordan,11,Odeh Fakhoury,1252820,Left Winger,20/11/2005,20,Pyramids FC,180.0,right,10.0,1,14/11/2025,0.35000000000000003
+Jordan,13,Mahmoud Al-Mardi,401086,Left Winger,06/10/1993,32,Al-Hussein SC (Irbid),176.0,right,71.0,7,03/09/2015,0.35000000000000003
+Jordan,10,Mousa Tamari,551505,Right Winger,10/06/1997,29,Stade Rennais FC,176.0,left,77.0,23,31/08/2016,10.0
+Jordan,7,Shararh,677986,Right Winger,30/12/1997,28,Raja Club Athletic,170.0,left,34.0,5,07/06/2019,0.7000000000000001
+Jordan,24,Ali Azaizeh,1059056,Right Winger,13/04/2004,22,Al-Shabab FC,178.0,left,4.0,0,18/11/2025,0.325
+Jordan,9,Ali Olwan,664057,Centre-Forward,26/03/2000,26,Al-Sailiya SC,182.0,right,59.0,27,12/11/2020,0.8
+Portugal,1,Diogo Costa,357153,Goalkeeper,19/09/1999,26,FC Porto,188.0,right,43.0,0,09/10/2021,40.0
+Portugal,22,Rui Silva,234811,Goalkeeper,07/02/1994,32,Sporting CP,191.0,left,3.0,0,09/06/2021,7.0
+Portugal,12,José Sá,249994,Goalkeeper,17/01/1993,33,Wolverhampton Wanderers,192.0,right,5.0,0,16/11/2023,3.5
+Portugal,3,Rúben Dias,258004,Centre-Back,14/05/1997,29,Manchester City,187.0,right,76.0,3,28/05/2018,55.0
+Portugal,14,Gonçalo Inácio,549006,Centre-Back,25/08/2001,24,Sporting CP,185.0,left,22.0,2,23/03/2023,40.0
+Portugal,4,Tomás Araújo,504087,Centre-Back,16/05/2002,24,SL Benfica,187.0,right,5.0,0,18/11/2024,30.0
+Portugal,13,Renato Veiga,805714,Centre-Back,29/07/2003,22,Villarreal CF,188.0,left,13.0,1,12/10/2024,25.0
+Portugal,25,Nuno Mendes,616341,Left-Back,19/06/2002,23,Paris Saint-Germain,177.0,left,44.0,1,24/03/2021,80.0
+Portugal,6,Matheus Nunes,601883,Right-Back,27/08/1998,27,Manchester City,183.0,right,20.0,2,09/10/2021,50.0
+Portugal,5,Diogo Dalot,357147,Right-Back,18/03/1999,27,Manchester United,184.0,right,35.0,3,23/06/2021,30.0
+Portugal,20,João Cancelo,182712,Right-Back,27/05/1994,32,FC Barcelona,182.0,right,68.0,12,01/09/2016,8.0
+Portugal,2,Nélson Semedo,231572,Right-Back,16/11/1993,32,Fenerbahce,179.0,right,50.0,0,11/10/2015,6.0
+Portugal,23,Vitinha,487469,Defensive Midfield,13/02/2000,26,Paris Saint-Germain,170.0,right,38.0,0,29/03/2022,140.0
+Portugal,21,Rúben Neves,225161,Defensive Midfield,13/03/1997,29,Al-Hilal SFC,183.0,right,67.0,1,14/11/2015,25.0
+Portugal,24,Samú Costa,657430,Defensive Midfield,27/11/2000,25,RCD Mallorca,185.0,left,6.0,0,12/10/2024,15.0
+Portugal,15,João Neves,670681,Central Midfield,27/09/2004,21,Paris Saint-Germain,171.0,right,22.0,3,16/10/2023,140.0
+Portugal,16,Francisco Trincão,412669,Attacking Midfield,29/12/1999,26,Sporting CP,184.0,left,18.0,3,05/09/2020,40.0
+Portugal,8,Bruno Fernandes,240306,Attacking Midfield,08/09/1994,31,Manchester United,183.0,right,89.0,29,10/11/2017,35.0
+Portugal,10,Bernardo Silva,241641,Attacking Midfield,10/08/1994,31,Manchester City,173.0,left,109.0,14,31/03/2015,22.0
+Portugal,17,Rafael Leão,357164,Left Winger,10/06/1999,27,AC Milan,188.0,right,44.0,5,09/10/2021,50.0
+Portugal,19,Gonçalo Guedes,225122,Left Winger,29/11/1996,29,Real Sociedad,179.0,right,34.0,8,14/11/2015,6.0
+Portugal,18,Pedro Neto,487465,Right Winger,09/03/2000,26,Chelsea FC,174.0,left,25.0,3,11/11/2020,60.0
+Portugal,26,Francisco Conceição,487474,Right Winger,14/12/2002,23,Juventus FC,166.0,left,17.0,4,26/03/2024,30.0
+Portugal,11,João Félix,462250,Second Striker,10/11/1999,26,Al-Nassr FC,179.0,right,54.0,12,05/06/2019,28.0
+Portugal,9,Gonçalo Ramos,550550,Centre-Forward,20/06/2001,24,Paris Saint-Germain,185.0,right,25.0,10,17/11/2022,30.0
+Portugal,7,Cristiano Ronaldo,8198,Centre-Forward,05/02/1985,41,Al-Nassr FC,185.0,right,228.0,143,20/08/2003,10.0
+DR Congo,21,Matthieu Epolo,680218,Goalkeeper,15/01/2005,21,Standard Liège,189.0,right,1.0,0,16/12/2025,8.0
+DR Congo,16,Timothy Fayulu,541420,Goalkeeper,24/07/1999,26,FC Noah Yerevan,192.0,right,3.0,0,08/06/2025,0.8
+DR Congo,1,Lionel Mpasi-Nzau,164915,Goalkeeper,01/08/1994,31,Le Havre AC,182.0,right,28.0,0,01/02/2022,0.4
+DR Congo,4,Axel Tuanzebe,342046,Centre-Back,14/11/1997,28,Burnley FC,188.0,right,13.0,1,06/06/2024,5.0
+DR Congo,3,Steve Kapuadi,679709,Centre-Back,30/04/1998,28,Widzew Lodz,196.0,left,3.0,0,08/06/2025,2.5
+DR Congo,22,Chancel Mbemba,203348,Centre-Back,08/08/1994,31,LOSC Lille,182.0,right,107.0,7,15/06/2012,2.0
+DR Congo,5,Dylan Batubinsika,289432,Centre-Back,15/02/1996,30,AE Larisa,185.0,right,15.0,1,14/06/2023,0.6
+DR Congo,12,Joris Kayembe,129586,Left-Back,08/08/1994,31,KRC Genk,180.0,left,26.0,1,12/09/2023,2.0
+DR Congo,26,Arthur Masuaku,181380,Left-Back,07/11/1993,32,RC Lens,179.0,left,44.0,4,13/10/2018,2.0
+DR Congo,2,Aaron Wan-Bissaka,477758,Right-Back,26/11/1997,28,West Ham United,183.0,right,12.0,0,05/09/2025,15.0
+DR Congo,24,Gédéon Kalulu,395685,Right-Back,29/08/1997,28,Aris Limassol,178.0,right,28.0,0,13/10/2020,1.0
+DR Congo,6,Ngal'ayel Mukau,1016015,Defensive Midfield,03/11/2004,21,LOSC Lille,186.0,left,14.0,0,16/11/2024,15.0
+DR Congo,18,Charles Pickel,243879,Defensive Midfield,15/05/1997,29,RCD Espanyol Barcelona,187.0,right,34.0,1,09/09/2023,2.5
+DR Congo,14,Noah Sadiki,727089,Central Midfield,17/12/2004,21,Sunderland AFC,165.0,right,20.0,0,06/09/2024,35.0
+DR Congo,25,Edo Kayembe,486477,Central Midfield,03/06/1998,28,Watford FC,183.0,left,42.0,2,10/10/2019,4.0
+DR Congo,8,Samuel Moutoussamy,353403,Central Midfield,12/08/1996,29,Atromitos Athens,176.0,left,58.0,0,10/10/2019,1.2
+DR Congo,15,Aaron Tshibola,243633,Central Midfield,02/01/1995,31,Kilmarnock FC,184.0,right,17.0,1,27/03/2018,0.15
+DR Congo,13,Meschack Elia,423678,Attacking Midfield,06/08/1997,28,Alanyaspor,173.0,right,66.0,12,10/01/2016,1.5
+DR Congo,11,Gaël Kakuta,74297,Attacking Midfield,21/06/1991,34,AE Larisa,174.0,left,31.0,5,26/03/2017,0.25
+DR Congo,7,Nathanaël Mbuku,557614,Left Winger,16/03/2002,24,Montpellier HSC,170.0,left,19.0,2,15/10/2024,2.0
+DR Congo,9,Brian Cipenga,700565,Left Winger,11/03/1998,28,CD Castellón,172.0,right,8.0,0,14/10/2025,2.0
+DR Congo,10,Théo Bongonda,280701,Right Winger,20/11/1995,30,Spartak Moscow,176.0,left,38.0,7,01/02/2022,3.0
+DR Congo,20,Yoane Wissa,388165,Centre-Forward,03/09/1996,29,Newcastle United,176.0,right,38.0,8,09/10/2020,25.0
+DR Congo,23,Simon Banza,344869,Centre-Forward,13/08/1996,29,Al-Jazira Club,189.0,right,15.0,2,13/10/2023,10.0
+DR Congo,19,Fiston Mayele,727157,Centre-Forward,24/06/1994,31,Pyramids FC,185.0,right,36.0,5,17/01/2021,1.8
+DR Congo,17,Cédric Bakambu,127048,Centre-Forward,11/04/1991,35,Real Betis Balompié,182.0,right,69.0,21,09/06/2015,1.2
+Uzbekistan,12,Abduvokhid Nematov,527866,Goalkeeper,20/03/2001,25,Nasaf Qarshi,182.0,right,14.0,0,03/09/2020,1.5
+Uzbekistan,1,Utkir Yusupov,311958,Goalkeeper,04/01/1991,35,Navbahor Namangan,185.0,right,45.0,0,16/10/2018,0.5
+Uzbekistan,16,Botirali Ergashev,312690,Goalkeeper,23/06/1995,30,Neftchi Fergana,189.0,right,4.0,0,19/05/2018,0.5
+Uzbekistan,2,Abdukodir Khusanov,763079,Centre-Back,29/02/2004,22,Manchester City,186.0,right,27.0,0,11/06/2023,50.0
+Uzbekistan,5,Rustam Ashurmatov,288883,Centre-Back,07/07/1996,29,Esteghlal FC,186.0,right,51.0,1,23/01/2017,0.75
+Uzbekistan,26,Jakhongir Urozov,989069,Centre-Back,18/01/2004,22,Dinamo Samarqand,190.0,left,4.0,1,27/03/2026,0.6
+Uzbekistan,25,Avazbek Ulmasaliev,538764,Centre-Back,27/03/2000,26,FC OKMK Olmaliq,187.0,,,0,,0.5
+Uzbekistan,15,Umar Eshmurodov,493725,Centre-Back,30/11/1992,33,Nasaf Qarshi,185.0,right,39.0,0,23/02/2020,0.45
+Uzbekistan,13,Sherzod Nasrullaev,608537,Left-Back,23/07/1998,27,Pakhtakor Tashkent,183.0,left,39.0,2,27/01/2022,1.2
+Uzbekistan,4,Farrukh Sayfiev,212499,Left-Back,17/01/1991,35,Neftchi Fergana,183.0,both,68.0,1,20/08/2014,0.225
+Uzbekistan,3,Khozhiakbar Alizhonov,492558,Right-Back,19/04/1997,29,Pakhtakor Tashkent,180.0,right,52.0,3,07/06/2019,1.3
+Uzbekistan,24,Bekhruz Karimov,1106187,Right-Back,07/08/2007,18,Surkhon Termiz,172.0,right,2.0,0,27/03/2026,0.35000000000000003
+Uzbekistan,9,Odildzhon Khamrobekov,288915,Defensive Midfield,13/02/1996,30,Tractor FC,180.0,right,74.0,1,14/11/2017,1.0
+Uzbekistan,18,Abdulla Abdullaev,570272,Defensive Midfield,01/09/1997,28,Dibba SCC,181.0,right,29.0,0,05/09/2021,0.5
+Uzbekistan,19,Aziz Ganiev,431911,Central Midfield,22/02/1998,28,Al-Bataeh CSC,178.0,right,23.0,0,25/08/2017,2.0
+Uzbekistan,7,Otabek Shukurov,294525,Central Midfield,22/06/1996,29,FC Baniyas,183.0,right,89.0,9,14/02/2016,1.5
+Uzbekistan,6,Akmal Mozgovoy,562022,Central Midfield,02/04/1999,27,Pakhtakor Tashkent,180.0,right,25.0,1,03/09/2020,1.4
+Uzbekistan,23,Sherzod Esanov,989068,Central Midfield,01/02/2003,23,FC Buxoro,190.0,,1.0,0,02/06/2026,0.45
+Uzbekistan,8,Jamshid Iskanderov,260857,Attacking Midfield,16/10/1993,32,Neftchi Fergana,171.0,left,45.0,4,06/09/2013,1.0
+Uzbekistan,11,Oston Urunov,492556,Left Winger,19/12/2000,25,Persepolis FC,181.0,right,43.0,10,02/06/2019,2.0
+Uzbekistan,10,Jaloliddin Masharipov,274536,Left Winger,01/09/1993,32,Esteghlal FC,174.0,right,74.0,13,24/07/2016,1.0
+Uzbekistan,22,Abbosbek Fayzullaev,754037,Right Winger,03/10/2003,22,Basaksehir FK,167.0,right,32.0,8,11/06/2023,7.0
+Uzbekistan,17,Dostonbek Khamdamov,294502,Right Winger,24/07/1996,29,Pakhtakor Tashkent,178.0,both,37.0,5,07/06/2016,0.9
+Uzbekistan,14,Eldor Shomurodov,358166,Centre-Forward,29/06/1995,30,Basaksehir FK,190.0,right,92.0,44,03/09/2015,7.0
+Uzbekistan,21,Igor Sergeev,185372,Centre-Forward,30/04/1993,33,Persepolis FC,185.0,left,84.0,25,10/09/2013,1.2
+Uzbekistan,20,Azizbek Amanov,517918,Centre-Forward,30/10/1997,28,Dinamo Samarqand,181.0,left,12.0,2,05/09/2021,0.5
+Colombia,24,Álvaro Montero,292985,Goalkeeper,29/03/1995,31,CA Vélez Sarsfield,201.0,right,11.0,0,04/06/2019,2.5
+Colombia,12,Camilo Vargas,74113,Goalkeeper,09/03/1989,37,Atlas Guadalajara,183.0,left,42.0,0,11/10/2014,0.45
+Colombia,1,David Ospina,73396,Goalkeeper,31/08/1988,37,Atlético Nacional,183.0,right,131.0,0,07/02/2007,0.1
+Colombia,3,Jhon Lucumí,413565,Centre-Back,26/06/1998,27,Bologna FC 1909,187.0,left,37.0,1,04/06/2019,22.0
+Colombia,23,Davinson Sánchez,341429,Centre-Back,12/06/1996,29,Galatasaray,188.0,right,79.0,4,16/11/2016,16.0
+Colombia,18,Willer Ditta,609255,Centre-Back,23/01/1998,28,CD Cruz Azul,179.0,right,5.0,0,18/10/2023,5.5
+Colombia,13,Yerry Mina,289446,Centre-Back,23/09/1994,31,Cagliari Calcio,195.0,right,54.0,8,08/06/2016,2.5
+Colombia,22,Deiver Machado,332560,Left-Back,02/09/1993,32,FC Nantes,173.0,left,15.0,0,12/09/2018,1.8
+Colombia,17,Johan Mojica,262939,Left-Back,21/08/1992,33,RCD Mallorca,184.0,left,45.0,1,26/03/2015,1.5
+Colombia,2,Daniel Muñoz,493003,Right-Back,26/05/1996,30,Crystal Palace,180.0,right,46.0,3,04/06/2021,22.0
+Colombia,4,Santiago Arias,120443,Right-Back,13/01/1992,34,CA Independiente,177.0,right,68.0,0,16/10/2013,1.2
+Colombia,6,Richard Ríos,735573,Defensive Midfield,02/06/2000,26,SL Benfica,185.0,right,32.0,2,12/10/2023,25.0
+Colombia,16,Jefferson Lerma,262980,Defensive Midfield,25/10/1994,31,Crystal Palace,180.0,right,65.0,5,10/11/2017,6.0
+Colombia,5,Kevin Castaño,857948,Defensive Midfield,29/09/2000,25,CA River Plate,179.0,right,25.0,0,29/01/2023,5.0
+Colombia,14,Gustavo Puerta,936981,Central Midfield,23/07/2003,22,Racing Santander,173.0,right,6.0,1,16/11/2025,10.0
+Colombia,15,Juan Portilla,585747,Central Midfield,12/09/1998,27,Club Athletico Paranaense,181.0,right,10.0,0,10/09/2024,5.0
+Colombia,8,Jorge Carrascal,354145,Attacking Midfield,25/05/1998,28,CR Flamengo,180.0,right,24.0,2,25/09/2022,13.0
+Colombia,20,Juan Fernando Quintero,122582,Attacking Midfield,18/01/1993,33,CA River Plate,167.0,left,49.0,6,17/10/2012,1.8
+Colombia,10,James Rodríguez,88103,Attacking Midfield,12/07/1991,34,Minnesota United FC,181.0,left,126.0,31,11/10/2011,1.5
+Colombia,7,Luis Díaz,480692,Left Winger,13/01/1997,29,Bayern Munich,179.0,right,74.0,22,12/09/2018,70.0
+Colombia,26,Andrés Gómez,957461,Left Winger,12/09/2002,23,Clube de Regatas Vasco da Gama,170.0,right,8.0,2,10/12/2023,11.0
+Colombia,21,Jáminton Campaz,491553,Left Winger,24/05/2000,26,CA Rosario Central,166.0,left,10.0,1,17/06/2021,5.5
+Colombia,11,Jhon Arias,588989,Right Winger,21/09/1997,28,Sociedade Esportiva Palmeiras,168.0,right,38.0,6,05/06/2022,15.0
+Colombia,25,Luis Suárez,424784,Centre-Forward,02/12/1997,28,Sporting CP,179.0,right,12.0,5,17/11/2020,30.0
+Colombia,19,Cucho Hernández,459463,Centre-Forward,20/04/1999,27,Real Betis Balompié,176.0,right,9.0,2,17/10/2018,18.0
+Colombia,9,Jhon Córdoba,185245,Centre-Forward,11/05/1993,33,FC Krasnodar,186.0,right,21.0,6,17/11/2023,10.0
+England,13,Dean Henderson,258919,Goalkeeper,12/03/1997,29,Crystal Palace,188.0,right,5.0,0,12/11/2020,28.0
+England,23,James Trafford,566799,Goalkeeper,10/10/2002,23,Manchester City,192.0,right,2.0,0,27/03/2026,25.0
+England,1,Jordan Pickford,130164,Goalkeeper,07/03/1994,32,Everton FC,185.0,left,84.0,0,10/11/2017,13.0
+England,6,Marc Guéhi,392757,Centre-Back,13/07/2000,25,Manchester City,182.0,right,29.0,1,26/03/2022,70.0
+England,26,Jarell Quansah,632349,Centre-Back,29/01/2003,23,Bayer 04 Leverkusen,190.0,right,3.0,0,16/11/2025,45.0
+England,2,Ezri Konsa,413403,Centre-Back,23/10/1997,28,Aston Villa,180.0,right,20.0,1,23/03/2024,40.0
+England,5,John Stones,186590,Centre-Back,28/05/1994,32,Manchester City,188.0,right,89.0,3,30/05/2014,12.0
+England,15,Dan Burn,134270,Centre-Back,09/05/1992,34,Newcastle United,201.0,left,8.0,0,21/03/2025,4.0
+England,3,Nico O'Reilly,743413,Left-Back,21/03/2005,21,Manchester City,193.0,left,5.0,0,13/11/2025,70.0
+England,25,Djed Spence,483348,Left-Back,09/08/2000,25,Tottenham Hotspur,184.0,right,6.0,0,09/09/2025,30.0
+England,24,Reece James,472423,Right-Back,08/12/1999,26,Chelsea FC,180.0,right,24.0,1,08/10/2020,60.0
+England,12,Tino Livramento,503981,Right-Back,12/11/2002,23,Newcastle United,182.0,right,6.0,0,17/11/2024,45.0
+England,14,Jordan Henderson,61651,Defensive Midfield,17/06/1990,35,Brentford FC,182.0,right,89.0,3,17/11/2010,1.2
+England,4,Declan Rice,357662,Central Midfield,14/01/1999,27,Arsenal FC,188.0,right,73.0,7,22/03/2019,120.0
+England,8,Elliot Anderson,567576,Central Midfield,06/11/2002,23,Nottingham Forest,179.0,right,9.0,0,06/09/2025,75.0
+England,16,Kobbie Mainoo,820374,Central Midfield,19/04/2005,21,Manchester United,184.0,right,14.0,0,23/03/2024,70.0
+England,10,Jude Bellingham,581678,Attacking Midfield,29/06/2003,22,Real Madrid,186.0,right,48.0,6,12/11/2020,130.0
+England,17,Morgan Rogers,503743,Attacking Midfield,26/07/2002,23,Aston Villa,187.0,right,15.0,1,14/11/2024,90.0
+England,21,Eberechi Eze,479999,Attacking Midfield,29/06/1998,27,Arsenal FC,178.0,right,17.0,3,16/06/2023,65.0
+England,18,Anthony Gordon,503733,Left Winger,24/02/2001,25,Newcastle United,183.0,right,19.0,3,23/03/2024,65.0
+England,11,Marcus Rashford,258923,Left Winger,31/10/1997,28,FC Barcelona,185.0,right,72.0,18,27/05/2016,40.0
+England,7,Bukayo Saka,433177,Right Winger,05/09/2001,24,Arsenal FC,178.0,left,49.0,14,08/10/2020,110.0
+England,20,Noni Madueke,503987,Right Winger,10/03/2002,24,Arsenal FC,182.0,left,11.0,1,10/09/2024,50.0
+England,9,Harry Kane,132098,Centre-Forward,28/07/1993,32,Bayern Munich,188.0,right,114.0,79,27/03/2015,60.0
+England,19,Ollie Watkins,324358,Centre-Forward,30/12/1995,30,Aston Villa,180.0,right,22.0,7,25/03/2021,25.0
+England,22,Ivan Toney,251664,Centre-Forward,16/03/1996,30,Al-Ahli SFC,185.0,right,8.0,1,26/03/2023,20.0
+Croatia,23,Dominik Kotarski,370997,Goalkeeper,10/02/2000,26,FC Copenhagen,190.0,right,4.0,0,26/03/2024,5.0
+Croatia,12,Ivor Pandur,371013,Goalkeeper,25/03/2000,26,Hull City,187.0,right,,0,,4.5
+Croatia,1,Dominik Livakovic,205927,Goalkeeper,09/01/1995,31,GNK Dinamo Zagreb,188.0,right,75.0,0,11/01/2017,4.0
+Croatia,4,Josko Gvardiol,475959,Centre-Back,23/01/2002,24,Manchester City,185.0,left,48.0,4,06/06/2021,70.0
+Croatia,22,Luka Vuskovic,892160,Centre-Back,24/02/2007,19,Hamburger SV,193.0,right,5.0,1,09/06/2025,60.0
+Croatia,6,Josip Sutalo,371001,Centre-Back,28/02/2000,26,Ajax Amsterdam,185.0,right,33.0,0,10/06/2022,12.0
+Croatia,3,Marin Pongracic,282144,Centre-Back,11/09/1997,28,ACF Fiorentina,193.0,right,20.0,0,11/11/2020,6.5
+Croatia,25,Martin Erlić,357003,Centre-Back,24/01/1998,28,FC Midtjylland,192.0,right,13.0,1,06/06/2022,4.0
+Croatia,5,Duje Caleta-Car,238266,Centre-Back,17/09/1996,29,Real Sociedad,193.0,right,38.0,1,03/06/2018,2.8
+Croatia,2,Josip Stanisic,483046,Right-Back,02/04/2000,26,Bayern Munich,187.0,both,31.0,0,08/10/2021,40.0
+Croatia,7,Nikola Moro,316934,Defensive Midfield,12/03/1998,28,Bologna FC 1909,183.0,right,10.0,0,29/03/2022,7.0
+Croatia,18,Kristijan Jakic,374954,Defensive Midfield,14/05/1997,29,FC Augsburg,181.0,right,17.0,2,08/10/2021,6.0
+Croatia,17,Petar Sučić,668207,Central Midfield,25/10/2003,22,Inter Milan,183.0,right,17.0,1,05/09/2024,40.0
+Croatia,8,Mateo Kovacic,51471,Central Midfield,06/05/1994,32,Manchester City,178.0,right,113.0,5,22/03/2013,10.0
+Croatia,21,Luka Sucic,502722,Central Midfield,08/09/2002,23,Real Sociedad,185.0,left,21.0,1,11/10/2021,10.0
+Croatia,15,Mario Pašalić,205938,Central Midfield,09/02/1995,31,Atalanta BC,188.0,right,85.0,12,04/09/2014,6.0
+Croatia,10,Luka Modrić,27992,Central Midfield,09/09/1985,40,AC Milan,172.0,right,198.0,29,01/03/2006,3.5
+Croatia,16,Martin Baturina,580451,Attacking Midfield,16/02/2003,23,Como 1907,172.0,right,19.0,1,18/11/2023,30.0
+Croatia,13,Nikola Vlašić,293200,Attacking Midfield,04/10/1997,28,Torino FC,179.0,right,63.0,10,28/05/2017,10.0
+Croatia,19,Toni Fruk,432758,Attacking Midfield,09/03/2001,25,HNK Rijeka,177.0,left,7.0,1,05/09/2025,9.0
+Croatia,9,Andrej Kramaric,46580,Attacking Midfield,19/06/1991,34,TSG 1899 Hoffenheim,177.0,right,116.0,36,04/09/2014,2.5
+Croatia,14,Ivan Perišić,42460,Left Winger,02/02/1989,37,PSV Eindhoven,186.0,both,154.0,38,26/03/2011,1.2
+Croatia,24,Marco Pašalić,395928,Right Winger,14/09/2000,25,Orlando City SC,177.0,left,15.0,1,18/11/2023,6.5
+Croatia,20,Igor Matanovic,605268,Centre-Forward,31/03/2003,23,SC Freiburg,194.0,right,9.0,2,05/09/2024,22.0
+Croatia,26,Petar Musa,387110,Centre-Forward,04/03/1998,28,FC Dallas,190.0,right,11.0,1,25/03/2023,12.0
+Croatia,11,Ante Budimir,46413,Centre-Forward,22/07/1991,34,CA Osasuna,190.0,left,38.0,6,07/10/2020,2.8
+Ghana,1,Lawrence Ati Zigi,254285,Goalkeeper,29/11/1996,29,FC St. Gallen 1879,188.0,right,29.0,0,07/06/2018,1.5
+Ghana,12,Joseph Anang,576099,Goalkeeper,08/06/2000,26,St. Patrick's Athletic,190.0,right,1.0,0,14/11/2025,0.35000000000000003
+Ghana,16,Benjamin Asare,837368,Goalkeeper,13/07/1992,33,Hearts of Oak,188.0,right,11.0,0,21/03/2025,0.1
+Ghana,21,Kojo Peprah Oppong,1113451,Centre-Back,04/06/2004,22,OGC Nice,185.0,right,4.0,0,12/10/2025,10.0
+Ghana,2,Alidu Seidu,798404,Centre-Back,04/06/2000,26,Stade Rennais FC,173.0,right,24.0,1,10/06/2022,6.0
+Ghana,4,Jonas Adjetey,734676,Centre-Back,13/12/2003,22,VfL Wolfsburg,188.0,right,10.0,0,15/10/2024,6.0
+Ghana,18,Jerome Opoku,408563,Centre-Back,14/10/1998,27,Basaksehir FK,197.0,left,11.0,1,18/10/2023,5.0
+Ghana,6,Abdul Mumin,451801,Centre-Back,06/06/1998,28,Rayo Vallecano,188.0,right,5.0,0,06/06/2024,3.0
+Ghana,23,Derrick Luckassen,241457,Centre-Back,03/07/1995,30,Pafos FC,188.0,right,1.0,0,30/03/2026,1.0
+Ghana,14,Gideon Mensah,397171,Left-Back,18/07/1998,27,AJ Auxerre,178.0,left,40.0,0,14/11/2019,4.0
+Ghana,17,Abdul Rahman Baba,224884,Left-Back,02/07/1994,31,PAOK Thessaloniki,179.0,left,51.0,1,10/09/2014,2.0
+Ghana,26,Marvin Senaya,830890,Right-Back,28/01/2001,25,AJ Auxerre,181.0,right,2.0,0,27/03/2026,3.0
+Ghana,15,Elisha Owusu,395695,Defensive Midfield,07/11/1997,28,AJ Auxerre,182.0,right,20.0,0,29/03/2022,4.0
+Ghana,5,Thomas Partey,230784,Defensive Midfield,13/06/1993,32,Villarreal CF,185.0,right,57.0,15,05/06/2016,2.0
+Ghana,3,Caleb Yirenkyi,1240763,Central Midfield,15/01/2006,20,FC Nordsjaelland,182.0,right,11.0,1,28/05/2025,10.0
+Ghana,8,Kwasi Sibo,538006,Central Midfield,24/06/1998,27,Real Oviedo,183.0,right,8.0,0,08/09/2025,1.4
+Ghana,18,Emmanuel Agyei,960062,Central Midfield,03/11/2004,21,Dundee United FC,188.0,left,1.0,0,23/05/2026,0.25
+Ghana,20,Augustine Boakye,579263,Attacking Midfield,03/11/2000,25,AS Saint-Étienne,178.0,left,,0,,6.0
+Ghana,22,Kamaldeen Sulemana,746695,Left Winger,15/02/2002,24,Atalanta BC,174.0,right,28.0,1,09/10/2020,17.0
+Ghana,13,Christopher Bonsu Baah,1119447,Left Winger,14/12/2004,21,Al-Qadsiah FC,172.0,left,9.0,0,28/05/2025,14.0
+Ghana,11,Antoine Semenyo,583255,Right Winger,07/01/2000,26,Manchester City,185.0,right,34.0,3,01/06/2022,80.0
+Ghana,7,Abdul Fatawu,864121,Right Winger,08/03/2004,22,Leicester City,177.0,left,28.0,3,09/10/2021,20.0
+Ghana,24,Ernest Nuamah,955070,Right Winger,01/11/2003,22,Olympique Lyon,178.0,left,19.0,4,18/06/2023,10.0
+Ghana,19,Iñaki Williams,255508,Right Winger,15/06/1994,31,Athletic Bilbao,186.0,right,26.0,2,23/09/2022,8.0
+Ghana,10,Brandon Thomas-Asante,451747,Centre-Forward,29/12/1998,27,Coventry City,182.0,right,8.0,1,10/06/2024,16.0
+Ghana,25,Prince Adu,734799,Centre-Forward,23/09/2003,22,FC Viktoria Plzen,179.0,right,5.0,0,14/11/2025,3.0
+Ghana,9,Jordan Ayew,108354,Centre-Forward,11/09/1991,34,Leicester City,182.0,right,118.0,33,05/09/2010,1.0
+Panama,22,Orlando Mosquera,402979,Goalkeeper,25/12/1994,31,Al-Fayha FC,191.0,right,48.0,0,13/11/2020,0.7000000000000001
+Panama,12,César Samudio,865550,Goalkeeper,23/02/1994,32,CD Marathón,189.0,left,5.0,0,01/05/2022,0.25
+Panama,1,Luis Mejía,76715,Goalkeeper,16/03/1991,35,Club Nacional,193.0,left,56.0,0,07/06/2009,0.15
+Panama,3,José Córdoba,698415,Centre-Back,03/06/2001,25,Norwich City,189.0,left,32.0,1,31/03/2022,5.0
+Panama,16,Andrés Andrade,403808,Centre-Back,16/10/1998,27,LASK,187.0,left,50.0,1,17/11/2018,2.5
+Panama,5,Edgardo Fariña,923177,Centre-Back,19/10/2001,24,FC Pari Nizhniy Novgorod,195.0,right,18.0,0,13/03/2023,0.9
+Panama,13,Jiovany Ramos,403809,Centre-Back,26/01/1997,29,Academia Puerto Cabello,188.0,right,23.0,2,26/02/2020,0.45
+Panama,4,Fidel Escobar,345716,Centre-Back,09/01/1995,31,Deportivo Saprissa,184.0,right,99.0,4,08/02/2015,0.35000000000000003
+Panama,25,Roderick Miller,157154,Centre-Back,03/04/1992,34,Turan-Tovuz IK,190.0,left,49.0,2,08/10/2011,0.17500000000000002
+Panama,26,Jorge Gutiérrez,443379,Left-Back,01/09/1998,27,Deportivo La Guaira,171.0,left,18.0,0,16/01/2022,0.8
+Panama,15,Éric Davis,121791,Left-Back,31/03/1991,35,CD Plaza Amador,180.0,left,107.0,9,11/08/2010,0.05
+Panama,23,Amir Murillo,354482,Right-Back,11/02/1996,30,Besiktas JK,185.0,right,94.0,9,16/03/2016,7.0
+Panama,2,César Blackman,440383,Right-Back,02/04/1998,28,Slovan Bratislava,174.0,right,40.0,3,23/03/2019,2.5
+Panama,6,Cristian Martínez,419247,Defensive Midfield,06/02/1997,29,Ironi Kiryat Shmona,170.0,right,66.0,2,18/02/2016,0.8
+Panama,14,Carlos Harvey,628806,Defensive Midfield,03/02/2000,26,Minnesota United FC,184.0,right,28.0,3,28/01/2019,0.6
+Panama,20,Aníbal Godoy,161671,Defensive Midfield,10/02/1990,36,San Diego FC,184.0,left,157.0,4,03/03/2010,0.1
+Panama,8,Adalberto Carrasquilla,375300,Central Midfield,28/11/1998,27,UNAM Pumas,171.0,right,72.0,3,18/04/2018,4.0
+Panama,7,José Luis Rodríguez,425028,Left Winger,19/06/1998,27,FC Juárez,180.0,left,70.0,8,30/05/2018,2.5
+Panama,10,Ismael Díaz,243298,Left Winger,12/05/1997,29,Club León FC,184.0,right,56.0,17,21/08/2014,1.8
+Panama,11,Yoel Bárcenas,283473,Right Winger,23/10/1993,32,Mazatlán FC,175.0,right,103.0,9,07/08/2014,0.65
+Panama,21,César Yanis,741098,Right Winger,28/01/1996,30,CD Cobresal,160.0,left,54.0,5,26/02/2020,0.4
+Panama,19,Alberto Quintero,126019,Right Winger,18/12/1987,38,CD Plaza Amador,165.0,right,140.0,7,22/08/2007,0.075
+Panama,9,Tomás Rodríguez,569205,Centre-Forward,09/03/1999,27,Deportivo Saprissa,183.0,right,13.0,4,01/05/2022,1.0
+Panama,24,Azarías Londoño,860998,Centre-Forward,21/06/2001,24,CD Universidad Católica,185.0,right,12.0,1,01/05/2022,1.0
+Panama,17,José Fajardo,546803,Centre-Forward,18/08/1993,32,CD Universidad Católica,184.0,right,68.0,17,25/10/2017,0.55
+Panama,18,Cecilio Waterman,177064,Centre-Forward,13/04/1991,35,Universidad de Concepción,180.0,right,55.0,15,19/12/2010,0.25
